@@ -451,6 +451,17 @@
   "file": "09-opus-motion/data/math-equation-solve.webm"
  },
  {
+  "id": "microscope-dive",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Microscope dive",
+  "use": "Scale reveals from object to cell, \"one measured number\" beats, science / medical / materials explainers, powers-of-ten transitions.",
+  "alpha": false,
+  "bytes": 1655766,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/microscope-dive.webm"
+ },
+ {
   "id": "network-graph",
   "category": "data",
   "category_ar": "بيانات وأرقام",
@@ -559,6 +570,39 @@
   "bytes": 724152,
   "duration": 4.0,
   "file": "09-opus-motion/data/perspective-grid.webm"
+ },
+ {
+  "id": "progress-rings-stats",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Progress rings stats",
+  "use": "Goal progress and KPI sets: completion rates, daily targets, quota attainment, fitness-style stats, survey scores. Each ring has its own value, max, colour, prefix and suffix.",
+  "alpha": true,
+  "bytes": 304414,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/progress-rings-stats.webm"
+ },
+ {
+  "id": "pros-cons-columns",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Pros and cons columns",
+  "use": "Decision videos, review / comparison summaries, \"should you…?\" explainers, tech / money / lifestyle trade-offs — pass `pros`, `cons` and an optional `verdict`.",
+  "alpha": true,
+  "bytes": 131997,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/pros-cons-columns.webm"
+ },
+ {
+  "id": "pythagoras-rearrange",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Pythagoras proof by rearrangement",
+  "use": "Maths lessons, geometry explainers, \"the proof in 7 seconds\" shorts, and any \"same pieces, new arrangement\" idea.",
+  "alpha": false,
+  "bytes": 154360,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/pythagoras-rearrange.webm"
  },
  {
   "id": "backlit-cutout",
