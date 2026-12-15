@@ -603,5 +603,126 @@
   "bytes": 154360,
   "duration": 4.0,
   "file": "09-opus-motion/data/pythagoras-rearrange.webm"
+ },
+ {
+  "id": "radar-compare",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Radar compare",
+  "use": "Comparing two or three things across the same criteria: products, plans, candidates, teams, skill profiles, before / after. Replace axes, series, max and colours.",
+  "alpha": true,
+  "bytes": 207233,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/radar-compare.webm"
+ },
+ {
+  "id": "ride-dimension-line",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Ride the dimension line",
+  "use": "Comparisons in real units — spans, ranges, distances, prices against a budget — that read better than bar charts.",
+  "alpha": false,
+  "bytes": 187853,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/ride-dimension-line.webm"
+ },
+ {
+  "id": "sankey-flow",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Sankey flow",
+  "use": "Where things go: traffic to conversions, budget to departments, energy or cash flows, funnels with leaks, user journeys. Pass links as [{from, to, value}], set prefix / suffix and brand colours; works on a transparent background over footage.",
+  "alpha": true,
+  "bytes": 178752,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/sankey-flow.webm"
+ },
+ {
+  "id": "savings-goal-jar",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Savings goal jar",
+  "use": "Savings, fundraising and crowdfunding progress, goal-tracker and fintech app promos, \"save for X\" explainers. Set the goal, the amount saved, your own milestones, currency and colours.",
+  "alpha": true,
+  "bytes": 478658,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/savings-goal-jar.webm"
+ },
+ {
+  "id": "science-reticle",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Science HUD reticle",
+  "use": "Scientific / microscopic / astronomical subjects, \"under the microscope\" beats, measured close-ups.",
+  "alpha": false,
+  "bytes": 478262,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/science-reticle.webm"
+ },
+ {
+  "id": "section-profile-chart",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Section profile chart",
+  "use": "Engineering clearances, product dimensions, terrain cross-sections and evidence-style explainers.",
+  "alpha": false,
+  "bytes": 88510,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/section-profile-chart.webm"
+ },
+ {
+  "id": "server-rack-status",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Server rack status",
+  "use": "Infrastructure, hosting, cloud, uptime-monitoring and incident stories; \"your servers, at a glance\" product beats; DevOps explainers.",
+  "alpha": true,
+  "bytes": 195876,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/server-rack-status.webm"
+ },
+ {
+  "id": "stacked-area-flow",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Stacked area flow",
+  "use": "Composition over time: revenue by product line, traffic by source, energy mix, users by plan, time spent by activity. Replace xLabels and series; set baseline \"center\" for a streamgraph look.",
+  "alpha": true,
+  "bytes": 421088,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/stacked-area-flow.webm"
+ },
+ {
+  "id": "star-chart-reward",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Star chart reward",
+  "use": "Kids' habit and chore trackers, classroom behaviour and reading charts, parenting and school app promos, gamified learning progress and \"you earned it\" reward beats — pass your tasks, days, which cells earn stars and the reward text.",
+  "alpha": true,
+  "bytes": 203222,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/star-chart-reward.webm"
+ },
+ {
+  "id": "star-fusion-shells",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Star fusion shells",
+  "use": "Explaining stellar nucleosynthesis, layered structures with a growing core, or any build-up then collapse-and-burst reveal.",
+  "alpha": false,
+  "bytes": 270003,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/star-fusion-shells.webm"
+ },
+ {
+  "id": "step-process-numbered",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Numbered step process",
+  "use": "How-it-works, onboarding, recipes, tutorials and \"3 steps to…\" explainers — pass `steps` as {title, text, icon} (icons: check, bulb, gear, target, chart, user, doc, bolt, star, flag, search, clock, heart, globe, lock, book, rocket).",
+  "alpha": true,
+  "bytes": 187648,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/step-process-numbered.webm"
  }
 ]
