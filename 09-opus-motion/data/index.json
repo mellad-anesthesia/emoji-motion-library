@@ -724,5 +724,82 @@
   "bytes": 187648,
   "duration": 4.0,
   "file": "09-opus-motion/data/step-process-numbered.webm"
+ },
+ {
+  "id": "timeline-ruler",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Timeline ruler with event cards",
+  "use": "Company history, product roadmaps, \"history of X\" videos and about-us sections: pass `events` (date, title, body, optional image).",
+  "alpha": false,
+  "bytes": 195309,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/timeline-ruler.webm"
+ },
+ {
+  "id": "token-pipeline",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Token pipeline",
+  "use": "Training / build / pipeline explainers (\"your data goes in…\"), product origin stories, \"tokens in, model out\" moments.",
+  "alpha": false,
+  "bytes": 769888,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/token-pipeline.webm"
+ },
+ {
+  "id": "transfer-arc",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Transfer arc",
+  "use": "Showing flows and transfers between containers — energy between stores, money between accounts, data between services — in explainers and lessons.",
+  "alpha": false,
+  "bytes": 883714,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/transfer-arc.webm"
+ },
+ {
+  "id": "treemap-split",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Treemap split",
+  "use": "Part-to-whole with many items: portfolio or budget breakdowns, disk usage, market caps, revenue by product, survey categories, file sizes. Pass data as [{label, value, color?}], set prefix / suffix and colours; works on a transparent background.",
+  "alpha": true,
+  "bytes": 156783,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/treemap-split.webm"
+ },
+ {
+  "id": "venn-diagram-overlap",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Venn diagram overlap",
+  "use": "Explaining overlaps and intersections — skills vs interests, audience segments, ikigai-style frameworks, compare-and-contrast lessons — pass `sets`, `items` and the `overlap` label.",
+  "alpha": true,
+  "bytes": 211668,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/venn-diagram-overlap.webm"
+ },
+ {
+  "id": "waterfall-bridge",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Waterfall bridge",
+  "use": "Explaining how one number became another: revenue bridge, profit walk, budget variance, headcount change, price-volume-mix. Give the opening total, the deltas and let the end total compute itself.",
+  "alpha": true,
+  "bytes": 121910,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/waterfall-bridge.webm"
+ },
+ {
+  "id": "weather-forecast-strip",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Weather forecast strip",
+  "use": "Weather apps and bulletins, travel and event planning, outdoor-business \"what to expect\" reels, smart-home widgets. Pass your own days with a day name, icon (sun, moon, partly, cloud, rain, storm, snow, fog, wind), high and low temperatures and optional chance of rain.",
+  "alpha": true,
+  "bytes": 209874,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/weather-forecast-strip.webm"
  }
 ]
