@@ -1,0 +1,35 @@
+[
+ {
+  "id": "agenda-list-slide",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Agenda list slide",
+  "use": "Meeting and webinar agendas, chapter lists, course outlines, table-of-contents beats and \"what we will cover\" slides in decks and videos.",
+  "alpha": true,
+  "bytes": 512150,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/agenda-list-slide.webm"
+ },
+ {
+  "id": "alphabet-letter-trace",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Alphabet letter trace",
+  "use": "Kids' phonics and handwriting videos, alphabet series, ESL letter lessons, number-writing practice and educational app promos. Works for A-Z, a-z and 0-9 (up to 3 characters at once, e.g. \"Aa\"); pass a built-in picture or your own image.",
+  "alpha": true,
+  "bytes": 115746,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/alphabet-letter-trace.webm"
+ },
+ {
+  "id": "anniversary-years-badge",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Anniversary years badge (ribbons & laurel)",
+  "use": "Company and brand anniversaries, \"5 years of ...\" milestones, employee tenure, subscription / membership years, loyalty badges, awards and years-in-business trust marks. Set `years`, the headline and your colours.",
+  "alpha": true,
+  "bytes": 0,
+  "duration": null,
+  "file": "09-opus-motion/text/anniversary-years-badge.webm"
+ }
+]
