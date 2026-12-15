@@ -44,6 +44,12 @@
   .catline { display: flex; align-items: baseline; gap: 10px; margin: 34px 0 12px; }
   .catline h3 { margin: 0; font-size: 17px; color: #f2efe9; }
   .catline span { font-size: 13px; color: #8f887e; }
+  .sfxgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); gap: 8px; }
+  .sfx { display: flex; justify-content: space-between; gap: 8px; background: #14171d; border: 1px solid #23262d; border-radius: 10px; padding: 9px 11px; color: #d9b45b; font: inherit; font-size: 12px; cursor: pointer; direction: ltr; text-align: left; }
+  .sfx:hover { background: #1c1f26; }
+  .sfx.playing { background: #d9b45b; color: #14171d; }
+  .sfx em { font-style: normal; color: #8f887e; }
+  .sfx.playing em { color: #14171d; }
 </style>
 </head>
 <body>
@@ -129,6 +135,224 @@
 })();
 </script>
 <!-- OPUS:END -->
+
+    <!-- SFX:START -->
+<h2 id="sounds">الأصوات</h2>
+<p class="sub">١٨٤ مؤثر قصير للريلز: مقصوص الصمت من الطرفين، والصوت معدّل على -1.5 dB. المصدر مكتبة CC0 (بدون أي شرط إسناد). اضغط على الاسم تسمعه.</p>
+<div class="grid">
+<article class="card"><h3>سحبات هوائية</h3><p>٢٢ مؤثر · mp3</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/whoosh">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/whoosh">تحميل</a></div></article>
+<article class="card"><h3>بوب</h3><p>٢٠ مؤثر · mp3</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/pop">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/pop">تحميل</a></div></article>
+<article class="card"><h3>كلكات</h3><p>٢٤ مؤثر · mp3</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/click">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/click">تحميل</a></div></article>
+<article class="card"><h3>تصاعد</h3><p>١٦ مؤثر · mp3</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/riser">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/riser">تحميل</a></div></article>
+<article class="card"><h3>انتقالات</h3><p>١٨ مؤثر · mp3</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/transition">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/transition">تحميل</a></div></article>
+<article class="card"><h3>ضربات</h3><p>٢٢ مؤثر · mp3</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/impact">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/impact">تحميل</a></div></article>
+<article class="card"><h3>صح ونجاح</h3><p>٢٢ مؤثر · mp3</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/correct">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/correct">تحميل</a></div></article>
+<article class="card"><h3>خطأ</h3><p>١٦ مؤثر · mp3</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/error">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/error">تحميل</a></div></article>
+<article class="card"><h3>كاميرا وكتابة</h3><p>١٤ مؤثر · mp3</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/camera">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/camera">تحميل</a></div></article>
+<article class="card"><h3>فلوس</h3><p>١٠ مؤثر · mp3</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/money">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/10-sounds/money">تحميل</a></div></article>
+</div>
+<div class="sfxgrid" style="margin-top:18px">
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-fast-hard-20.mp3"><span>whoosh-fast-hard-20</span><em>0.25s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-fast-medium-21.mp3"><span>whoosh-fast-medium-21</span><em>0.22s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-fast-soft-22.mp3"><span>whoosh-fast-soft-22</span><em>0.22s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-medium-hard-03.mp3"><span>whoosh-medium-hard-03</span><em>0.48s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-medium-medium-07.mp3"><span>whoosh-medium-medium-07</span><em>0.42s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-medium-soft-05.mp3"><span>whoosh-medium-soft-05</span><em>0.39s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-reverse-whoosh-medium-soft-02.mp3"><span>whoosh-reverse-whoosh-medium-soft-02</span><em>0.51s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-reverse-whoosh-medium-strong-01.mp3"><span>whoosh-reverse-whoosh-medium-strong-01</span><em>0.58s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-reverse-whoosh-short-soft-08.mp3"><span>whoosh-reverse-whoosh-short-soft-08</span><em>0.33s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-reverse-whoosh-short-strong-10.mp3"><span>whoosh-reverse-whoosh-short-strong-10</span><em>0.36s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-slow-hard-06.mp3"><span>whoosh-slow-hard-06</span><em>0.91s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-slow-medium-04.mp3"><span>whoosh-slow-medium-04</span><em>0.68s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-slow-soft-09.mp3"><span>whoosh-slow-soft-09</span><em>0.71s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-swipe-medium-firm-18.mp3"><span>whoosh-swipe-medium-firm-18</span><em>0.27s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-swipe-medium-soft-16.mp3"><span>whoosh-swipe-medium-soft-16</span><em>0.27s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-swipe-slow-firm-12.mp3"><span>whoosh-swipe-slow-firm-12</span><em>0.41s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-swipe-slow-soft-11.mp3"><span>whoosh-swipe-slow-soft-11</span><em>0.41s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-zip-in-hard-17.mp3"><span>whoosh-zip-in-hard-17</span><em>0.28s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-zip-in-medium-14.mp3"><span>whoosh-zip-in-medium-14</span><em>0.3s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-zip-in-soft-13.mp3"><span>whoosh-zip-in-soft-13</span><em>0.32s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-zip-out-medium-19.mp3"><span>whoosh-zip-out-medium-19</span><em>0.25s</em></button>
+<button class="sfx" data-src="10-sounds/whoosh/whoosh-zip-out-soft-15.mp3"><span>whoosh-zip-out-soft-15</span><em>0.26s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-eat-1-13.mp3"><span>pop-eat-1-13</span><em>0.28s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-eat-2-15.mp3"><span>pop-eat-2-15</span><em>0.27s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-eat-3-12.mp3"><span>pop-eat-3-12</span><em>0.26s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-eat-4-14.mp3"><span>pop-eat-4-14</span><em>0.27s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-fs-258269-mouth-pop-01.mp3"><span>pop-fs-258269-mouth-pop-01</span><em>0.26s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-fs-447910-plop-02.mp3"><span>pop-fs-447910-plop-02</span><em>0.24s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-fs-824189-pop-in-sfx-03.mp3"><span>pop-fs-824189-pop-in-sfx-03</span><em>0.18s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-kenney-interface-maximize-001-17.mp3"><span>pop-kenney-interface-maximize-001-17</span><em>0.25s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-kenney-interface-maximize-002-16.mp3"><span>pop-kenney-interface-maximize-002-16</span><em>0.26s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-large-bubble-04.mp3"><span>pop-large-bubble-04</span><em>0.19s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-large-in-06.mp3"><span>pop-large-in-06</span><em>0.11s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-large-out-07.mp3"><span>pop-large-out-07</span><em>0.11s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-medium-bubble-05.mp3"><span>pop-medium-bubble-05</span><em>0.12s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-medium-in-10.mp3"><span>pop-medium-in-10</span><em>0.06s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-medium-out-09.mp3"><span>pop-medium-out-09</span><em>0.07s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-small-bubble-08.mp3"><span>pop-small-bubble-08</span><em>0.08s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-small-out-11.mp3"><span>pop-small-out-11</span><em>0.05s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-xp-orb-1-18.mp3"><span>pop-xp-orb-1-18</span><em>0.26s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-xp-orb-3-20.mp3"><span>pop-xp-orb-3-20</span><em>0.27s</em></button>
+<button class="sfx" data-src="10-sounds/pop/pop-xp-orb-4-19.mp3"><span>pop-xp-orb-4-19</span><em>0.26s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-20.mp3"><span>click-20</span><em>0.07s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-21.mp3"><span>click-21</span><em>0.07s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-22.mp3"><span>click-22</span><em>0.06s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-23.mp3"><span>click-23</span><em>0.06s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-clap-firm-04.mp3"><span>click-clap-firm-04</span><em>0.12s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-clap-medium-03.mp3"><span>click-clap-medium-03</span><em>0.13s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-clap-soft-02.mp3"><span>click-clap-soft-02</span><em>0.12s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-kenney-interface-click-001-13.mp3"><span>click-kenney-interface-click-001-13</span><em>0.05s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-kenney-interface-select-003-01.mp3"><span>click-kenney-interface-select-003-01</span><em>0.2s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-mouse-firm-14.mp3"><span>click-mouse-firm-14</span><em>0.09s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-mouse-medium-15.mp3"><span>click-mouse-medium-15</span><em>0.09s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-mouse-soft-12.mp3"><span>click-mouse-soft-12</span><em>0.1s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-select-1-11.mp3"><span>click-select-1-11</span><em>0.12s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-select-2-08.mp3"><span>click-select-2-08</span><em>0.1s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-select-3-10.mp3"><span>click-select-3-10</span><em>0.1s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-select-4-09.mp3"><span>click-select-4-09</span><em>0.1s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-select-soft-1-19.mp3"><span>click-select-soft-1-19</span><em>0.07s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-select-soft-2-16.mp3"><span>click-select-soft-2-16</span><em>0.09s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-select-soft-3-18.mp3"><span>click-select-soft-3-18</span><em>0.07s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-select-soft-4-17.mp3"><span>click-select-soft-4-17</span><em>0.09s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-snap-firm-07.mp3"><span>click-snap-firm-07</span><em>0.1s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-snap-medium-06.mp3"><span>click-snap-medium-06</span><em>0.1s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-snap-soft-05.mp3"><span>click-snap-soft-05</span><em>0.09s</em></button>
+<button class="sfx" data-src="10-sounds/click/click-tap-2-24.mp3"><span>click-tap-2-24</span><em>0.05s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-1s-soft-05.mp3"><span>riser-1s-soft-05</span><em>0.78s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-1s-strong-04.mp3"><span>riser-1s-strong-04</span><em>0.87s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-2s-soft-01.mp3"><span>riser-2s-soft-01</span><em>1.39s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-2s-strong-02.mp3"><span>riser-2s-strong-02</span><em>1.66s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-cc0-dual-15.mp3"><span>riser-cc0-dual-15</span><em>1.25s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-cc0-headhunt-14.mp3"><span>riser-cc0-headhunt-14</span><em>1.18s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-cc0-tdm-13.mp3"><span>riser-cc0-tdm-13</span><em>1.79s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-cc0-welcome-16.mp3"><span>riser-cc0-welcome-16</span><em>1.93s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-faller-1s-soft-12.mp3"><span>riser-faller-1s-soft-12</span><em>0.59s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-faller-1s-strong-11.mp3"><span>riser-faller-1s-strong-11</span><em>0.65s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-faller-2s-soft-08.mp3"><span>riser-faller-2s-soft-08</span><em>0.95s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-faller-2s-strong-09.mp3"><span>riser-faller-2s-strong-09</span><em>1.25s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-fs-685256-riser-sound-effect-short-wav-03.mp3"><span>riser-fs-685256-riser-sound-effect-short-wav-03</span><em>2.27s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-fs867126-10.mp3"><span>riser-fs867126-10</span><em>1.89s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-kenney-digital-powerup1-06.mp3"><span>riser-kenney-digital-powerup1-06</span><em>0.95s</em></button>
+<button class="sfx" data-src="10-sounds/riser/riser-kenney-digital-powerup3-07.mp3"><span>riser-kenney-digital-powerup3-07</span><em>0.86s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-digital-breach-16.mp3"><span>transition-digital-breach-16</span><em>0.92s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-digital-glitch-clear-09.mp3"><span>transition-digital-glitch-clear-09</span><em>0.24s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-digital-glitch-subtle-10.mp3"><span>transition-digital-glitch-subtle-10</span><em>0.16s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-digital-interference-12.mp3"><span>transition-digital-interference-12</span><em>0.87s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-digital-power-down-11.mp3"><span>transition-digital-power-down-11</span><em>0.75s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-digital-scan-clear-15.mp3"><span>transition-digital-scan-clear-15</span><em>0.84s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-digital-scan-subtle-13.mp3"><span>transition-digital-scan-subtle-13</span><em>0.81s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-digital-scramble-17.mp3"><span>transition-digital-scramble-17</span><em>0.96s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-fs-702773-swipe-wav-14.mp3"><span>transition-fs-702773-swipe-wav-14</span><em>0.43s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-kenney-interface-scroll-001-18.mp3"><span>transition-kenney-interface-scroll-001-18</span><em>0.96s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-transform-deflate-01.mp3"><span>transition-transform-deflate-01</span><em>0.89s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-transform-empty-04.mp3"><span>transition-transform-empty-04</span><em>0.95s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-transform-fill-08.mp3"><span>transition-transform-fill-08</span><em>1.21s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-transform-grow-05.mp3"><span>transition-transform-grow-05</span><em>0.69s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-transform-inflate-02.mp3"><span>transition-transform-inflate-02</span><em>0.89s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-transform-morph-03.mp3"><span>transition-transform-morph-03</span><em>0.8s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-transform-shrink-06.mp3"><span>transition-transform-shrink-06</span><em>0.6s</em></button>
+<button class="sfx" data-src="10-sounds/transition/transition-transform-stretch-07.mp3"><span>transition-transform-stretch-07</span><em>0.6s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-bass-808-medium-15.mp3"><span>impact-bass-808-medium-15</span><em>1.44s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-bass-808-short-16.mp3"><span>impact-bass-808-short-16</span><em>0.67s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-bass-rumble-short-18.mp3"><span>impact-bass-rumble-short-18</span><em>1.5s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-bass-sub-drop-short-02.mp3"><span>impact-bass-sub-drop-short-02</span><em>1.15s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-boom-hit-medium-10.mp3"><span>impact-boom-hit-medium-10</span><em>1.01s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-boom-hit-soft-03.mp3"><span>impact-boom-hit-soft-03</span><em>0.54s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-deep-firm-01.mp3"><span>impact-deep-firm-01</span><em>0.9s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-deep-hard-04.mp3"><span>impact-deep-hard-04</span><em>0.88s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-deep-soft-09.mp3"><span>impact-deep-soft-09</span><em>0.93s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-hit-1-21.mp3"><span>impact-hit-1-21</span><em>0.37s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-hit-3-20.mp3"><span>impact-hit-3-20</span><em>0.44s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-hit-heavy-1-05.mp3"><span>impact-hit-heavy-1-05</span><em>0.63s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-hit-heavy-2-08.mp3"><span>impact-hit-heavy-2-08</span><em>0.61s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-hit-heavy-3-06.mp3"><span>impact-hit-heavy-3-06</span><em>0.62s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-hit-heavy-4-07.mp3"><span>impact-hit-heavy-4-07</span><em>0.63s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-punch-1-19.mp3"><span>impact-punch-1-19</span><em>0.42s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-punch-3-22.mp3"><span>impact-punch-3-22</span><em>0.42s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-punch-4-17.mp3"><span>impact-punch-4-17</span><em>0.42s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-sword-hit-1-14.mp3"><span>impact-sword-hit-1-14</span><em>0.46s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-sword-hit-2-13.mp3"><span>impact-sword-hit-2-13</span><em>0.4s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-sword-hit-3-12.mp3"><span>impact-sword-hit-3-12</span><em>0.52s</em></button>
+<button class="sfx" data-src="10-sounds/impact/impact-sword-hit-4-11.mp3"><span>impact-sword-hit-4-11</span><em>0.57s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-ding-correct-1-01.mp3"><span>correct-ding-correct-1-01</span><em>0.69s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-ding-correct-2-05.mp3"><span>correct-ding-correct-2-05</span><em>0.73s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-ding-correct-3-03.mp3"><span>correct-ding-correct-3-03</span><em>0.7s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-ding-correct-4-08.mp3"><span>correct-ding-correct-4-08</span><em>0.55s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-fs-571513-soft-notifications-bell-ding-d-06.mp3"><span>correct-fs-571513-soft-notifications-bell-ding-d-06</span><em>0.68s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-gem-1-19.mp3"><span>correct-gem-1-19</span><em>0.6s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-invincible-1-22.mp3"><span>correct-invincible-1-22</span><em>0.9s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-line-clear-3-20.mp3"><span>correct-line-clear-3-20</span><em>0.57s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-line-clear-4-18.mp3"><span>correct-line-clear-4-18</span><em>0.59s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-merge-3-16.mp3"><span>correct-merge-3-16</span><em>0.52s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-merge-4-21.mp3"><span>correct-merge-4-21</span><em>0.5s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-notification-success-bubble-09.mp3"><span>correct-notification-success-bubble-09</span><em>0.43s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-notification-success-chime-02.mp3"><span>correct-notification-success-chime-02</span><em>0.63s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-notification-success-clear-11.mp3"><span>correct-notification-success-clear-11</span><em>0.44s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-notification-success-ding-ding-04.mp3"><span>correct-notification-success-ding-ding-04</span><em>0.62s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-notification-success-fanfare-15.mp3"><span>correct-notification-success-fanfare-15</span><em>0.43s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-notification-success-flourish-13.mp3"><span>correct-notification-success-flourish-13</span><em>0.41s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-notification-success-pluck-12.mp3"><span>correct-notification-success-pluck-12</span><em>0.78s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-notification-success-soft-14.mp3"><span>correct-notification-success-soft-14</span><em>0.4s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-notification-success-sparkle-10.mp3"><span>correct-notification-success-sparkle-10</span><em>0.45s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-notification-success-warm-07.mp3"><span>correct-notification-success-warm-07</span><em>0.48s</em></button>
+<button class="sfx" data-src="10-sounds/correct/correct-ring-4-17.mp3"><span>correct-ring-4-17</span><em>0.5s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-buzzer-wrong-1-11.mp3"><span>error-buzzer-wrong-1-11</span><em>0.53s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-buzzer-wrong-2-07.mp3"><span>error-buzzer-wrong-2-07</span><em>0.54s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-buzzer-wrong-3-09.mp3"><span>error-buzzer-wrong-3-09</span><em>0.53s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-buzzer-wrong-4-08.mp3"><span>error-buzzer-wrong-4-08</span><em>0.54s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-line-clear-4-16.mp3"><span>error-line-clear-4-16</span><em>0.59s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-merge-3-15.mp3"><span>error-merge-3-15</span><em>0.52s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-notification-error-clear-01.mp3"><span>error-notification-error-clear-01</span><em>0.67s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-notification-error-soft-05.mp3"><span>error-notification-error-soft-05</span><em>0.44s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-notification-failure-deflate-06.mp3"><span>error-notification-failure-deflate-06</span><em>0.48s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-notification-failure-fall-12.mp3"><span>error-notification-failure-fall-12</span><em>0.88s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-notification-failure-knock-14.mp3"><span>error-notification-failure-knock-14</span><em>0.26s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-notification-failure-low-04.mp3"><span>error-notification-failure-low-04</span><em>0.5s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-notification-failure-minor-03.mp3"><span>error-notification-failure-minor-03</span><em>0.56s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-notification-failure-pluck-13.mp3"><span>error-notification-failure-pluck-13</span><em>0.25s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-notification-failure-thud-02.mp3"><span>error-notification-failure-thud-02</span><em>0.68s</em></button>
+<button class="sfx" data-src="10-sounds/error/error-notification-failure-wobble-10.mp3"><span>error-notification-failure-wobble-10</span><em>0.35s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-fs-416777-digital-typing-wav-03.mp3"><span>camera-fs-416777-digital-typing-wav-03</span><em>1.0s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-keyboard-space-firm-13.mp3"><span>camera-keyboard-space-firm-13</span><em>0.12s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-keyboard-space-soft-14.mp3"><span>camera-keyboard-space-soft-14</span><em>0.12s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-keyboard-typing-quick-short-02.mp3"><span>camera-keyboard-typing-quick-short-02</span><em>0.73s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-keyboard-typing-steady-medium-12.mp3"><span>camera-keyboard-typing-steady-medium-12</span><em>1.53s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-keyboard-typing-steady-short-01.mp3"><span>camera-keyboard-typing-steady-short-01</span><em>0.79s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-writing-chalk-write-08.mp3"><span>camera-writing-chalk-write-08</span><em>1.37s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-writing-marker-write-07.mp3"><span>camera-writing-marker-write-07</span><em>1.34s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-writing-pen-draw-05.mp3"><span>camera-writing-pen-draw-05</span><em>1.27s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-writing-pen-tick-09.mp3"><span>camera-writing-pen-tick-09</span><em>0.24s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-writing-pen-write-06.mp3"><span>camera-writing-pen-write-06</span><em>1.33s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-writing-pencil-draw-11.mp3"><span>camera-writing-pencil-draw-11</span><em>1.45s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-writing-pencil-tick-10.mp3"><span>camera-writing-pencil-tick-10</span><em>0.24s</em></button>
+<button class="sfx" data-src="10-sounds/camera/camera-writing-pencil-write-04.mp3"><span>camera-writing-pencil-write-04</span><em>1.19s</em></button>
+<button class="sfx" data-src="10-sounds/money/money-coin-1-01.mp3"><span>money-coin-1-01</span><em>0.37s</em></button>
+<button class="sfx" data-src="10-sounds/money/money-coin-2-03.mp3"><span>money-coin-2-03</span><em>0.38s</em></button>
+<button class="sfx" data-src="10-sounds/money/money-coin-3-08.mp3"><span>money-coin-3-08</span><em>0.44s</em></button>
+<button class="sfx" data-src="10-sounds/money/money-coin-4-06.mp3"><span>money-coin-4-06</span><em>0.46s</em></button>
+<button class="sfx" data-src="10-sounds/money/money-coin-bag-1-05.mp3"><span>money-coin-bag-1-05</span><em>0.49s</em></button>
+<button class="sfx" data-src="10-sounds/money/money-coin-bag-4-09.mp3"><span>money-coin-bag-4-09</span><em>0.47s</em></button>
+<button class="sfx" data-src="10-sounds/money/money-coin-drop-02.mp3"><span>money-coin-drop-02</span><em>0.62s</em></button>
+<button class="sfx" data-src="10-sounds/money/money-coin-soft-1-04.mp3"><span>money-coin-soft-1-04</span><em>0.45s</em></button>
+<button class="sfx" data-src="10-sounds/money/money-coin-soft-2-10.mp3"><span>money-coin-soft-2-10</span><em>0.47s</em></button>
+<button class="sfx" data-src="10-sounds/money/money-coin-soft-3-07.mp3"><span>money-coin-soft-3-07</span><em>0.44s</em></button>
+</div>
+<audio id="sfxp" preload="none"></audio>
+<script>
+(function () {
+  var a = document.getElementById('sfxp'); var cur = null;
+  document.querySelectorAll('button.sfx').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (cur === b) { a.pause(); b.classList.remove('playing'); cur = null; return; }
+      if (cur) cur.classList.remove('playing');
+      cur = b; b.classList.add('playing'); a.src = b.dataset.src;
+      a.play().catch(function () {});
+    });
+  });
+  a.addEventListener('ended', function () { if (cur) cur.classList.remove('playing'); cur = null; });
+})();
+</script>
+<!-- SFX:END -->
 
     <footer>
       كل الملفات في هذه المكتبة مجانية وبدون أي شرط إسناد: ملك عام (CC0) أو من تصميم أصلي داخل المكتبة.

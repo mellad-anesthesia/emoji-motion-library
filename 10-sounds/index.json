@@ -1,0 +1,1658 @@
+[
+ {
+  "name": "whoosh-reverse-whoosh-medium-strong-01",
+  "role": "whoosh",
+  "duration": 0.58,
+  "gain_db": 11.8,
+  "bytes": 13224,
+  "file": "10-sounds/whoosh/whoosh-reverse-whoosh-medium-strong-01.mp3",
+  "origin": "sounds/sfx-kit/reverse-whooshes/reverse-whoosh-medium-strong.wav"
+ },
+ {
+  "name": "whoosh-reverse-whoosh-medium-soft-02",
+  "role": "whoosh",
+  "duration": 0.51,
+  "gain_db": 14.4,
+  "bytes": 11654,
+  "file": "10-sounds/whoosh/whoosh-reverse-whoosh-medium-soft-02.mp3",
+  "origin": "sounds/sfx-kit/reverse-whooshes/reverse-whoosh-medium-soft.wav"
+ },
+ {
+  "name": "whoosh-medium-hard-03",
+  "role": "whoosh",
+  "duration": 0.48,
+  "gain_db": 5.9,
+  "bytes": 11124,
+  "file": "10-sounds/whoosh/whoosh-medium-hard-03.mp3",
+  "origin": "sounds/sfx-kit/whooshes/whoosh-medium-hard.wav"
+ },
+ {
+  "name": "whoosh-slow-medium-04",
+  "role": "whoosh",
+  "duration": 0.68,
+  "gain_db": 9.3,
+  "bytes": 15304,
+  "file": "10-sounds/whoosh/whoosh-slow-medium-04.mp3",
+  "origin": "sounds/sfx-kit/whooshes/whoosh-slow-medium.wav"
+ },
+ {
+  "name": "whoosh-medium-soft-05",
+  "role": "whoosh",
+  "duration": 0.39,
+  "gain_db": 13.7,
+  "bytes": 9034,
+  "file": "10-sounds/whoosh/whoosh-medium-soft-05.mp3",
+  "origin": "sounds/sfx-kit/whooshes/whoosh-medium-soft.wav"
+ },
+ {
+  "name": "whoosh-slow-hard-06",
+  "role": "whoosh",
+  "duration": 0.91,
+  "gain_db": 7.9,
+  "bytes": 19481,
+  "file": "10-sounds/whoosh/whoosh-slow-hard-06.mp3",
+  "origin": "sounds/sfx-kit/whooshes/whoosh-slow-hard.wav"
+ },
+ {
+  "name": "whoosh-medium-medium-07",
+  "role": "whoosh",
+  "duration": 0.42,
+  "gain_db": 9.1,
+  "bytes": 9559,
+  "file": "10-sounds/whoosh/whoosh-medium-medium-07.mp3",
+  "origin": "sounds/sfx-kit/whooshes/whoosh-medium-medium.wav"
+ },
+ {
+  "name": "whoosh-reverse-whoosh-short-soft-08",
+  "role": "whoosh",
+  "duration": 0.33,
+  "gain_db": 12.6,
+  "bytes": 7996,
+  "file": "10-sounds/whoosh/whoosh-reverse-whoosh-short-soft-08.mp3",
+  "origin": "sounds/sfx-kit/reverse-whooshes/reverse-whoosh-short-soft.wav"
+ },
+ {
+  "name": "whoosh-slow-soft-09",
+  "role": "whoosh",
+  "duration": 0.71,
+  "gain_db": 14.2,
+  "bytes": 15824,
+  "file": "10-sounds/whoosh/whoosh-slow-soft-09.mp3",
+  "origin": "sounds/sfx-kit/whooshes/whoosh-slow-soft.wav"
+ },
+ {
+  "name": "whoosh-reverse-whoosh-short-strong-10",
+  "role": "whoosh",
+  "duration": 0.36,
+  "gain_db": 9.3,
+  "bytes": 8521,
+  "file": "10-sounds/whoosh/whoosh-reverse-whoosh-short-strong-10.mp3",
+  "origin": "sounds/sfx-kit/reverse-whooshes/reverse-whoosh-short-strong.wav"
+ },
+ {
+  "name": "whoosh-swipe-slow-soft-11",
+  "role": "whoosh",
+  "duration": 0.41,
+  "gain_db": 21.1,
+  "bytes": 9554,
+  "file": "10-sounds/whoosh/whoosh-swipe-slow-soft-11.mp3",
+  "origin": "sounds/sfx-kit/swipes/swipe-slow-soft.wav"
+ },
+ {
+  "name": "whoosh-swipe-slow-firm-12",
+  "role": "whoosh",
+  "duration": 0.41,
+  "gain_db": 13.0,
+  "bytes": 9554,
+  "file": "10-sounds/whoosh/whoosh-swipe-slow-firm-12.mp3",
+  "origin": "sounds/sfx-kit/swipes/swipe-slow-firm.wav"
+ },
+ {
+  "name": "whoosh-zip-in-soft-13",
+  "role": "whoosh",
+  "duration": 0.32,
+  "gain_db": 12.5,
+  "bytes": 7982,
+  "file": "10-sounds/whoosh/whoosh-zip-in-soft-13.mp3",
+  "origin": "sounds/sfx-kit/swishes-and-zips/zip-in-soft.wav"
+ },
+ {
+  "name": "whoosh-zip-in-medium-14",
+  "role": "whoosh",
+  "duration": 0.3,
+  "gain_db": 8.6,
+  "bytes": 7462,
+  "file": "10-sounds/whoosh/whoosh-zip-in-medium-14.mp3",
+  "origin": "sounds/sfx-kit/swishes-and-zips/zip-in-medium.wav"
+ },
+ {
+  "name": "whoosh-zip-out-soft-15",
+  "role": "whoosh",
+  "duration": 0.26,
+  "gain_db": 12.4,
+  "bytes": 6938,
+  "file": "10-sounds/whoosh/whoosh-zip-out-soft-15.mp3",
+  "origin": "sounds/sfx-kit/swishes-and-zips/zip-out-soft.wav"
+ },
+ {
+  "name": "whoosh-swipe-medium-soft-16",
+  "role": "whoosh",
+  "duration": 0.27,
+  "gain_db": 20.5,
+  "bytes": 6943,
+  "file": "10-sounds/whoosh/whoosh-swipe-medium-soft-16.mp3",
+  "origin": "sounds/sfx-kit/swipes/swipe-medium-soft.wav"
+ },
+ {
+  "name": "whoosh-zip-in-hard-17",
+  "role": "whoosh",
+  "duration": 0.28,
+  "gain_db": 5.0,
+  "bytes": 6937,
+  "file": "10-sounds/whoosh/whoosh-zip-in-hard-17.mp3",
+  "origin": "sounds/sfx-kit/swishes-and-zips/zip-in-hard.wav"
+ },
+ {
+  "name": "whoosh-swipe-medium-firm-18",
+  "role": "whoosh",
+  "duration": 0.27,
+  "gain_db": 13.7,
+  "bytes": 6943,
+  "file": "10-sounds/whoosh/whoosh-swipe-medium-firm-18.mp3",
+  "origin": "sounds/sfx-kit/swipes/swipe-medium-firm.wav"
+ },
+ {
+  "name": "whoosh-zip-out-medium-19",
+  "role": "whoosh",
+  "duration": 0.25,
+  "gain_db": 8.9,
+  "bytes": 6418,
+  "file": "10-sounds/whoosh/whoosh-zip-out-medium-19.mp3",
+  "origin": "sounds/sfx-kit/swishes-and-zips/zip-out-medium.wav"
+ },
+ {
+  "name": "whoosh-fast-hard-20",
+  "role": "whoosh",
+  "duration": 0.25,
+  "gain_db": 2.2,
+  "bytes": 6420,
+  "file": "10-sounds/whoosh/whoosh-fast-hard-20.mp3",
+  "origin": "sounds/sfx-kit/whooshes/whoosh-fast-hard.wav"
+ },
+ {
+  "name": "whoosh-fast-medium-21",
+  "role": "whoosh",
+  "duration": 0.22,
+  "gain_db": 6.7,
+  "bytes": 5900,
+  "file": "10-sounds/whoosh/whoosh-fast-medium-21.mp3",
+  "origin": "sounds/sfx-kit/whooshes/whoosh-fast-medium.wav"
+ },
+ {
+  "name": "whoosh-fast-soft-22",
+  "role": "whoosh",
+  "duration": 0.22,
+  "gain_db": 12.0,
+  "bytes": 5898,
+  "file": "10-sounds/whoosh/whoosh-fast-soft-22.mp3",
+  "origin": "sounds/sfx-kit/whooshes/whoosh-fast-soft.wav"
+ },
+ {
+  "name": "pop-fs-258269-mouth-pop-01",
+  "role": "pop",
+  "duration": 0.26,
+  "gain_db": 1.6,
+  "bytes": 6314,
+  "file": "10-sounds/pop/pop-fs-258269-mouth-pop-01.mp3",
+  "origin": "sounds/barty-motion-graphics/pop/fs-258269-mouth-pop.ogg"
+ },
+ {
+  "name": "pop-fs-447910-plop-02",
+  "role": "pop",
+  "duration": 0.24,
+  "gain_db": 1.0,
+  "bytes": 6314,
+  "file": "10-sounds/pop/pop-fs-447910-plop-02.mp3",
+  "origin": "sounds/barty-motion-graphics/pop/fs-447910-plop.ogg"
+ },
+ {
+  "name": "pop-fs-824189-pop-in-sfx-03",
+  "role": "pop",
+  "duration": 0.18,
+  "gain_db": 1.6,
+  "bytes": 4747,
+  "file": "10-sounds/pop/pop-fs-824189-pop-in-sfx-03.mp3",
+  "origin": "sounds/barty-motion-graphics/pop/fs-824189-pop-in-sfx.ogg"
+ },
+ {
+  "name": "pop-large-bubble-04",
+  "role": "pop",
+  "duration": 0.19,
+  "gain_db": 12.2,
+  "bytes": 5375,
+  "file": "10-sounds/pop/pop-large-bubble-04.mp3",
+  "origin": "sounds/sfx-kit/pops/pop-large-bubble.wav"
+ },
+ {
+  "name": "pop-medium-bubble-05",
+  "role": "pop",
+  "duration": 0.12,
+  "gain_db": 12.4,
+  "bytes": 3809,
+  "file": "10-sounds/pop/pop-medium-bubble-05.mp3",
+  "origin": "sounds/sfx-kit/pops/pop-medium-bubble.wav"
+ },
+ {
+  "name": "pop-large-in-06",
+  "role": "pop",
+  "duration": 0.11,
+  "gain_db": 7.7,
+  "bytes": 3804,
+  "file": "10-sounds/pop/pop-large-in-06.mp3",
+  "origin": "sounds/sfx-kit/pops/pop-large-in.wav"
+ },
+ {
+  "name": "pop-large-out-07",
+  "role": "pop",
+  "duration": 0.11,
+  "gain_db": 6.6,
+  "bytes": 3805,
+  "file": "10-sounds/pop/pop-large-out-07.mp3",
+  "origin": "sounds/sfx-kit/pops/pop-large-out.wav"
+ },
+ {
+  "name": "pop-small-bubble-08",
+  "role": "pop",
+  "duration": 0.08,
+  "gain_db": 14.5,
+  "bytes": 3285,
+  "file": "10-sounds/pop/pop-small-bubble-08.mp3",
+  "origin": "sounds/sfx-kit/pops/pop-small-bubble.wav"
+ },
+ {
+  "name": "pop-medium-out-09",
+  "role": "pop",
+  "duration": 0.07,
+  "gain_db": 7.2,
+  "bytes": 2761,
+  "file": "10-sounds/pop/pop-medium-out-09.mp3",
+  "origin": "sounds/sfx-kit/pops/pop-medium-out.wav"
+ },
+ {
+  "name": "pop-medium-in-10",
+  "role": "pop",
+  "duration": 0.06,
+  "gain_db": 8.1,
+  "bytes": 2760,
+  "file": "10-sounds/pop/pop-medium-in-10.mp3",
+  "origin": "sounds/sfx-kit/pops/pop-medium-in.wav"
+ },
+ {
+  "name": "pop-small-out-11",
+  "role": "pop",
+  "duration": 0.05,
+  "gain_db": 7.7,
+  "bytes": 2237,
+  "file": "10-sounds/pop/pop-small-out-11.mp3",
+  "origin": "sounds/sfx-kit/pops/pop-small-out.wav"
+ },
+ {
+  "name": "pop-eat-3-12",
+  "role": "pop",
+  "duration": 0.26,
+  "gain_db": 3.1,
+  "bytes": 6836,
+  "file": "10-sounds/pop/pop-eat-3-12.mp3",
+  "origin": "sounds/plinkfx/pickup/eat-3.ogg"
+ },
+ {
+  "name": "pop-eat-1-13",
+  "role": "pop",
+  "duration": 0.28,
+  "gain_db": 2.9,
+  "bytes": 6836,
+  "file": "10-sounds/pop/pop-eat-1-13.mp3",
+  "origin": "sounds/plinkfx/pickup/eat-1.ogg"
+ },
+ {
+  "name": "pop-eat-4-14",
+  "role": "pop",
+  "duration": 0.27,
+  "gain_db": 2.9,
+  "bytes": 6836,
+  "file": "10-sounds/pop/pop-eat-4-14.mp3",
+  "origin": "sounds/plinkfx/pickup/eat-4.ogg"
+ },
+ {
+  "name": "pop-eat-2-15",
+  "role": "pop",
+  "duration": 0.27,
+  "gain_db": 2.9,
+  "bytes": 6836,
+  "file": "10-sounds/pop/pop-eat-2-15.mp3",
+  "origin": "sounds/plinkfx/pickup/eat-2.ogg"
+ },
+ {
+  "name": "pop-kenney-interface-maximize-002-16",
+  "role": "pop",
+  "duration": 0.26,
+  "gain_db": -1.5,
+  "bytes": 6314,
+  "file": "10-sounds/pop/pop-kenney-interface-maximize-002-16.mp3",
+  "origin": "sounds/barty-motion-graphics/pop/kenney-interface-maximize-002.ogg"
+ },
+ {
+  "name": "pop-kenney-interface-maximize-001-17",
+  "role": "pop",
+  "duration": 0.25,
+  "gain_db": 1.4,
+  "bytes": 6314,
+  "file": "10-sounds/pop/pop-kenney-interface-maximize-001-17.mp3",
+  "origin": "sounds/barty-motion-graphics/pop/kenney-interface-maximize-001.ogg"
+ },
+ {
+  "name": "pop-xp-orb-1-18",
+  "role": "pop",
+  "duration": 0.26,
+  "gain_db": 3.0,
+  "bytes": 6836,
+  "file": "10-sounds/pop/pop-xp-orb-1-18.mp3",
+  "origin": "sounds/plinkfx/pickup/xp-orb-1.ogg"
+ },
+ {
+  "name": "pop-xp-orb-4-19",
+  "role": "pop",
+  "duration": 0.26,
+  "gain_db": 3.0,
+  "bytes": 6836,
+  "file": "10-sounds/pop/pop-xp-orb-4-19.mp3",
+  "origin": "sounds/plinkfx/pickup/xp-orb-4.ogg"
+ },
+ {
+  "name": "pop-xp-orb-3-20",
+  "role": "pop",
+  "duration": 0.27,
+  "gain_db": 2.9,
+  "bytes": 6836,
+  "file": "10-sounds/pop/pop-xp-orb-3-20.mp3",
+  "origin": "sounds/plinkfx/pickup/xp-orb-3.ogg"
+ },
+ {
+  "name": "click-kenney-interface-select-003-01",
+  "role": "click",
+  "duration": 0.2,
+  "gain_db": 1.5,
+  "bytes": 5269,
+  "file": "10-sounds/click/click-kenney-interface-select-003-01.mp3",
+  "origin": "sounds/barty-motion-graphics/click/kenney-interface-select-003.ogg"
+ },
+ {
+  "name": "click-clap-soft-02",
+  "role": "click",
+  "duration": 0.12,
+  "gain_db": 10.3,
+  "bytes": 3807,
+  "file": "10-sounds/click/click-clap-soft-02.mp3",
+  "origin": "sounds/sfx-kit/interface/click-clap-soft.wav"
+ },
+ {
+  "name": "click-clap-medium-03",
+  "role": "click",
+  "duration": 0.13,
+  "gain_db": 10.4,
+  "bytes": 3809,
+  "file": "10-sounds/click/click-clap-medium-03.mp3",
+  "origin": "sounds/sfx-kit/interface/click-clap-medium.wav"
+ },
+ {
+  "name": "click-clap-firm-04",
+  "role": "click",
+  "duration": 0.12,
+  "gain_db": 5.6,
+  "bytes": 3807,
+  "file": "10-sounds/click/click-clap-firm-04.mp3",
+  "origin": "sounds/sfx-kit/interface/click-clap-firm.wav"
+ },
+ {
+  "name": "click-snap-soft-05",
+  "role": "click",
+  "duration": 0.09,
+  "gain_db": 10.5,
+  "bytes": 3284,
+  "file": "10-sounds/click/click-snap-soft-05.mp3",
+  "origin": "sounds/sfx-kit/interface/click-snap-soft.wav"
+ },
+ {
+  "name": "click-snap-medium-06",
+  "role": "click",
+  "duration": 0.1,
+  "gain_db": 7.7,
+  "bytes": 3286,
+  "file": "10-sounds/click/click-snap-medium-06.mp3",
+  "origin": "sounds/sfx-kit/interface/click-snap-medium.wav"
+ },
+ {
+  "name": "click-snap-firm-07",
+  "role": "click",
+  "duration": 0.1,
+  "gain_db": 7.0,
+  "bytes": 3284,
+  "file": "10-sounds/click/click-snap-firm-07.mp3",
+  "origin": "sounds/sfx-kit/interface/click-snap-firm.wav"
+ },
+ {
+  "name": "click-select-2-08",
+  "role": "click",
+  "duration": 0.1,
+  "gain_db": 3.5,
+  "bytes": 3179,
+  "file": "10-sounds/click/click-select-2-08.mp3",
+  "origin": "sounds/plinkfx/ui/select-2.ogg"
+ },
+ {
+  "name": "click-select-4-09",
+  "role": "click",
+  "duration": 0.1,
+  "gain_db": 3.5,
+  "bytes": 3179,
+  "file": "10-sounds/click/click-select-4-09.mp3",
+  "origin": "sounds/plinkfx/ui/select-4.ogg"
+ },
+ {
+  "name": "click-select-3-10",
+  "role": "click",
+  "duration": 0.1,
+  "gain_db": 3.3,
+  "bytes": 3179,
+  "file": "10-sounds/click/click-select-3-10.mp3",
+  "origin": "sounds/plinkfx/ui/select-3.ogg"
+ },
+ {
+  "name": "click-select-1-11",
+  "role": "click",
+  "duration": 0.12,
+  "gain_db": 3.5,
+  "bytes": 3702,
+  "file": "10-sounds/click/click-select-1-11.mp3",
+  "origin": "sounds/plinkfx/ui/select-1.ogg"
+ },
+ {
+  "name": "click-mouse-soft-12",
+  "role": "click",
+  "duration": 0.1,
+  "gain_db": 11.5,
+  "bytes": 3285,
+  "file": "10-sounds/click/click-mouse-soft-12.mp3",
+  "origin": "sounds/sfx-kit/interface/click-mouse-soft.wav"
+ },
+ {
+  "name": "click-kenney-interface-click-001-13",
+  "role": "click",
+  "duration": 0.05,
+  "gain_db": 2.1,
+  "bytes": 2134,
+  "file": "10-sounds/click/click-kenney-interface-click-001-13.mp3",
+  "origin": "sounds/barty-motion-graphics/click/kenney-interface-click-001.ogg"
+ },
+ {
+  "name": "click-mouse-firm-14",
+  "role": "click",
+  "duration": 0.09,
+  "gain_db": 8.7,
+  "bytes": 3285,
+  "file": "10-sounds/click/click-mouse-firm-14.mp3",
+  "origin": "sounds/sfx-kit/interface/click-mouse-firm.wav"
+ },
+ {
+  "name": "click-mouse-medium-15",
+  "role": "click",
+  "duration": 0.09,
+  "gain_db": 10.2,
+  "bytes": 3287,
+  "file": "10-sounds/click/click-mouse-medium-15.mp3",
+  "origin": "sounds/sfx-kit/interface/click-mouse-medium.wav"
+ },
+ {
+  "name": "click-select-soft-2-16",
+  "role": "click",
+  "duration": 0.09,
+  "gain_db": 5.5,
+  "bytes": 3179,
+  "file": "10-sounds/click/click-select-soft-2-16.mp3",
+  "origin": "sounds/plinkfx/ui/select-soft-2.ogg"
+ },
+ {
+  "name": "click-select-soft-4-17",
+  "role": "click",
+  "duration": 0.09,
+  "gain_db": 5.7,
+  "bytes": 3179,
+  "file": "10-sounds/click/click-select-soft-4-17.mp3",
+  "origin": "sounds/plinkfx/ui/select-soft-4.ogg"
+ },
+ {
+  "name": "click-select-soft-3-18",
+  "role": "click",
+  "duration": 0.07,
+  "gain_db": 5.5,
+  "bytes": 2657,
+  "file": "10-sounds/click/click-select-soft-3-18.mp3",
+  "origin": "sounds/plinkfx/ui/select-soft-3.ogg"
+ },
+ {
+  "name": "click-select-soft-1-19",
+  "role": "click",
+  "duration": 0.07,
+  "gain_db": 5.6,
+  "bytes": 2657,
+  "file": "10-sounds/click/click-select-soft-1-19.mp3",
+  "origin": "sounds/plinkfx/ui/select-soft-1.ogg"
+ },
+ {
+  "name": "click-20",
+  "role": "click",
+  "duration": 0.07,
+  "gain_db": 3.7,
+  "bytes": 2657,
+  "file": "10-sounds/click/click-20.mp3",
+  "origin": "sounds/plinkfx/ui/click-3.ogg"
+ },
+ {
+  "name": "click-21",
+  "role": "click",
+  "duration": 0.07,
+  "gain_db": 4.5,
+  "bytes": 2657,
+  "file": "10-sounds/click/click-21.mp3",
+  "origin": "sounds/plinkfx/ui/click-1.ogg"
+ },
+ {
+  "name": "click-22",
+  "role": "click",
+  "duration": 0.06,
+  "gain_db": 4.9,
+  "bytes": 2657,
+  "file": "10-sounds/click/click-22.mp3",
+  "origin": "sounds/plinkfx/ui/click-2.ogg"
+ },
+ {
+  "name": "click-23",
+  "role": "click",
+  "duration": 0.06,
+  "gain_db": 2.8,
+  "bytes": 2657,
+  "file": "10-sounds/click/click-23.mp3",
+  "origin": "sounds/plinkfx/ui/click-4.ogg"
+ },
+ {
+  "name": "click-tap-2-24",
+  "role": "click",
+  "duration": 0.05,
+  "gain_db": 3.0,
+  "bytes": 2657,
+  "file": "10-sounds/click/click-tap-2-24.mp3",
+  "origin": "sounds/plinkfx/ui/tap-2.ogg"
+ },
+ {
+  "name": "riser-2s-soft-01",
+  "role": "riser",
+  "duration": 1.39,
+  "gain_db": 16.0,
+  "bytes": 29405,
+  "file": "10-sounds/riser/riser-2s-soft-01.mp3",
+  "origin": "sounds/sfx-kit/risers-and-fallers/riser-2s-soft.wav"
+ },
+ {
+  "name": "riser-2s-strong-02",
+  "role": "riser",
+  "duration": 1.66,
+  "gain_db": 12.0,
+  "bytes": 34631,
+  "file": "10-sounds/riser/riser-2s-strong-02.mp3",
+  "origin": "sounds/sfx-kit/risers-and-fallers/riser-2s-strong.wav"
+ },
+ {
+  "name": "riser-fs-685256-riser-sound-effect-short-wav-03",
+  "role": "riser",
+  "duration": 2.27,
+  "gain_db": 1.0,
+  "bytes": 46543,
+  "file": "10-sounds/riser/riser-fs-685256-riser-sound-effect-short-wav-03.mp3",
+  "origin": "sounds/barty-motion-graphics/riser/fs-685256-riser-sound-effect-short-wav.ogg"
+ },
+ {
+  "name": "riser-1s-strong-04",
+  "role": "riser",
+  "duration": 0.87,
+  "gain_db": 11.5,
+  "bytes": 18958,
+  "file": "10-sounds/riser/riser-1s-strong-04.mp3",
+  "origin": "sounds/sfx-kit/risers-and-fallers/riser-1s-strong.wav"
+ },
+ {
+  "name": "riser-1s-soft-05",
+  "role": "riser",
+  "duration": 0.78,
+  "gain_db": 16.7,
+  "bytes": 16866,
+  "file": "10-sounds/riser/riser-1s-soft-05.mp3",
+  "origin": "sounds/sfx-kit/risers-and-fallers/riser-1s-soft.wav"
+ },
+ {
+  "name": "riser-kenney-digital-powerup1-06",
+  "role": "riser",
+  "duration": 0.95,
+  "gain_db": 1.3,
+  "bytes": 20420,
+  "file": "10-sounds/riser/riser-kenney-digital-powerup1-06.mp3",
+  "origin": "sounds/barty-motion-graphics/riser/kenney-digital-powerup1.ogg"
+ },
+ {
+  "name": "riser-kenney-digital-powerup3-07",
+  "role": "riser",
+  "duration": 0.86,
+  "gain_db": 1.6,
+  "bytes": 18330,
+  "file": "10-sounds/riser/riser-kenney-digital-powerup3-07.mp3",
+  "origin": "sounds/barty-motion-graphics/riser/kenney-digital-powerup3.ogg"
+ },
+ {
+  "name": "riser-faller-2s-soft-08",
+  "role": "riser",
+  "duration": 0.95,
+  "gain_db": 15.7,
+  "bytes": 20524,
+  "file": "10-sounds/riser/riser-faller-2s-soft-08.mp3",
+  "origin": "sounds/sfx-kit/risers-and-fallers/faller-2s-soft.wav"
+ },
+ {
+  "name": "riser-faller-2s-strong-09",
+  "role": "riser",
+  "duration": 1.25,
+  "gain_db": 10.2,
+  "bytes": 26273,
+  "file": "10-sounds/riser/riser-faller-2s-strong-09.mp3",
+  "origin": "sounds/sfx-kit/risers-and-fallers/faller-2s-strong.wav"
+ },
+ {
+  "name": "riser-fs867126-10",
+  "role": "riser",
+  "duration": 1.89,
+  "gain_db": 1.8,
+  "bytes": 39228,
+  "file": "10-sounds/riser/riser-fs867126-10.mp3",
+  "origin": "sounds/barty-motion-graphics/riser/fs867126.ogg"
+ },
+ {
+  "name": "riser-faller-1s-strong-11",
+  "role": "riser",
+  "duration": 0.65,
+  "gain_db": 11.0,
+  "bytes": 14257,
+  "file": "10-sounds/riser/riser-faller-1s-strong-11.mp3",
+  "origin": "sounds/sfx-kit/risers-and-fallers/faller-1s-strong.wav"
+ },
+ {
+  "name": "riser-faller-1s-soft-12",
+  "role": "riser",
+  "duration": 0.59,
+  "gain_db": 13.7,
+  "bytes": 13210,
+  "file": "10-sounds/riser/riser-faller-1s-soft-12.mp3",
+  "origin": "sounds/sfx-kit/risers-and-fallers/faller-1s-soft.wav"
+ },
+ {
+  "name": "riser-cc0-tdm-13",
+  "role": "riser",
+  "duration": 1.79,
+  "gain_db": 3.2,
+  "bytes": 37138,
+  "file": "10-sounds/riser/riser-cc0-tdm-13.mp3",
+  "origin": "sounds/lavender-cc0-sounds/warfork-cc0/sounds/trailer/cc0-tdm.ogg"
+ },
+ {
+  "name": "riser-cc0-headhunt-14",
+  "role": "riser",
+  "duration": 1.18,
+  "gain_db": -1.0,
+  "bytes": 25165,
+  "file": "10-sounds/riser/riser-cc0-headhunt-14.mp3",
+  "origin": "sounds/lavender-cc0-sounds/warfork-cc0/sounds/trailer/MaxCarnage_cc0_processed/CC0_HeadHunt.wav"
+ },
+ {
+  "name": "riser-cc0-dual-15",
+  "role": "riser",
+  "duration": 1.25,
+  "gain_db": -1.0,
+  "bytes": 26210,
+  "file": "10-sounds/riser/riser-cc0-dual-15.mp3",
+  "origin": "sounds/lavender-cc0-sounds/warfork-cc0/sounds/trailer/MaxCarnage_cc0_processed/CC0_Dual.wav"
+ },
+ {
+  "name": "riser-cc0-welcome-16",
+  "role": "riser",
+  "duration": 1.93,
+  "gain_db": 3.2,
+  "bytes": 39751,
+  "file": "10-sounds/riser/riser-cc0-welcome-16.mp3",
+  "origin": "sounds/lavender-cc0-sounds/warfork-cc0/sounds/trailer/cc0-welcome.ogg"
+ },
+ {
+  "name": "transition-transform-deflate-01",
+  "role": "transition",
+  "duration": 0.89,
+  "gain_db": 17.8,
+  "bytes": 18960,
+  "file": "10-sounds/transition/transition-transform-deflate-01.mp3",
+  "origin": "sounds/sfx-kit/shape-changes/transform-deflate.wav"
+ },
+ {
+  "name": "transition-transform-inflate-02",
+  "role": "transition",
+  "duration": 0.89,
+  "gain_db": 17.4,
+  "bytes": 19482,
+  "file": "10-sounds/transition/transition-transform-inflate-02.mp3",
+  "origin": "sounds/sfx-kit/shape-changes/transform-inflate.wav"
+ },
+ {
+  "name": "transition-transform-morph-03",
+  "role": "transition",
+  "duration": 0.8,
+  "gain_db": 18.6,
+  "bytes": 17390,
+  "file": "10-sounds/transition/transition-transform-morph-03.mp3",
+  "origin": "sounds/sfx-kit/shape-changes/transform-morph.wav"
+ },
+ {
+  "name": "transition-transform-empty-04",
+  "role": "transition",
+  "duration": 0.95,
+  "gain_db": 17.1,
+  "bytes": 20525,
+  "file": "10-sounds/transition/transition-transform-empty-04.mp3",
+  "origin": "sounds/sfx-kit/shape-changes/transform-empty.wav"
+ },
+ {
+  "name": "transition-transform-grow-05",
+  "role": "transition",
+  "duration": 0.69,
+  "gain_db": 16.6,
+  "bytes": 15300,
+  "file": "10-sounds/transition/transition-transform-grow-05.mp3",
+  "origin": "sounds/sfx-kit/shape-changes/transform-grow.wav"
+ },
+ {
+  "name": "transition-transform-shrink-06",
+  "role": "transition",
+  "duration": 0.6,
+  "gain_db": 16.8,
+  "bytes": 13734,
+  "file": "10-sounds/transition/transition-transform-shrink-06.mp3",
+  "origin": "sounds/sfx-kit/shape-changes/transform-shrink.wav"
+ },
+ {
+  "name": "transition-transform-stretch-07",
+  "role": "transition",
+  "duration": 0.6,
+  "gain_db": 19.5,
+  "bytes": 13213,
+  "file": "10-sounds/transition/transition-transform-stretch-07.mp3",
+  "origin": "sounds/sfx-kit/shape-changes/transform-stretch.wav"
+ },
+ {
+  "name": "transition-transform-fill-08",
+  "role": "transition",
+  "duration": 1.21,
+  "gain_db": 17.5,
+  "bytes": 25749,
+  "file": "10-sounds/transition/transition-transform-fill-08.mp3",
+  "origin": "sounds/sfx-kit/shape-changes/transform-fill.wav"
+ },
+ {
+  "name": "transition-digital-glitch-clear-09",
+  "role": "transition",
+  "duration": 0.24,
+  "gain_db": 19.3,
+  "bytes": 6424,
+  "file": "10-sounds/transition/transition-digital-glitch-clear-09.mp3",
+  "origin": "sounds/sfx-kit/digital/digital-glitch-clear.wav"
+ },
+ {
+  "name": "transition-digital-glitch-subtle-10",
+  "role": "transition",
+  "duration": 0.16,
+  "gain_db": 23.1,
+  "bytes": 4858,
+  "file": "10-sounds/transition/transition-digital-glitch-subtle-10.mp3",
+  "origin": "sounds/sfx-kit/digital/digital-glitch-subtle.wav"
+ },
+ {
+  "name": "transition-digital-power-down-11",
+  "role": "transition",
+  "duration": 0.75,
+  "gain_db": 13.5,
+  "bytes": 16349,
+  "file": "10-sounds/transition/transition-digital-power-down-11.mp3",
+  "origin": "sounds/sfx-kit/digital/digital-power-down.wav"
+ },
+ {
+  "name": "transition-digital-interference-12",
+  "role": "transition",
+  "duration": 0.87,
+  "gain_db": 17.3,
+  "bytes": 18963,
+  "file": "10-sounds/transition/transition-digital-interference-12.mp3",
+  "origin": "sounds/sfx-kit/digital/digital-interference.wav"
+ },
+ {
+  "name": "transition-digital-scan-subtle-13",
+  "role": "transition",
+  "duration": 0.81,
+  "gain_db": 24.0,
+  "bytes": 17394,
+  "file": "10-sounds/transition/transition-digital-scan-subtle-13.mp3",
+  "origin": "sounds/sfx-kit/digital/digital-scan-subtle.wav"
+ },
+ {
+  "name": "transition-fs-702773-swipe-wav-14",
+  "role": "transition",
+  "duration": 0.43,
+  "gain_db": 1.6,
+  "bytes": 9971,
+  "file": "10-sounds/transition/transition-fs-702773-swipe-wav-14.mp3",
+  "origin": "sounds/barty-motion-graphics/transition/fs-702773-swipe-wav.ogg"
+ },
+ {
+  "name": "transition-digital-scan-clear-15",
+  "role": "transition",
+  "duration": 0.84,
+  "gain_db": 20.3,
+  "bytes": 18438,
+  "file": "10-sounds/transition/transition-digital-scan-clear-15.mp3",
+  "origin": "sounds/sfx-kit/digital/digital-scan-clear.wav"
+ },
+ {
+  "name": "transition-digital-breach-16",
+  "role": "transition",
+  "duration": 0.92,
+  "gain_db": 23.0,
+  "bytes": 20002,
+  "file": "10-sounds/transition/transition-digital-breach-16.mp3",
+  "origin": "sounds/sfx-kit/digital/digital-breach.wav"
+ },
+ {
+  "name": "transition-digital-scramble-17",
+  "role": "transition",
+  "duration": 0.96,
+  "gain_db": 22.9,
+  "bytes": 20526,
+  "file": "10-sounds/transition/transition-digital-scramble-17.mp3",
+  "origin": "sounds/sfx-kit/digital/digital-scramble.wav"
+ },
+ {
+  "name": "transition-kenney-interface-scroll-001-18",
+  "role": "transition",
+  "duration": 0.96,
+  "gain_db": 1.1,
+  "bytes": 20420,
+  "file": "10-sounds/transition/transition-kenney-interface-scroll-001-18.mp3",
+  "origin": "sounds/barty-motion-graphics/transition/kenney-interface-scroll-001.ogg"
+ },
+ {
+  "name": "impact-deep-firm-01",
+  "role": "impact",
+  "duration": 0.9,
+  "gain_db": 9.3,
+  "bytes": 19481,
+  "file": "10-sounds/impact/impact-deep-firm-01.mp3",
+  "origin": "sounds/sfx-kit/impacts/impact-deep-firm.wav"
+ },
+ {
+  "name": "impact-bass-sub-drop-short-02",
+  "role": "impact",
+  "duration": 1.15,
+  "gain_db": 19.3,
+  "bytes": 24186,
+  "file": "10-sounds/impact/impact-bass-sub-drop-short-02.mp3",
+  "origin": "sounds/sfx-kit/booms-and-bass/bass-sub-drop-short.wav"
+ },
+ {
+  "name": "impact-boom-hit-soft-03",
+  "role": "impact",
+  "duration": 0.54,
+  "gain_db": 19.0,
+  "bytes": 12164,
+  "file": "10-sounds/impact/impact-boom-hit-soft-03.mp3",
+  "origin": "sounds/sfx-kit/booms-and-bass/boom-hit-soft.wav"
+ },
+ {
+  "name": "impact-deep-hard-04",
+  "role": "impact",
+  "duration": 0.88,
+  "gain_db": 4.8,
+  "bytes": 18959,
+  "file": "10-sounds/impact/impact-deep-hard-04.mp3",
+  "origin": "sounds/sfx-kit/impacts/impact-deep-hard.wav"
+ },
+ {
+  "name": "impact-hit-heavy-1-05",
+  "role": "impact",
+  "duration": 0.63,
+  "gain_db": 2.9,
+  "bytes": 13628,
+  "file": "10-sounds/impact/impact-hit-heavy-1-05.mp3",
+  "origin": "sounds/plinkfx/hit/hit-heavy-1.ogg"
+ },
+ {
+  "name": "impact-hit-heavy-3-06",
+  "role": "impact",
+  "duration": 0.62,
+  "gain_db": 2.7,
+  "bytes": 13628,
+  "file": "10-sounds/impact/impact-hit-heavy-3-06.mp3",
+  "origin": "sounds/plinkfx/hit/hit-heavy-3.ogg"
+ },
+ {
+  "name": "impact-hit-heavy-4-07",
+  "role": "impact",
+  "duration": 0.63,
+  "gain_db": 2.7,
+  "bytes": 14151,
+  "file": "10-sounds/impact/impact-hit-heavy-4-07.mp3",
+  "origin": "sounds/plinkfx/hit/hit-heavy-4.ogg"
+ },
+ {
+  "name": "impact-hit-heavy-2-08",
+  "role": "impact",
+  "duration": 0.61,
+  "gain_db": 2.8,
+  "bytes": 13628,
+  "file": "10-sounds/impact/impact-hit-heavy-2-08.mp3",
+  "origin": "sounds/plinkfx/hit/hit-heavy-2.ogg"
+ },
+ {
+  "name": "impact-deep-soft-09",
+  "role": "impact",
+  "duration": 0.93,
+  "gain_db": 11.8,
+  "bytes": 20004,
+  "file": "10-sounds/impact/impact-deep-soft-09.mp3",
+  "origin": "sounds/sfx-kit/impacts/impact-deep-soft.wav"
+ },
+ {
+  "name": "impact-boom-hit-medium-10",
+  "role": "impact",
+  "duration": 1.01,
+  "gain_db": 13.6,
+  "bytes": 21570,
+  "file": "10-sounds/impact/impact-boom-hit-medium-10.mp3",
+  "origin": "sounds/sfx-kit/booms-and-bass/boom-hit-medium.wav"
+ },
+ {
+  "name": "impact-sword-hit-4-11",
+  "role": "impact",
+  "duration": 0.57,
+  "gain_db": 3.0,
+  "bytes": 12583,
+  "file": "10-sounds/impact/impact-sword-hit-4-11.mp3",
+  "origin": "sounds/plinkfx/hit/sword-hit-4.ogg"
+ },
+ {
+  "name": "impact-sword-hit-3-12",
+  "role": "impact",
+  "duration": 0.52,
+  "gain_db": 2.9,
+  "bytes": 12061,
+  "file": "10-sounds/impact/impact-sword-hit-3-12.mp3",
+  "origin": "sounds/plinkfx/hit/sword-hit-3.ogg"
+ },
+ {
+  "name": "impact-sword-hit-2-13",
+  "role": "impact",
+  "duration": 0.4,
+  "gain_db": 3.2,
+  "bytes": 9449,
+  "file": "10-sounds/impact/impact-sword-hit-2-13.mp3",
+  "origin": "sounds/plinkfx/hit/sword-hit-2.ogg"
+ },
+ {
+  "name": "impact-sword-hit-1-14",
+  "role": "impact",
+  "duration": 0.46,
+  "gain_db": 2.9,
+  "bytes": 10494,
+  "file": "10-sounds/impact/impact-sword-hit-1-14.mp3",
+  "origin": "sounds/plinkfx/hit/sword-hit-1.ogg"
+ },
+ {
+  "name": "impact-bass-808-medium-15",
+  "role": "impact",
+  "duration": 1.44,
+  "gain_db": 16.1,
+  "bytes": 30452,
+  "file": "10-sounds/impact/impact-bass-808-medium-15.mp3",
+  "origin": "sounds/sfx-kit/booms-and-bass/bass-808-medium.wav"
+ },
+ {
+  "name": "impact-bass-808-short-16",
+  "role": "impact",
+  "duration": 0.67,
+  "gain_db": 15.9,
+  "bytes": 14777,
+  "file": "10-sounds/impact/impact-bass-808-short-16.mp3",
+  "origin": "sounds/sfx-kit/booms-and-bass/bass-808-short.wav"
+ },
+ {
+  "name": "impact-punch-4-17",
+  "role": "impact",
+  "duration": 0.42,
+  "gain_db": 2.7,
+  "bytes": 9971,
+  "file": "10-sounds/impact/impact-punch-4-17.mp3",
+  "origin": "sounds/plinkfx/hit/punch-4.ogg"
+ },
+ {
+  "name": "impact-bass-rumble-short-18",
+  "role": "impact",
+  "duration": 1.5,
+  "gain_db": 11.5,
+  "bytes": 31499,
+  "file": "10-sounds/impact/impact-bass-rumble-short-18.mp3",
+  "origin": "sounds/sfx-kit/booms-and-bass/bass-rumble-short.wav"
+ },
+ {
+  "name": "impact-punch-1-19",
+  "role": "impact",
+  "duration": 0.42,
+  "gain_db": 2.4,
+  "bytes": 9449,
+  "file": "10-sounds/impact/impact-punch-1-19.mp3",
+  "origin": "sounds/plinkfx/hit/punch-1.ogg"
+ },
+ {
+  "name": "impact-hit-3-20",
+  "role": "impact",
+  "duration": 0.44,
+  "gain_db": 3.0,
+  "bytes": 9971,
+  "file": "10-sounds/impact/impact-hit-3-20.mp3",
+  "origin": "sounds/plinkfx/hit/hit-3.ogg"
+ },
+ {
+  "name": "impact-hit-1-21",
+  "role": "impact",
+  "duration": 0.37,
+  "gain_db": 2.9,
+  "bytes": 8926,
+  "file": "10-sounds/impact/impact-hit-1-21.mp3",
+  "origin": "sounds/plinkfx/hit/hit-1.ogg"
+ },
+ {
+  "name": "impact-punch-3-22",
+  "role": "impact",
+  "duration": 0.42,
+  "gain_db": 2.7,
+  "bytes": 9449,
+  "file": "10-sounds/impact/impact-punch-3-22.mp3",
+  "origin": "sounds/plinkfx/hit/punch-3.ogg"
+ },
+ {
+  "name": "correct-ding-correct-1-01",
+  "role": "correct",
+  "duration": 0.69,
+  "gain_db": 13.0,
+  "bytes": 15196,
+  "file": "10-sounds/correct/correct-ding-correct-1-01.mp3",
+  "origin": "sounds/plinkfx/alert/ding-correct-1.ogg"
+ },
+ {
+  "name": "correct-notification-success-chime-02",
+  "role": "correct",
+  "duration": 0.63,
+  "gain_db": 19.5,
+  "bytes": 14267,
+  "file": "10-sounds/correct/correct-notification-success-chime-02.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-success-chime.wav"
+ },
+ {
+  "name": "correct-ding-correct-3-03",
+  "role": "correct",
+  "duration": 0.7,
+  "gain_db": 12.3,
+  "bytes": 15196,
+  "file": "10-sounds/correct/correct-ding-correct-3-03.mp3",
+  "origin": "sounds/plinkfx/alert/ding-correct-3.ogg"
+ },
+ {
+  "name": "correct-notification-success-ding-ding-04",
+  "role": "correct",
+  "duration": 0.62,
+  "gain_db": 20.0,
+  "bytes": 13748,
+  "file": "10-sounds/correct/correct-notification-success-ding-ding-04.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-success-ding-ding.wav"
+ },
+ {
+  "name": "correct-ding-correct-2-05",
+  "role": "correct",
+  "duration": 0.73,
+  "gain_db": 12.5,
+  "bytes": 15718,
+  "file": "10-sounds/correct/correct-ding-correct-2-05.mp3",
+  "origin": "sounds/plinkfx/alert/ding-correct-2.ogg"
+ },
+ {
+  "name": "correct-fs-571513-soft-notifications-bell-ding-d-06",
+  "role": "correct",
+  "duration": 0.68,
+  "gain_db": 2.4,
+  "bytes": 15196,
+  "file": "10-sounds/correct/correct-fs-571513-soft-notifications-bell-ding-d-06.mp3",
+  "origin": "sounds/barty-motion-graphics/ding/fs-571513-soft-notifications-bell-ding-d.ogg"
+ },
+ {
+  "name": "correct-notification-success-warm-07",
+  "role": "correct",
+  "duration": 0.48,
+  "gain_db": 16.1,
+  "bytes": 11131,
+  "file": "10-sounds/correct/correct-notification-success-warm-07.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-success-warm.wav"
+ },
+ {
+  "name": "correct-ding-correct-4-08",
+  "role": "correct",
+  "duration": 0.55,
+  "gain_db": 12.3,
+  "bytes": 12583,
+  "file": "10-sounds/correct/correct-ding-correct-4-08.mp3",
+  "origin": "sounds/plinkfx/alert/ding-correct-4.ogg"
+ },
+ {
+  "name": "correct-notification-success-bubble-09",
+  "role": "correct",
+  "duration": 0.43,
+  "gain_db": 18.9,
+  "bytes": 10088,
+  "file": "10-sounds/correct/correct-notification-success-bubble-09.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-success-bubble.wav"
+ },
+ {
+  "name": "correct-notification-success-sparkle-10",
+  "role": "correct",
+  "duration": 0.45,
+  "gain_db": 19.1,
+  "bytes": 10612,
+  "file": "10-sounds/correct/correct-notification-success-sparkle-10.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-success-sparkle.wav"
+ },
+ {
+  "name": "correct-notification-success-clear-11",
+  "role": "correct",
+  "duration": 0.44,
+  "gain_db": 17.0,
+  "bytes": 10087,
+  "file": "10-sounds/correct/correct-notification-success-clear-11.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-success-clear.wav"
+ },
+ {
+  "name": "correct-notification-success-pluck-12",
+  "role": "correct",
+  "duration": 0.78,
+  "gain_db": 17.2,
+  "bytes": 17401,
+  "file": "10-sounds/correct/correct-notification-success-pluck-12.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-success-pluck.wav"
+ },
+ {
+  "name": "correct-notification-success-flourish-13",
+  "role": "correct",
+  "duration": 0.41,
+  "gain_db": 16.9,
+  "bytes": 9568,
+  "file": "10-sounds/correct/correct-notification-success-flourish-13.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-success-flourish.wav"
+ },
+ {
+  "name": "correct-notification-success-soft-14",
+  "role": "correct",
+  "duration": 0.4,
+  "gain_db": 18.5,
+  "bytes": 9564,
+  "file": "10-sounds/correct/correct-notification-success-soft-14.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-success-soft.wav"
+ },
+ {
+  "name": "correct-notification-success-fanfare-15",
+  "role": "correct",
+  "duration": 0.43,
+  "gain_db": 14.2,
+  "bytes": 10089,
+  "file": "10-sounds/correct/correct-notification-success-fanfare-15.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-success-fanfare.wav"
+ },
+ {
+  "name": "correct-merge-3-16",
+  "role": "correct",
+  "duration": 0.52,
+  "gain_db": 4.9,
+  "bytes": 11538,
+  "file": "10-sounds/correct/correct-merge-3-16.mp3",
+  "origin": "sounds/plinkfx/puzzle/merge-3.ogg"
+ },
+ {
+  "name": "correct-ring-4-17",
+  "role": "correct",
+  "duration": 0.5,
+  "gain_db": 9.4,
+  "bytes": 11538,
+  "file": "10-sounds/correct/correct-ring-4-17.mp3",
+  "origin": "sounds/plinkfx/pickup/ring-4.ogg"
+ },
+ {
+  "name": "correct-line-clear-4-18",
+  "role": "correct",
+  "duration": 0.59,
+  "gain_db": 8.4,
+  "bytes": 13106,
+  "file": "10-sounds/correct/correct-line-clear-4-18.mp3",
+  "origin": "sounds/plinkfx/puzzle/line-clear-4.ogg"
+ },
+ {
+  "name": "correct-gem-1-19",
+  "role": "correct",
+  "duration": 0.6,
+  "gain_db": 8.8,
+  "bytes": 13628,
+  "file": "10-sounds/correct/correct-gem-1-19.mp3",
+  "origin": "sounds/plinkfx/pickup/gem-1.ogg"
+ },
+ {
+  "name": "correct-line-clear-3-20",
+  "role": "correct",
+  "duration": 0.57,
+  "gain_db": 8.0,
+  "bytes": 12583,
+  "file": "10-sounds/correct/correct-line-clear-3-20.mp3",
+  "origin": "sounds/plinkfx/puzzle/line-clear-3.ogg"
+ },
+ {
+  "name": "correct-merge-4-21",
+  "role": "correct",
+  "duration": 0.5,
+  "gain_db": 5.0,
+  "bytes": 11538,
+  "file": "10-sounds/correct/correct-merge-4-21.mp3",
+  "origin": "sounds/plinkfx/puzzle/merge-4.ogg"
+ },
+ {
+  "name": "correct-invincible-1-22",
+  "role": "correct",
+  "duration": 0.9,
+  "gain_db": 10.6,
+  "bytes": 19375,
+  "file": "10-sounds/correct/correct-invincible-1-22.mp3",
+  "origin": "sounds/plinkfx/powerup/invincible-1.ogg"
+ },
+ {
+  "name": "error-notification-error-clear-01",
+  "role": "error",
+  "duration": 0.67,
+  "gain_db": 16.4,
+  "bytes": 14787,
+  "file": "10-sounds/error/error-notification-error-clear-01.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-error-clear.wav"
+ },
+ {
+  "name": "error-notification-failure-thud-02",
+  "role": "error",
+  "duration": 0.68,
+  "gain_db": 17.6,
+  "bytes": 15311,
+  "file": "10-sounds/error/error-notification-failure-thud-02.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-failure-thud.wav"
+ },
+ {
+  "name": "error-notification-failure-minor-03",
+  "role": "error",
+  "duration": 0.56,
+  "gain_db": 19.2,
+  "bytes": 12699,
+  "file": "10-sounds/error/error-notification-failure-minor-03.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-failure-minor.wav"
+ },
+ {
+  "name": "error-notification-failure-low-04",
+  "role": "error",
+  "duration": 0.5,
+  "gain_db": 18.3,
+  "bytes": 11652,
+  "file": "10-sounds/error/error-notification-failure-low-04.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-failure-low.wav"
+ },
+ {
+  "name": "error-notification-error-soft-05",
+  "role": "error",
+  "duration": 0.44,
+  "gain_db": 17.8,
+  "bytes": 10084,
+  "file": "10-sounds/error/error-notification-error-soft-05.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-error-soft.wav"
+ },
+ {
+  "name": "error-notification-failure-deflate-06",
+  "role": "error",
+  "duration": 0.48,
+  "gain_db": 18.5,
+  "bytes": 11134,
+  "file": "10-sounds/error/error-notification-failure-deflate-06.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-failure-deflate.wav"
+ },
+ {
+  "name": "error-buzzer-wrong-2-07",
+  "role": "error",
+  "duration": 0.54,
+  "gain_db": 12.9,
+  "bytes": 12061,
+  "file": "10-sounds/error/error-buzzer-wrong-2-07.mp3",
+  "origin": "sounds/plinkfx/alert/buzzer-wrong-2.ogg"
+ },
+ {
+  "name": "error-buzzer-wrong-4-08",
+  "role": "error",
+  "duration": 0.54,
+  "gain_db": 12.9,
+  "bytes": 12061,
+  "file": "10-sounds/error/error-buzzer-wrong-4-08.mp3",
+  "origin": "sounds/plinkfx/alert/buzzer-wrong-4.ogg"
+ },
+ {
+  "name": "error-buzzer-wrong-3-09",
+  "role": "error",
+  "duration": 0.53,
+  "gain_db": 12.8,
+  "bytes": 12061,
+  "file": "10-sounds/error/error-buzzer-wrong-3-09.mp3",
+  "origin": "sounds/plinkfx/alert/buzzer-wrong-3.ogg"
+ },
+ {
+  "name": "error-notification-failure-wobble-10",
+  "role": "error",
+  "duration": 0.35,
+  "gain_db": 18.8,
+  "bytes": 8521,
+  "file": "10-sounds/error/error-notification-failure-wobble-10.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-failure-wobble.wav"
+ },
+ {
+  "name": "error-buzzer-wrong-1-11",
+  "role": "error",
+  "duration": 0.53,
+  "gain_db": 13.0,
+  "bytes": 12061,
+  "file": "10-sounds/error/error-buzzer-wrong-1-11.mp3",
+  "origin": "sounds/plinkfx/alert/buzzer-wrong-1.ogg"
+ },
+ {
+  "name": "error-notification-failure-fall-12",
+  "role": "error",
+  "duration": 0.88,
+  "gain_db": 18.5,
+  "bytes": 18968,
+  "file": "10-sounds/error/error-notification-failure-fall-12.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-failure-fall.wav"
+ },
+ {
+  "name": "error-notification-failure-pluck-13",
+  "role": "error",
+  "duration": 0.25,
+  "gain_db": 12.6,
+  "bytes": 6430,
+  "file": "10-sounds/error/error-notification-failure-pluck-13.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-failure-pluck.wav"
+ },
+ {
+  "name": "error-notification-failure-knock-14",
+  "role": "error",
+  "duration": 0.26,
+  "gain_db": 12.6,
+  "bytes": 6430,
+  "file": "10-sounds/error/error-notification-failure-knock-14.mp3",
+  "origin": "sounds/sfx-kit/notifications/notification-failure-knock.wav"
+ },
+ {
+  "name": "error-merge-3-15",
+  "role": "error",
+  "duration": 0.52,
+  "gain_db": 4.9,
+  "bytes": 11538,
+  "file": "10-sounds/error/error-merge-3-15.mp3",
+  "origin": "sounds/plinkfx/puzzle/merge-3.ogg"
+ },
+ {
+  "name": "error-line-clear-4-16",
+  "role": "error",
+  "duration": 0.59,
+  "gain_db": 8.4,
+  "bytes": 13106,
+  "file": "10-sounds/error/error-line-clear-4-16.mp3",
+  "origin": "sounds/plinkfx/puzzle/line-clear-4.ogg"
+ },
+ {
+  "name": "camera-keyboard-typing-steady-short-01",
+  "role": "camera",
+  "duration": 0.79,
+  "gain_db": 14.0,
+  "bytes": 17403,
+  "file": "10-sounds/camera/camera-keyboard-typing-steady-short-01.mp3",
+  "origin": "sounds/sfx-kit/keyboard/keyboard-typing-steady-short.wav"
+ },
+ {
+  "name": "camera-keyboard-typing-quick-short-02",
+  "role": "camera",
+  "duration": 0.73,
+  "gain_db": 15.5,
+  "bytes": 15835,
+  "file": "10-sounds/camera/camera-keyboard-typing-quick-short-02.mp3",
+  "origin": "sounds/sfx-kit/keyboard/keyboard-typing-quick-short.wav"
+ },
+ {
+  "name": "camera-fs-416777-digital-typing-wav-03",
+  "role": "camera",
+  "duration": 1.0,
+  "gain_db": 2.4,
+  "bytes": 21465,
+  "file": "10-sounds/camera/camera-fs-416777-digital-typing-wav-03.mp3",
+  "origin": "sounds/barty-motion-graphics/typing/fs-416777-digital-typing-wav.ogg"
+ },
+ {
+  "name": "camera-writing-pencil-write-04",
+  "role": "camera",
+  "duration": 1.19,
+  "gain_db": 16.4,
+  "bytes": 25232,
+  "file": "10-sounds/camera/camera-writing-pencil-write-04.mp3",
+  "origin": "sounds/sfx-kit/writing-and-drawing/writing-pencil-write.wav"
+ },
+ {
+  "name": "camera-writing-pen-draw-05",
+  "role": "camera",
+  "duration": 1.27,
+  "gain_db": 20.3,
+  "bytes": 26795,
+  "file": "10-sounds/camera/camera-writing-pen-draw-05.mp3",
+  "origin": "sounds/sfx-kit/writing-and-drawing/writing-pen-draw.wav"
+ },
+ {
+  "name": "camera-writing-pen-write-06",
+  "role": "camera",
+  "duration": 1.33,
+  "gain_db": 17.4,
+  "bytes": 27841,
+  "file": "10-sounds/camera/camera-writing-pen-write-06.mp3",
+  "origin": "sounds/sfx-kit/writing-and-drawing/writing-pen-write.wav"
+ },
+ {
+  "name": "camera-writing-marker-write-07",
+  "role": "camera",
+  "duration": 1.34,
+  "gain_db": 17.2,
+  "bytes": 28367,
+  "file": "10-sounds/camera/camera-writing-marker-write-07.mp3",
+  "origin": "sounds/sfx-kit/writing-and-drawing/writing-marker-write.wav"
+ },
+ {
+  "name": "camera-writing-chalk-write-08",
+  "role": "camera",
+  "duration": 1.37,
+  "gain_db": 14.4,
+  "bytes": 28888,
+  "file": "10-sounds/camera/camera-writing-chalk-write-08.mp3",
+  "origin": "sounds/sfx-kit/writing-and-drawing/writing-chalk-write.wav"
+ },
+ {
+  "name": "camera-writing-pen-tick-09",
+  "role": "camera",
+  "duration": 0.24,
+  "gain_db": 20.5,
+  "bytes": 6420,
+  "file": "10-sounds/camera/camera-writing-pen-tick-09.mp3",
+  "origin": "sounds/sfx-kit/writing-and-drawing/writing-pen-tick.wav"
+ },
+ {
+  "name": "camera-writing-pencil-tick-10",
+  "role": "camera",
+  "duration": 0.24,
+  "gain_db": 17.7,
+  "bytes": 6423,
+  "file": "10-sounds/camera/camera-writing-pencil-tick-10.mp3",
+  "origin": "sounds/sfx-kit/writing-and-drawing/writing-pencil-tick.wav"
+ },
+ {
+  "name": "camera-writing-pencil-draw-11",
+  "role": "camera",
+  "duration": 1.45,
+  "gain_db": 19.2,
+  "bytes": 30456,
+  "file": "10-sounds/camera/camera-writing-pencil-draw-11.mp3",
+  "origin": "sounds/sfx-kit/writing-and-drawing/writing-pencil-draw.wav"
+ },
+ {
+  "name": "camera-keyboard-typing-steady-medium-12",
+  "role": "camera",
+  "duration": 1.53,
+  "gain_db": 12.0,
+  "bytes": 32033,
+  "file": "10-sounds/camera/camera-keyboard-typing-steady-medium-12.mp3",
+  "origin": "sounds/sfx-kit/keyboard/keyboard-typing-steady-medium.wav"
+ },
+ {
+  "name": "camera-keyboard-space-firm-13",
+  "role": "camera",
+  "duration": 0.12,
+  "gain_db": 9.9,
+  "bytes": 3811,
+  "file": "10-sounds/camera/camera-keyboard-space-firm-13.mp3",
+  "origin": "sounds/sfx-kit/keyboard/keyboard-space-firm.wav"
+ },
+ {
+  "name": "camera-keyboard-space-soft-14",
+  "role": "camera",
+  "duration": 0.12,
+  "gain_db": 12.8,
+  "bytes": 3811,
+  "file": "10-sounds/camera/camera-keyboard-space-soft-14.mp3",
+  "origin": "sounds/sfx-kit/keyboard/keyboard-space-soft.wav"
+ },
+ {
+  "name": "money-coin-1-01",
+  "role": "money",
+  "duration": 0.37,
+  "gain_db": 6.8,
+  "bytes": 8926,
+  "file": "10-sounds/money/money-coin-1-01.mp3",
+  "origin": "sounds/plinkfx/pickup/coin-1.ogg"
+ },
+ {
+  "name": "money-coin-drop-02",
+  "role": "money",
+  "duration": 0.62,
+  "gain_db": 14.4,
+  "bytes": 13733,
+  "file": "10-sounds/money/money-coin-drop-02.mp3",
+  "origin": "sounds/sfx-kit/money/money-coin-drop.wav"
+ },
+ {
+  "name": "money-coin-2-03",
+  "role": "money",
+  "duration": 0.38,
+  "gain_db": 6.2,
+  "bytes": 8926,
+  "file": "10-sounds/money/money-coin-2-03.mp3",
+  "origin": "sounds/plinkfx/pickup/coin-2.ogg"
+ },
+ {
+  "name": "money-coin-soft-1-04",
+  "role": "money",
+  "duration": 0.45,
+  "gain_db": 6.3,
+  "bytes": 10494,
+  "file": "10-sounds/money/money-coin-soft-1-04.mp3",
+  "origin": "sounds/plinkfx/pickup/coin-soft-1.ogg"
+ },
+ {
+  "name": "money-coin-bag-1-05",
+  "role": "money",
+  "duration": 0.49,
+  "gain_db": 4.3,
+  "bytes": 11016,
+  "file": "10-sounds/money/money-coin-bag-1-05.mp3",
+  "origin": "sounds/plinkfx/pickup/coin-bag-1.ogg"
+ },
+ {
+  "name": "money-coin-4-06",
+  "role": "money",
+  "duration": 0.46,
+  "gain_db": 6.7,
+  "bytes": 10494,
+  "file": "10-sounds/money/money-coin-4-06.mp3",
+  "origin": "sounds/plinkfx/pickup/coin-4.ogg"
+ },
+ {
+  "name": "money-coin-soft-3-07",
+  "role": "money",
+  "duration": 0.44,
+  "gain_db": 6.7,
+  "bytes": 9971,
+  "file": "10-sounds/money/money-coin-soft-3-07.mp3",
+  "origin": "sounds/plinkfx/pickup/coin-soft-3.ogg"
+ },
+ {
+  "name": "money-coin-3-08",
+  "role": "money",
+  "duration": 0.44,
+  "gain_db": 6.8,
+  "bytes": 9971,
+  "file": "10-sounds/money/money-coin-3-08.mp3",
+  "origin": "sounds/plinkfx/pickup/coin-3.ogg"
+ },
+ {
+  "name": "money-coin-bag-4-09",
+  "role": "money",
+  "duration": 0.47,
+  "gain_db": 3.0,
+  "bytes": 10494,
+  "file": "10-sounds/money/money-coin-bag-4-09.mp3",
+  "origin": "sounds/plinkfx/pickup/coin-bag-4.ogg"
+ },
+ {
+  "name": "money-coin-soft-2-10",
+  "role": "money",
+  "duration": 0.47,
+  "gain_db": 6.6,
+  "bytes": 10494,
+  "file": "10-sounds/money/money-coin-soft-2-10.mp3",
+  "origin": "sounds/plinkfx/pickup/coin-soft-2.ogg"
+ }
+]
