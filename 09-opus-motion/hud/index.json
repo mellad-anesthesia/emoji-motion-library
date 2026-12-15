@@ -141,5 +141,126 @@
   "bytes": 776853,
   "duration": 4.0,
   "file": "09-opus-motion/hud/game-hud.webm"
+ },
+ {
+  "id": "hand-drawn-arrow-callout",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Hand-drawn arrow callout",
+  "use": "Point at a button, field or number in any screen recording or tutorial (\"click here\", \"watch this\"): pass `callouts` with the target x/y and your own label text.",
+  "alpha": true,
+  "bytes": 152846,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/hand-drawn-arrow-callout.webm"
+ },
+ {
+  "id": "hud-chrome",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "HUD chrome overlay",
+  "use": "Technical / \"made with code\" framing over any scene; chaptered explainers. Set backdrop to \"transparent\" to overlay.",
+  "alpha": true,
+  "bytes": 118869,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/hud-chrome.webm"
+ },
+ {
+  "id": "interview-name-super",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Interview name super",
+  "use": "Naming and titling anyone on screen: interviewees, speakers, experts, hosts, witnesses - in news, documentary, podcast, webinar and corporate video.",
+  "alpha": true,
+  "bytes": 44445,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/interview-name-super.webm"
+ },
+ {
+  "id": "location-time-stamp",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Location + time chyron",
+  "use": "Establishing where and when a shot was filmed: news reports, documentaries, travel and true-crime videos, field recordings, dated archive clips.",
+  "alpha": true,
+  "bytes": 28094,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/location-time-stamp.webm"
+ },
+ {
+  "id": "magnification-roundel",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Magnification roundel",
+  "use": "Detail insets for any explainer: product feature zooms, anatomy, map insets, museum plates; style-agnostic loupe callouts.",
+  "alpha": false,
+  "bytes": 251895,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/magnification-roundel.webm"
+ },
+ {
+  "id": "mission-clock",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Mission clock",
+  "use": "Launches, deadlines, sales ending, live events, sports and \"go time\" beats; a reusable countdown HUD (background transparent to overlay).",
+  "alpha": true,
+  "bytes": 99002,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/mission-clock.webm"
+ },
+ {
+  "id": "news-bug-source-tag",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "News bug + source tag",
+  "use": "Attribution agents can always attach — data sources, CC BY credits, channel branding — over news, explainer and documentary shots.",
+  "alpha": true,
+  "bytes": 52092,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/news-bug-source-tag.webm"
+ },
+ {
+  "id": "numbered-step-badges",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Numbered step badges",
+  "use": "Number the steps of a how-to on top of a screen recording or screenshot (\"1 pick a file, 2 choose a format, 3 export\"): pass `steps` with x/y points and your own captions.",
+  "alpha": true,
+  "bytes": 108886,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/numbered-step-badges.webm"
+ },
+ {
+  "id": "poll-numbers-split",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Poll numbers split",
+  "use": "Election and survey coverage, A/B test results, \"which do you prefer\" splits, two-option vote outcomes - anything with two shares and an honest margin of error.",
+  "alpha": true,
+  "bytes": 207593,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/poll-numbers-split.webm"
+ },
+ {
+  "id": "powers-of-ten",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Powers-of-ten zoom",
+  "use": "Show how a small thing sits inside ever bigger systems (or dive the other way), in one continuous move.",
+  "alpha": false,
+  "bytes": 2654888,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/powers-of-ten.webm"
+ },
+ {
+  "id": "prompt-wall",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Prompt wall",
+  "use": "\"The AI is thinking / system prompt\" backdrops behind titles, techy section backgrounds on websites, agent and simulation promos.",
+  "alpha": true,
+  "bytes": 1101182,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/prompt-wall.webm"
  }
 ]
