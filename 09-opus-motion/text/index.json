@@ -306,5 +306,170 @@
   "bytes": 242981,
   "duration": 4.0,
   "file": "09-opus-motion/text/flashcard-flip-deck.webm"
+ },
+ {
+  "id": "follower-milestone",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Follower milestone",
+  "use": "Follower / subscriber / download / sales milestones, community thank-you posts, anniversary and goal-reached celebrations, \"we hit 100K\" announcements.",
+  "alpha": true,
+  "bytes": 1761156,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/follower-milestone.webm"
+ },
+ {
+  "id": "glyph-fractal-push",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Glyph fractal push",
+  "use": "Scale reveals for text-heavy stories: \"a company made of its people\", \"a year made of headlines\", \"a model made of a million lines\".",
+  "alpha": false,
+  "bytes": 3028175,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/glyph-fractal-push.webm"
+ },
+ {
+  "id": "glyph-orbit-logo",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Glyph-orbit logo build",
+  "use": "Logo reveals, brand end cards, product names and title lock-ups.",
+  "alpha": true,
+  "bytes": 569988,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/glyph-orbit-logo.webm"
+ },
+ {
+  "id": "graduation-cap-toss",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Graduation caps tossed in the air",
+  "use": "Graduation and commencement videos, school or bootcamp class announcements, \"congrats graduates\" posts, certificate and course-completion celebrations, alumni and yearbook intros. Set the name (or \"Graduates\"), class line and colours.",
+  "alpha": true,
+  "bytes": 2221112,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/graduation-cap-toss.webm"
+ },
+ {
+  "id": "halftone-exhibit-numeral",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Halftone exhibit numeral",
+  "use": "Numbered lists (\"Reason 3\"), step counters, chapter numbers and exhibit cards in print / editorial / true-crime-parody looks.",
+  "alpha": false,
+  "bytes": 2036672,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/halftone-exhibit-numeral.webm"
+ },
+ {
+  "id": "hanazi-caption",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Hanazi caption",
+  "use": "Social packaging (Douyin / Bilibili / Reels / TikTok), vlogs, interviews and reaction moments: drop emotional captions on top of footage.",
+  "alpha": false,
+  "bytes": 668644,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/hanazi-caption.webm"
+ },
+ {
+  "id": "handwrite-on",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Handwrite-on title",
+  "use": "Friendly titles, end cards, chapter interstitials and handwritten captions.",
+  "alpha": false,
+  "bytes": 138801,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/handwrite-on.webm"
+ },
+ {
+  "id": "holiday-greeting-card",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Greeting card opens (seasonal motif)",
+  "use": "Holiday, Christmas, autumn, winter, Valentine, thank-you and season's-greetings e-cards, newsletters and social posts, company holiday wishes, customer thank-you videos. Choose the motif, replace the greeting text and colours.",
+  "alpha": true,
+  "bytes": 457176,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/holiday-greeting-card.webm"
+ },
+ {
+  "id": "intertitle-card",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Intertitle card (silent-film)",
+  "use": "Chapter cards, quotes, punchlines (\"Meanwhile, in the lab...\"), a statistic as a twist; any retro or silent-comedy explainer. The SRT text can be the card text, so it doubles as a subtitle style.",
+  "alpha": false,
+  "bytes": 1059408,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/intertitle-card.webm"
+ },
+ {
+  "id": "iso-ground-title",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Iso ground title",
+  "use": "Titles and end cards for iso dioramas, maps and product worlds; pair with iso-city-build after its pull-back.",
+  "alpha": false,
+  "bytes": 153340,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/iso-ground-title.webm"
+ },
+ {
+  "id": "key-takeaway-highlight",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Key takeaway highlight",
+  "use": "Lesson recaps, article / study summaries, \"what to remember\" endings, explainer chapters — pass your paragraph, the phrases to highlight and the takeaway line.",
+  "alpha": true,
+  "bytes": 179506,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/key-takeaway-highlight.webm"
+ },
+ {
+  "id": "kinetic-captions",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Kinetic word captions",
+  "use": "Narrated shorts: subtitles that pace with the voice and punch key words.",
+  "alpha": true,
+  "bytes": 118686,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/kinetic-captions.webm"
+ },
+ {
+  "id": "kinetic-type-slam",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Kinetic type slam (phrases)",
+  "use": "Hooks for shorts, launch films, manifestos and title sequences: pass `lines` (accent word per line), pick `layout`, set `beatFrames` to your music grid.",
+  "alpha": false,
+  "bytes": 386815,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/kinetic-type-slam.webm"
+ },
+ {
+  "id": "knife-cut",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Knife cut (strike a row out)",
+  "use": "Removing text, bullets, prices or features with a precise non-fade beat: \"budget cut\", quote tidy-ups, feature trimming; pairs with kinetic captions.",
+  "alpha": false,
+  "bytes": 138514,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/knife-cut.webm"
+ },
+ {
+  "id": "letters-become-image",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Letters become image",
+  "use": "Text-to-image climaxes: a manifesto becomes a city, a product name becomes the product, a recipe becomes the dish.",
+  "alpha": false,
+  "bytes": 1810361,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/letters-become-image.webm"
  }
 ]
