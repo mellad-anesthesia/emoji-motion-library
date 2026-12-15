@@ -438,5 +438,16 @@
   "bytes": 525521,
   "duration": 4.0,
   "file": "09-opus-motion/shape/swimmers-converge.webm"
+ },
+ {
+  "id": "toon-cel-shape",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Toon cel shapes (mid-century print)",
+  "use": "Warm 1950s educational-film icons, help-centre / onboarding steps, retro product explainers; the toon look for any icon set.",
+  "alpha": true,
+  "bytes": 562421,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/toon-cel-shape.webm"
  }
 ]

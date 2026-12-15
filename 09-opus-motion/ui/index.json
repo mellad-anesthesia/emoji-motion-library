@@ -1,0 +1,222 @@
+[
+ {
+  "id": "agent-log-panel",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Agent log panel",
+  "use": "Showing agent reasoning or chat history next to the action; multi-agent demos, customer-support and simulation promos; overlay-capable.",
+  "alpha": true,
+  "bytes": 91480,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/agent-log-panel.webm"
+ },
+ {
+  "id": "ai-chat-streaming",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "AI chat streaming",
+  "use": "AI assistant / copilot / chatbot promos, \"how LLMs generate text\" explainers, prompt-and-response demos, support-bot and agent product videos. Swap prompt, answer and names for any product.",
+  "alpha": true,
+  "bytes": 94304,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/ai-chat-streaming.webm"
+ },
+ {
+  "id": "appointment-booking-calendar",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Appointment booking calendar",
+  "use": "Booking, scheduling and reservation products: clinics, salons, restaurants, consultants, tutors, coworking and event tools; \"book in 3 clicks\" promos and onboarding. Set the month / year, the day and slot to pick, the slot list, unavailable days and your own wording.",
+  "alpha": true,
+  "bytes": 125370,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/appointment-booking-calendar.webm"
+ },
+ {
+  "id": "board-print-drop",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Board print drop",
+  "use": "Evidence boards, mood boards, case studies, \"here's what we tested\" product comparisons — physical and premium.",
+  "alpha": false,
+  "bytes": 339776,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/board-print-drop.webm"
+ },
+ {
+  "id": "boarding-pass-print",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Boarding pass printing",
+  "use": "Travel and airline promos, trip-confirmation beats, holiday reveals, \"you are going to ...\" moments, check-in UI demos — set the codes, cities, times, seat and airline.",
+  "alpha": true,
+  "bytes": 205628,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/boarding-pass-print.webm"
+ },
+ {
+  "id": "browser-mockup",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Browser mockup with living hero",
+  "use": "Product / website showcases, \"here is the site\" beats, SaaS launch videos, portfolio pieces.",
+  "alpha": false,
+  "bytes": 792978,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/browser-mockup.webm"
+ },
+ {
+  "id": "card-fan",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Card fan: deal & play / connect",
+  "use": "Game / deck-builder reels, feature cards, \"these pieces connect\" data stories, choosing an option.",
+  "alpha": false,
+  "bytes": 467735,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/card-fan.webm"
+ },
+ {
+  "id": "card-helix-gallery",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Card helix gallery",
+  "use": "Showcasing a top-N list of works, templates or products in a gallery or app promo.",
+  "alpha": false,
+  "bytes": 205994,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/card-helix-gallery.webm"
+ },
+ {
+  "id": "card-stack-cascade",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Card stack cascade (bento + focus)",
+  "use": "Feature overviews in launch videos, website sections, pricing / plan reveals: pass `cards` (title, body, icon, span \"2x1\"), choose `layout`, set `focusIndex`.",
+  "alpha": false,
+  "bytes": 460105,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/card-stack-cascade.webm"
+ },
+ {
+  "id": "carousel-3d",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Carousel 3D",
+  "use": "Portfolio reels, product galleries, template showcases, \"pick from the collection\" beats.",
+  "alpha": false,
+  "bytes": 325100,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/carousel-3d.webm"
+ },
+ {
+  "id": "chat-bubbles",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Chat bubbles, chips & thought bubble",
+  "use": "Conversations, user feedback / comments, \"what people are asking\", a character thinking back over its day, verdict reveals.",
+  "alpha": false,
+  "bytes": 645207,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/chat-bubbles.webm"
+ },
+ {
+  "id": "checkout-steps",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Checkout steps (cart → shipping → payment → done)",
+  "use": "E-commerce / SaaS checkout explainers, \"buy in 4 steps\" videos, store onboarding — set the step names, items, fields, currency and brand colours.",
+  "alpha": true,
+  "bytes": 132981,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/checkout-steps.webm"
+ },
+ {
+  "id": "circuit-rebuild",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Circuit rebuild",
+  "use": "Step-by-step product / hardware / architecture explainers (\"add a database, then a cache\"), onboarding tours, kit unboxing, any \"here is step N\" sequence.",
+  "alpha": false,
+  "bytes": 210513,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/circuit-rebuild.webm"
+ },
+ {
+  "id": "clock-calendar",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Clock and calendar time-lapse",
+  "use": "Deadlines, \"a day in the life\" and history-in-a-day stories, countdowns, project timelines, \"X days later\" beats. Use mode to show only the clock or only the calendar.",
+  "alpha": false,
+  "bytes": 668659,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/clock-calendar.webm"
+ },
+ {
+  "id": "code-diff-highlight",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Code diff highlight",
+  "use": "Pull-request and code-review explainers, \"what changed\" beats, refactor / bug-fix walkthroughs, changelog and developer-tool promos, AI-coding demos.",
+  "alpha": true,
+  "bytes": 113499,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/code-diff-highlight.webm"
+ },
+ {
+  "id": "command-palette-type",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Command palette typing",
+  "use": "AI products, search tools and SaaS demos: the \"user types a prompt and gets an answer\" shot. Pairs with cursor-driver and ui-shape-morph.",
+  "alpha": false,
+  "bytes": 80578,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/command-palette-type.webm"
+ },
+ {
+  "id": "comment-bubble-stream",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Comment bubble stream",
+  "use": "Social proof, \"what people are saying\", reaction / reply montages, community and live-chat moments, comment-section explainers and ad reaction walls.",
+  "alpha": true,
+  "bytes": 366727,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/comment-bubble-stream.webm"
+ },
+ {
+  "id": "cursor-driver",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Cursor driver (operated UI)",
+  "use": "Every UI demo, SaaS launch, tutorial and app preview: lay it over browser-mockup / device-mockup / ui-shape-morph with keys in % of the frame; key host reactions off `cursorEvents(keys)`.",
+  "alpha": true,
+  "bytes": 51944,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/cursor-driver.webm"
+ },
+ {
+  "id": "device-mockup",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Device mockup (phone, tablet, laptop, watch)",
+  "use": "App launches, feature tours, testimonials, store previews: makes a host screenshot look shipped. Pass `src` (and `src2` for the flip side) and `device`.",
+  "alpha": false,
+  "bytes": 468647,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/device-mockup.webm"
+ },
+ {
+  "id": "empty-state-illustration",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Empty state illustration",
+  "use": "\"Nothing here yet\" screens, no-results and empty-inbox states, onboarding prompts, 404-style pages, and app demos that need a calm, friendly beat.",
+  "alpha": true,
+  "bytes": 569069,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/empty-state-illustration.webm"
+ }
+]
