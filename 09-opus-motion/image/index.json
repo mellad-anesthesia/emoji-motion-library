@@ -66,6 +66,17 @@
   "file": "09-opus-motion/image/duotone.webm"
  },
  {
+  "id": "film-look",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Film finishing stack",
+  "use": "Making any still or scene feel shot on film; a final pass over composites; a flare accent on a light source.",
+  "alpha": true,
+  "bytes": 18455294,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/film-look.webm"
+ },
+ {
   "id": "glass-pane-grid",
   "category": "image",
   "category_ar": "صور ومعالجة",
@@ -75,6 +86,17 @@
   "bytes": 655109,
   "duration": 4.0,
   "file": "09-opus-motion/image/glass-pane-grid.webm"
+ },
+ {
+  "id": "glitch-image",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Glitch image bursts",
+  "use": "Beat hits, \"system error\" / hacked moments, energetic transitions between stills, music-video accents.",
+  "alpha": false,
+  "bytes": 1347185,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/glitch-image.webm"
  },
  {
   "id": "grid-multiply",
@@ -97,5 +119,27 @@
   "bytes": 94287,
   "duration": 4.0,
   "file": "09-opus-motion/image/handscroll-reveal.webm"
+ },
+ {
+  "id": "ken-burns",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Ken Burns push / pull / tilt",
+  "use": "Turning any still (AI art, photo, illustration) into a living shot; emphasis punch-ins on a caption beat; cold-open tilt reveals of tall images.",
+  "alpha": false,
+  "bytes": 486714,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/ken-burns.webm"
+ },
+ {
+  "id": "knife-colour-relay",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Knife colour relay",
+  "use": "\"The world wakes up\", rebrand, recovery, season turning — a story beat; or \"everything grey except this one thing\".",
+  "alpha": false,
+  "bytes": 3166967,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/knife-colour-relay.webm"
  }
 ]
