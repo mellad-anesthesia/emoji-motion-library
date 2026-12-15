@@ -350,5 +350,104 @@
   "bytes": 43850,
   "duration": 4.0,
   "file": "09-opus-motion/data/grid-score.webm"
+ },
+ {
+  "id": "ground-plane-ruler",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Ground-plane ruler",
+  "use": "Distances, spans and heights on real photos — sports, architecture, travel, history (\"the first flight covered 120 ft\").",
+  "alpha": false,
+  "bytes": 192412,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/ground-plane-ruler.webm"
+ },
+ {
+  "id": "heart-rate-monitor",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Heart rate monitor",
+  "use": "Fitness trackers, smartwatch and health-app promos, workout recaps, medical or wellness explainers: show a live heart rate with training zones. Set the resting, peak and recovery BPM and your own zone names, ranges and colours.",
+  "alpha": true,
+  "bytes": 284857,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/heart-rate-monitor.webm"
+ },
+ {
+  "id": "heatmap-calendar",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Heatmap calendar",
+  "use": "Activity over a year: commits, workouts, streaks, sales days, habits, support tickets, website traffic by day. Pass values (one number per day) and startDate, set the accent colour and unit; leave values empty to preview with seeded sample data.",
+  "alpha": true,
+  "bytes": 331912,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/heatmap-calendar.webm"
+ },
+ {
+  "id": "iso-bar-chart",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Isometric bar-chart staircase",
+  "use": "Metric stories (declines, rankings, progress through steps) as a friendly looping hero animation.",
+  "alpha": false,
+  "bytes": 368451,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/iso-bar-chart.webm"
+ },
+ {
+  "id": "isotype-count",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Isotype count",
+  "use": "Stats that feel physical — users, litres, votes, homes — for explainers, reports and pitch decks.",
+  "alpha": false,
+  "bytes": 49524,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/isotype-count.webm"
+ },
+ {
+  "id": "json-tree-expand",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "JSON tree expand",
+  "use": "API-response explainers, \"what the data looks like\" beats, structured-output / schema stories for AI, developer docs and tutorials, config-file walkthroughs.",
+  "alpha": true,
+  "bytes": 122577,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/json-tree-expand.webm"
+ },
+ {
+  "id": "live-chart",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Live chart / ECG traces",
+  "use": "Growth / vital-sign / metric beats, \"in sync\" relationship moments, \"it got worse\" data moments.",
+  "alpha": false,
+  "bytes": 338258,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/live-chart.webm"
+ },
+ {
+  "id": "map-route",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Map route",
+  "use": "Journeys, routes, foraging / delivery paths, travel distances, \"from A to B\" explainers.",
+  "alpha": false,
+  "bytes": 983481,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/map-route.webm"
+ },
+ {
+  "id": "math-equation-solve",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Math equation solve",
+  "use": "Maths tutorials, homework-help shorts, algebra explainers, STEM course trailers and \"solve it with me\" reels — pass any list of equation steps as space-separated tokens and a note per step.",
+  "alpha": true,
+  "bytes": 110434,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/math-equation-solve.webm"
  }
 ]
