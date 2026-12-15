@@ -75,5 +75,27 @@
   "bytes": 655109,
   "duration": 4.0,
   "file": "09-opus-motion/image/glass-pane-grid.webm"
+ },
+ {
+  "id": "grid-multiply",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Grid multiply",
+  "use": "Montage climaxes, \"everything at once\" beats, product-range / UGC / location walls synced to music; pass your own `images`.",
+  "alpha": false,
+  "bytes": 2513079,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/grid-multiply.webm"
+ },
+ {
+  "id": "handscroll-reveal",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Handscroll reveal",
+  "use": "Timelines, histories, journeys, supply chains — any linear story shown as one continuous artwork.",
+  "alpha": false,
+  "bytes": 94287,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/handscroll-reveal.webm"
  }
 ]
