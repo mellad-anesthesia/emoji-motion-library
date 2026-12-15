@@ -405,5 +405,16 @@
   "bytes": 989617,
   "duration": 4.0,
   "file": "09-opus-motion/fx/sdf-liquid-shade.webm"
+ },
+ {
+  "id": "smoke-puffs",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Smoke puffs",
+  "use": "Broken machines, steam, thinking, engines; with flash: cannon / gun / launch / explosion beats.",
+  "alpha": true,
+  "bytes": 1000813,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/smoke-puffs.webm"
  }
 ]
