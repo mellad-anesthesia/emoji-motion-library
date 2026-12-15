@@ -220,6 +220,83 @@
   "file": "09-opus-motion/fx/freeze-frame-brackets.webm"
  },
  {
+  "id": "giant-eye-reveal",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Giant eye reveal",
+  "use": "Creature reveals, \"you are being watched\" twists, dramatic awakenings, zoom-through-the-pupil transitions.",
+  "alpha": true,
+  "bytes": 1322283,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/giant-eye-reveal.webm"
+ },
+ {
+  "id": "glass-crack-mend",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Glass crack and mend (re-leading)",
+  "use": "Turning points: reinvention, injury and recovery, a restored building, a before/after pivot; works over any image via `src`.",
+  "alpha": false,
+  "bytes": 468058,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/glass-crack-mend.webm"
+ },
+ {
+  "id": "grease-pencil-mark",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Grease pencil marks",
+  "use": "\"Look here\" evidence circles for documentaries, sports telestration on stills, tutorial screenshots, annotated archive photos.",
+  "alpha": true,
+  "bytes": 34738,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/grease-pencil-mark.webm"
+ },
+ {
+  "id": "ink-blot-stop",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Ink blot (pen stop)",
+  "use": "A hesitation / loss / signature beat in ink, pencil, ink-wash or woodcut styles; punctuation in hand-drawn explainers.",
+  "alpha": true,
+  "bytes": 76632,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/ink-blot-stop.webm"
+ },
+ {
+  "id": "ink-brush-boil",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Ink brush boil",
+  "use": "Hand-made, craft or \"drawn for you\" moments: ideas (bulb), coffee breaks, ratings, love/likes, or any line art you feed as strokes; the kit upgrades any doodle to brush ink.",
+  "alpha": false,
+  "bytes": 3013588,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/ink-brush-boil.webm"
+ },
+ {
+  "id": "long-exposure-trails",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Long-exposure trails",
+  "use": "Night-city intros, logistics / delivery routes, \"data packets\" metaphors, festive lantern scenes, traffic and motion energy over any dark plate.",
+  "alpha": true,
+  "bytes": 589075,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/long-exposure-trails.webm"
+ },
+ {
+  "id": "loupe-magnify",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Loupe magnify (light table)",
+  "use": "The \"look closer\" beat in an explainer or evidence film: a contract clause, a receipt, a product detail, a screenshot or a map.",
+  "alpha": false,
+  "bytes": 1753527,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/loupe-magnify.webm"
+ },
+ {
   "id": "agenda-list-slide",
   "category": "text",
   "category_ar": "دخول النصوص والعناوين",
