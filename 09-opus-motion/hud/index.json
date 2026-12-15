@@ -86,5 +86,60 @@
   "bytes": 114975,
   "duration": 4.0,
   "file": "09-opus-motion/hud/day-ring-dial.webm"
+ },
+ {
+  "id": "era-dial",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Era dial counter",
+  "use": "History / timeline beats: step through years or versions with a mechanical, technical feel.",
+  "alpha": false,
+  "bytes": 2299295,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/era-dial.webm"
+ },
+ {
+  "id": "event-feed",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Event feed",
+  "use": "Live-event tickers (deploys, sales, alerts, game kills) over dashboards, gameplay or product demos; overlay-capable with background \"transparent\".",
+  "alpha": true,
+  "bytes": 108073,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/event-feed.webm"
+ },
+ {
+  "id": "fact-check-meter",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Fact-check meter",
+  "use": "Rating a claim in news, explainers, debunk and myth-busting videos; any \"how true is it\" or 0-to-1 rating with a verdict.",
+  "alpha": true,
+  "bytes": 269041,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/fact-check-meter.webm"
+ },
+ {
+  "id": "fight-hud",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Fight HUD",
+  "use": "Any head-to-head comparison staged as a game: benchmark battles, A/B tests, product duels; overlay-capable with background \"transparent\" and demoScene off.",
+  "alpha": true,
+  "bytes": 405520,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/fight-hud.webm"
+ },
+ {
+  "id": "game-hud",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Game HUD (bars, score, combo, minimap)",
+  "use": "Game trailers, gamified product demos and esports-style highlights; `background: \"transparent\"` overlays it on footage. Rename the labels and feed text for your own story.",
+  "alpha": true,
+  "bytes": 776853,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/game-hud.webm"
  }
 ]

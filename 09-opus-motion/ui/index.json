@@ -330,6 +330,17 @@
   "file": "09-opus-motion/ui/lesson-carousel.webm"
  },
  {
+  "id": "liquid-glass-lens",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Liquid glass lens",
+  "use": "The hero wow for product launches, a lens gliding over any screenshot or website hero, and a logo end card where the lens becomes a letter.",
+  "alpha": true,
+  "bytes": 97416,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/liquid-glass-lens.webm"
+ },
+ {
   "id": "loader-spinner-set",
   "category": "ui",
   "category_ar": "واجهات",
@@ -451,6 +462,17 @@
   "file": "09-opus-motion/ui/recipe-ingredients-steps.webm"
  },
  {
+  "id": "remix-thumbnail-shelf",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Remix thumbnail shelf",
+  "use": "Year-in-review, release recaps, \"everything we shipped\" montages and portfolio roundups.",
+  "alpha": false,
+  "bytes": 303431,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/remix-thumbnail-shelf.webm"
+ },
+ {
   "id": "review-stars-rating",
   "category": "ui",
   "category_ar": "واجهات",
@@ -537,6 +559,17 @@
   "bytes": 164542,
   "duration": 4.0,
   "file": "09-opus-motion/ui/story-progress-frames.webm"
+ },
+ {
+  "id": "subscribe-like-bell",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Subscribe, bell & like",
+  "use": "Call-to-action beats for video channels, creator promos, social explainers (\"subscribe, ring the bell, like\"), follow / join prompts and end screens.",
+  "alpha": true,
+  "bytes": 154919,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/subscribe-like-bell.webm"
  },
  {
   "id": "success-check-burst",
@@ -636,6 +669,17 @@
   "bytes": 130485,
   "duration": 4.0,
   "file": "09-opus-motion/ui/typing-indicator-chat.webm"
+ },
+ {
+  "id": "ui-accumulation-storm",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "UI accumulation storm",
+  "use": "The problem act of SaaS ads and explainers (inbox overload, file chaos, notification fatigue); pair with snap-grid-collapse as cause → effect.",
+  "alpha": false,
+  "bytes": 864800,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/ui-accumulation-storm.webm"
  },
  {
   "id": "ui-shape-morph",
