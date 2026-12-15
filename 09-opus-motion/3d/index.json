@@ -198,6 +198,17 @@
   "file": "09-opus-motion/3d/isometric-room-build.webm"
  },
  {
+  "id": "jelly-type-drop",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Jelly type drop",
+  "use": "Playful brand word reveals and candy idents; with cloner-bed-ripple gives the full C4D-ident look in the browser.",
+  "alpha": false,
+  "bytes": 5315548,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/jelly-type-drop.webm"
+ },
+ {
   "id": "lidar-canopy-peel",
   "category": "3d",
   "category_ar": "ثلاثي الأبعاد",
@@ -207,6 +218,28 @@
   "bytes": 2111010,
   "duration": 4.0,
   "file": "09-opus-motion/3d/lidar-canopy-peel.webm"
+ },
+ {
+  "id": "light-beam-ribbon",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Light beam ribbon",
+  "use": "Night scenes, \"spotlight on X\", searching / discovery / guidance metaphors, lighthouse and projector beats; overlay mode sweeps a beam across any host scene.",
+  "alpha": true,
+  "bytes": 88875,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/light-beam-ribbon.webm"
+ },
+ {
+  "id": "low-poly-terrain-flyover",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Low-poly terrain flyover",
+  "use": "Travel and outdoors intros, game / world-building teasers, nature or sustainability titles, calm looping hero backdrops. Change `seed` for a new island, `palette` and `sky` for the mood (autumn, desert, arctic), `title` for the words.",
+  "alpha": false,
+  "bytes": 1403009,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/low-poly-terrain-flyover.webm"
  },
  {
   "id": "popup-spread",
