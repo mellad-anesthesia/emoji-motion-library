@@ -121,6 +121,105 @@
   "file": "09-opus-motion/data/comparison-dumbbell.webm"
  },
  {
+  "id": "crowd-tracks",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Crowd tracks",
+  "use": "Footfall / mobility / network-activity explainers, smart-city and retail-analytics films, \"everyone is connected\" beats; drop a crowd still into `src`.",
+  "alpha": false,
+  "bytes": 2119979,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/crowd-tracks.webm"
+ },
+ {
+  "id": "deploy-pipeline-stages",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Deploy pipeline stages",
+  "use": "DevOps / CI-CD explainers, \"how we ship\" and release-process videos, deployment tooling promos, incident stories (set one stage to fail).",
+  "alpha": true,
+  "bytes": 248354,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/deploy-pipeline-stages.webm"
+ },
+ {
+  "id": "dna-helix-unzip",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "DNA helix unzip",
+  "use": "Biology / genetics explainers, \"copying the code\" or \"unlocking\" metaphors, biotech and health intros.",
+  "alpha": false,
+  "bytes": 577364,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/dna-helix-unzip.webm"
+ },
+ {
+  "id": "donut-breakdown",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Donut breakdown",
+  "use": "Share-of-total stories on any brand: revenue by channel, budget split, traffic sources, survey answers, market share. Replace data, colours, prefix / suffix; works on a transparent background over footage.",
+  "alpha": true,
+  "bytes": 209150,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/donut-breakdown.webm"
+ },
+ {
+  "id": "dot-tally",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Dot tally (people as dots)",
+  "use": "Casualties, survey answers (\"37 of 100 said…\"), seats won, users affected, failure rates — a restrained alternative to a bar chart an agent can generate from two numbers.",
+  "alpha": false,
+  "bytes": 215489,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/dot-tally.webm"
+ },
+ {
+  "id": "dot-to-stripes-morph",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Dot-to-stripes morph",
+  "use": "Climate / finance / health \"the whole century in one band\" reveals; the ramp centre, span and colours are props so it stays brand-safe.",
+  "alpha": false,
+  "bytes": 219735,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/dot-to-stripes-morph.webm"
+ },
+ {
+  "id": "element-columns-3d",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Element columns 3D",
+  "use": "Show a property across the periodic table (or any 118-item grid dataset) and call out the extreme; science explainers.",
+  "alpha": false,
+  "bytes": 1251502,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/element-columns-3d.webm"
+ },
+ {
+  "id": "emission-spectrum-lines",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Emission spectrum lines",
+  "use": "Physics and chemistry explainers on atomic spectra, \"how we know what stars are made of\", element fingerprints, astronomy intros.",
+  "alpha": false,
+  "bytes": 126974,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/emission-spectrum-lines.webm"
+ },
+ {
+  "id": "empty-next-cell",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Empty next cell",
+  "use": "Forecasts, \"what's next\" end cards, upcoming launches / quarters / seasons at the end of any chart story.",
+  "alpha": false,
+  "bytes": 146695,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/empty-next-cell.webm"
+ },
+ {
   "id": "backlit-cutout",
   "category": "fx",
   "category_ar": "مؤثرات",
