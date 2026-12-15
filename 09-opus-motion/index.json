@@ -1,5 +1,82 @@
 [
  {
+  "id": "backlit-cutout",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Backlit paper cut-out (holes are light)",
+  "use": "Night reveals, \"an idea shines through\", lantern / Diwali / Lunar New Year moments, a word or emblem projected as light; overlay over dark scenes with background \"transparent\".",
+  "alpha": true,
+  "bytes": 1780172,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/backlit-cutout.webm"
+ },
+ {
+  "id": "beam-clash",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Beam clash",
+  "use": "\"Two forces are equal / competing\" metaphors, head-to-head finales, energy-transfer diagrams.",
+  "alpha": false,
+  "bytes": 578565,
+  "duration": 2.5,
+  "file": "09-opus-motion/fx/beam-clash.webm"
+ },
+ {
+  "id": "beat-punch-zoom",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Beat punch zoom",
+  "use": "Universal music-energy layer for promos, recaps and social cuts; wrap any footage, image or composition in beat punches.",
+  "alpha": false,
+  "bytes": 485430,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/beat-punch-zoom.webm"
+ },
+ {
+  "id": "circuit-traces",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Circuit traces",
+  "use": "\"AI / tech layer over the real world\" overlay on maps, photos and product shots; background texture that says \"computed\".",
+  "alpha": true,
+  "bytes": 54601,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/circuit-traces.webm"
+ },
+ {
+  "id": "confetti-burst",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Confetti burst",
+  "use": "Celebrations, completions, level-ups, \"chaos\" beats; small counts make an impact puff on a landing or tap.",
+  "alpha": true,
+  "bytes": 2090748,
+  "duration": 3.33,
+  "file": "09-opus-motion/fx/confetti-burst.webm"
+ },
+ {
+  "id": "copper-proof-pull",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Copper proof pull",
+  "use": "\"The secret comes out / draft becomes final / die and strike\" reveals: stamps, coins, certificates, heritage brands, craft stories.",
+  "alpha": false,
+  "bytes": 1441946,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/copper-proof-pull.webm"
+ },
+ {
+  "id": "crayon-wax-shader",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Crayon wax shader",
+  "use": "A hand-made crayon style layer for kids content, picture books, greeting cards; turn a photo into a crayon drawing.",
+  "alpha": false,
+  "bytes": 4836153,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/crayon-wax-shader.webm"
+ },
+ {
   "id": "agenda-list-slide",
   "category": "text",
   "category_ar": "دخول النصوص والعناوين",
@@ -845,6 +922,17 @@
   "bytes": 29313,
   "duration": 4.0,
   "file": "09-opus-motion/text/typewriter-delete-retype.webm"
+ },
+ {
+  "id": "typewriter-signature",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Typewriter signature",
+  "use": "Sign-offs, maker credits, version tags and quiet end stamps.",
+  "alpha": true,
+  "bytes": 18672071,
+  "duration": 3.0,
+  "file": "09-opus-motion/text/typewriter-signature.webm"
  },
  {
   "id": "wedding-save-the-date",

@@ -847,6 +847,17 @@
   "file": "09-opus-motion/text/typewriter-delete-retype.webm"
  },
  {
+  "id": "typewriter-signature",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Typewriter signature",
+  "use": "Sign-offs, maker credits, version tags and quiet end stamps.",
+  "alpha": true,
+  "bytes": 18672071,
+  "duration": 3.0,
+  "file": "09-opus-motion/text/typewriter-signature.webm"
+ },
+ {
   "id": "wedding-save-the-date",
   "category": "text",
   "category_ar": "دخول النصوص والعناوين",
