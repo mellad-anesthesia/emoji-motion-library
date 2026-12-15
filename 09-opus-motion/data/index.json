@@ -449,5 +449,115 @@
   "bytes": 110434,
   "duration": 4.0,
   "file": "09-opus-motion/data/math-equation-solve.webm"
+ },
+ {
+  "id": "network-graph",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Network graph (your nodes and edges)",
+  "use": "Explicit relationship maps: system architecture, supply chains, org or contact networks, dependency graphs, knowledge graphs, social graphs with named members. Pass nodes [{id, label?, group?, size?}] and edges [{from, to, weight?}]; for a random generated growth effect use node-network instead.",
+  "alpha": true,
+  "bytes": 522631,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/network-graph.webm"
+ },
+ {
+  "id": "neural-net-layers",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Neural net layers",
+  "use": "AI / machine-learning explainers, ML courses, \"how the model decides\" beats, product AI-feature launch videos.",
+  "alpha": false,
+  "bytes": 279257,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/neural-net-layers.webm"
+ },
+ {
+  "id": "node-network",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Node network",
+  "use": "Network effects, communities, knowledge graphs, AI agents, social-proof and \"everything connects\" beats.",
+  "alpha": false,
+  "bytes": 350774,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/node-network.webm"
+ },
+ {
+  "id": "orbit-system",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Orbit system",
+  "use": "Astronomy teaching, \"ecosystem\" metaphors for products (a platform and its satellites), timelines of cycles, a hero background for space or science topics.",
+  "alpha": false,
+  "bytes": 505638,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/orbit-system.webm"
+ },
+ {
+  "id": "order-book-depth",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Order-book depth chart",
+  "use": "Finance and trading explainers: liquidity, spread, supply vs demand, market depth, fintech product heroes (sample data only).",
+  "alpha": false,
+  "bytes": 189390,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/order-book-depth.webm"
+ },
+ {
+  "id": "org-chart-tree",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Org chart tree",
+  "use": "Org charts, team structures, decision trees, site maps, product families, taxonomies, family trees. Pass tree as {name, role?, children:[...]} nested to any depth; reflows left-to-right in 9:16.",
+  "alpha": true,
+  "bytes": 235149,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/org-chart-tree.webm"
+ },
+ {
+  "id": "overhead-trail-mandala",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Overhead trail mandala",
+  "use": "Choreography, routes and \"many paths make a pattern\": delivery networks, community, team dashboards, movement maps.",
+  "alpha": false,
+  "bytes": 1517668,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/overhead-trail-mandala.webm"
+ },
+ {
+  "id": "panel-triptych",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Panel triptych collide",
+  "use": "\"Three things came together\" explainers, numbered causes/factors, list reveals that end in a consequence.",
+  "alpha": false,
+  "bytes": 507027,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/panel-triptych.webm"
+ },
+ {
+  "id": "periodic-table-lightup",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Periodic table light-up",
+  "use": "\"How many X of Y\" science and finance explainers and data storytelling (elements used in a phone, states served, features in a matrix).",
+  "alpha": false,
+  "bytes": 234392,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/periodic-table-lightup.webm"
+ },
+ {
+  "id": "perspective-grid",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Hand-drawn perspective board",
+  "use": "Game boards, calendars / schedules drawn by hand, planning grids, playful \"your move\" decision beats.",
+  "alpha": false,
+  "bytes": 724152,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/perspective-grid.webm"
  }
 ]
