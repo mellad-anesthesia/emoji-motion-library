@@ -418,6 +418,94 @@
   "file": "09-opus-motion/fx/smoke-puffs.webm"
  },
  {
+  "id": "sparkle-burst",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Sparkle burst",
+  "use": "Success / fixed / done accents, comic fights and replacements, celebration beats.",
+  "alpha": true,
+  "bytes": 55484,
+  "duration": 2.13,
+  "file": "09-opus-motion/fx/sparkle-burst.webm"
+ },
+ {
+  "id": "star-glint",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Star glint flare",
+  "use": "Specular highlight on a logo, product edge, blade, badge or coin; \"shiny / new / premium\" accents.",
+  "alpha": true,
+  "bytes": 662480,
+  "duration": 3.0,
+  "file": "09-opus-motion/fx/star-glint.webm"
+ },
+ {
+  "id": "sticker-cutout",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Sticker cut-out (die-cut border)",
+  "use": "Kids / game / social sticker moments, scrapbook explainers, craft-made icon sets; wrap a product PNG to make it a sticker.",
+  "alpha": true,
+  "bytes": 350411,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/sticker-cutout.webm"
+ },
+ {
+  "id": "swirl-portal",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Swirl portal (goo-rim toon hole)",
+  "use": "A \"jump\" device: a product teleporting between use cases, a meanwhile-in-another-universe beat, a doorway reveal for a picture (src inside the core), a playful CTA hole. Pairs with portal-wipe. Overlay-capable.",
+  "alpha": true,
+  "bytes": 880089,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/swirl-portal.webm"
+ },
+ {
+  "id": "tape-stutter",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Tape stutter",
+  "use": "Pre-drop tension, retro / found-tape feel and rhythm edits: wrap any motion in `TapeRemap` with the same segments, or reuse the remap curve for a tape-stop ending.",
+  "alpha": false,
+  "bytes": 431596,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/tape-stutter.webm"
+ },
+ {
+  "id": "theatre-gate",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Theatre gate (framed film print)",
+  "use": "Frames any motion as \"a film being shown\": retro launches, the-story-so-far, nostalgia pieces; solves 4:3 content inside 16:9 frames; wraps other motions via `layers`.",
+  "alpha": false,
+  "bytes": 640438,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/theatre-gate.webm"
+ },
+ {
+  "id": "wash-bloom-colour",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Wash bloom colour",
+  "use": "\"Colour arrives\" climax for line art: botanical / natural-history plates, maps, product sketches, heritage brands.",
+  "alpha": false,
+  "bytes": 1332583,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/wash-bloom-colour.webm"
+ },
+ {
+  "id": "wax-resist-reveal",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Wax resist reveal",
+  "use": "Reveal a hidden message, thank-you names or a feature: greeting cards, kids brands, bedtime stories, education.",
+  "alpha": false,
+  "bytes": 6164411,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/wax-resist-reveal.webm"
+ },
+ {
   "id": "agenda-list-slide",
   "category": "text",
   "category_ar": "دخول النصوص والعناوين",
