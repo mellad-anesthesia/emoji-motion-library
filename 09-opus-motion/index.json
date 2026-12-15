@@ -1,5 +1,82 @@
 [
  {
+  "id": "book-open-3d",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Book open 3D",
+  "use": "Textbook, storybook or \"chapter 1\" openers; education products; any brand story told as a book.",
+  "alpha": false,
+  "bytes": 591948,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/book-open-3d.webm"
+ },
+ {
+  "id": "holo-globe",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Holographic globe",
+  "use": "Geo explainers, news intros, cyber / defence and logistics films. Pairs with target-lock and supply-route-map. transparent=true for an overlay.",
+  "alpha": false,
+  "bytes": 1017816,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/holo-globe.webm"
+ },
+ {
+  "id": "holo-solid-ignite",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Holo solid ignite",
+  "use": "The once-per-film \"the whole thing is ready\" launch beat for products, apps and logos.",
+  "alpha": true,
+  "bytes": 3497104,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/holo-solid-ignite.webm"
+ },
+ {
+  "id": "lidar-canopy-peel",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Lidar canopy peel",
+  "use": "Archaeology / forestry / engineering reveals; \"strip away the noise to find what matters\" in product and brand stories.",
+  "alpha": false,
+  "bytes": 2111010,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/lidar-canopy-peel.webm"
+ },
+ {
+  "id": "popup-spread",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Pop-up book spread",
+  "use": "Children's stories, game trailers, feature-set 'unboxing', onboarding chapters, kids' edtech, playful website heroes.",
+  "alpha": true,
+  "bytes": 345773,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/popup-spread.webm"
+ },
+ {
+  "id": "sun-shadow-measure",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Sun shadow measure",
+  "use": "Shadow-impact stories for a new building, solar-panel roof ranking, \"daylight in a courtyard\", sundial / education pieces, any measured \"how far does it reach\" beat.",
+  "alpha": false,
+  "bytes": 335395,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/sun-shadow-measure.webm"
+ },
+ {
+  "id": "white-model-projection",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "White model projection (data as light)",
+  "use": "Data-as-light hero for urban planning, real-estate portfolios (\"our sites by year\"), campus plans, flood/height studies, infra and B2B brands; any \"data on a physical model\" museum-style piece.",
+  "alpha": false,
+  "bytes": 291374,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/white-model-projection.webm"
+ },
+ {
   "id": "api-request-flow",
   "category": "data",
   "category_ar": "بيانات وأرقام",
