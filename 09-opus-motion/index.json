@@ -1,5 +1,16 @@
 [
  {
+  "id": "accum-render-3d",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Accumulation render 3D",
+  "use": "A Blender-like finish for 3D shots and a drop-in AccumPass pattern (copy the component) for any three.js motion that needs real motion blur and soft shadows; preview uses 2 samples, renders use all.",
+  "alpha": false,
+  "bytes": 728711,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/accum-render-3d.webm"
+ },
+ {
   "id": "book-open-3d",
   "category": "3d",
   "category_ar": "ثلاثي الأبعاد",
@@ -9,6 +20,28 @@
   "bytes": 591948,
   "duration": 4.0,
   "file": "09-opus-motion/3d/book-open-3d.webm"
+ },
+ {
+  "id": "brick-collapse-physics",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Brick collapse physics",
+  "use": "Failure / pivot beats, \"break it to rebuild it\", playful destruction before a rebuild.",
+  "alpha": false,
+  "bytes": 930736,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/brick-collapse-physics.webm"
+ },
+ {
+  "id": "brick-fx-fire-smoke",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Brick FX: fire & smoke",
+  "use": "Launch beats, \"we have lift-off\", stop-motion VFX vocabulary reusable across brick / clay / papercraft looks.",
+  "alpha": false,
+  "bytes": 1084032,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/brick-fx-fire-smoke.webm"
  },
  {
   "id": "holo-globe",
