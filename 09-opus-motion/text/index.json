@@ -658,5 +658,203 @@
   "bytes": 265462,
   "duration": 4.0,
   "file": "09-opus-motion/text/ransom-note-type.webm"
+ },
+ {
+  "id": "rolling-credits",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Rolling credits",
+  "use": "End credits for films, videos and podcasts, \"made by\" rolls, cast / crew / thanks lists; pass bpm to match the music.",
+  "alpha": true,
+  "bytes": 351661,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/rolling-credits.webm"
+ },
+ {
+  "id": "rsvp-invite-card",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "RSVP invite card with button press",
+  "use": "Party, wedding, webinar, launch-event and meetup invitations, RSVP reminders, event sign-up promos, \"reserve your spot\" call-to-actions. Replace the title, host, details (icon: calendar, clock, pin, hanger, gift, star, heart, ticket, phone) and the colours.",
+  "alpha": true,
+  "bytes": 201181,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/rsvp-invite-card.webm"
+ },
+ {
+  "id": "rundown-board",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Rundown board (today in this video)",
+  "use": "\"Today in this video\" agendas, episode chapter lists, top-N intros and tick-off recaps at the end.",
+  "alpha": true,
+  "bytes": 531701,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/rundown-board.webm"
+ },
+ {
+  "id": "sale-countdown-banner",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Sale countdown banner",
+  "use": "Flash sales, launch / early-bird offers, Black-Friday style promos, \"ends soon\" ads, limited-time offers, social and e-commerce video ads.",
+  "alpha": true,
+  "bytes": 897359,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/sale-countdown-banner.webm"
+ },
+ {
+  "id": "scene-tag",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Scene index tag",
+  "use": "Labelling items in showreels, galleries, portfolios, product feature tours and step-by-step videos.",
+  "alpha": true,
+  "bytes": 44934,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/scene-tag.webm"
+ },
+ {
+  "id": "slice-assemble-glyph",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Slice-assemble glyph",
+  "use": "Punchy logo / word reveals with a clean glitch flavour; display type and CJK titles; chapter openers on dark.",
+  "alpha": false,
+  "bytes": 143706,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/slice-assemble-glyph.webm"
+ },
+ {
+  "id": "split-flap-board",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Split-flap board",
+  "use": "Announcements, schedules, countdown/updates, retro tech titles, \"coming soon\" reveals, scoreboards and price boards; give it messages[] with \\n for rows.",
+  "alpha": true,
+  "bytes": 351014,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/split-flap-board.webm"
+ },
+ {
+  "id": "sponsor-slate",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Sponsor slate",
+  "use": "Sponsor reads and \"this video is brought to you by\" slates, partner credits, event sponsor cards and disclosure lines.",
+  "alpha": true,
+  "bytes": 125242,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/sponsor-slate.webm"
+ },
+ {
+  "id": "stacked-repeat-echo",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Stacked repeat echo",
+  "use": "Bold poster-style hero words, music / fashion / sport titles, repeating-text backdrops behind a subject, section openers; replace the text and colours.",
+  "alpha": true,
+  "bytes": 1774813,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/stacked-repeat-echo.webm"
+ },
+ {
+  "id": "stamp-slam",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Stamp slam + keyword pop",
+  "use": "Hard facts, place/date stamps, verdicts and single-word emphasis beats.",
+  "alpha": true,
+  "bytes": 1025446,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/stamp-slam.webm"
+ },
+ {
+  "id": "sting-bug",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "News sting → channel bug",
+  "use": "Intros for weekly updates, newsletters-as-video, YouTube news channels — opening and persistent branding in one object.",
+  "alpha": true,
+  "bytes": 164074,
+  "duration": 3.0,
+  "file": "09-opus-motion/text/sting-bug.webm"
+ },
+ {
+  "id": "story-caption-box",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Story caption box",
+  "use": "Story narration, game cutscene text, timeline time-stamps and location/time chyrons.",
+  "alpha": true,
+  "bytes": 25188,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/story-caption-box.webm"
+ },
+ {
+  "id": "text-on-circle-spin",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Text on a circle, spinning",
+  "use": "Badge / seal / stamp logos, rotating \"coming soon\" or \"limited edition\" rings, music and podcast discs, circular text backdrops, loaders, website decorations; set rings[] and centerText.",
+  "alpha": true,
+  "bytes": 3353264,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/text-on-circle-spin.webm"
+ },
+ {
+  "id": "text-scramble-decode",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Text scramble decode",
+  "use": "Hacker / cyber / AI reveals, tech product titles, \"secret message\" stings, section headers on dark sites, caption reveals; replace the text and charset.",
+  "alpha": true,
+  "bytes": 606318,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/text-scramble-decode.webm"
+ },
+ {
+  "id": "type-architecture",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Type architecture (credits as a set)",
+  "use": "Conference programmes, team rosters, festival line-ups, feature lists: \"credits as a set\" for any short named list; a very distinctive opener.",
+  "alpha": false,
+  "bytes": 74629,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/type-architecture.webm"
+ },
+ {
+  "id": "typewriter-code",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Typewriter code window",
+  "use": "Show the code behind a visual, a command being run, or a \"made with code\" credit beat.",
+  "alpha": true,
+  "bytes": 45325,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/typewriter-code.webm"
+ },
+ {
+  "id": "typewriter-delete-retype",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Typewriter delete & retype",
+  "use": "Hero taglines that cycle (\"Built to be fast / secure / simple\"), search-box and prompt demos, \"we help X do Y\" rotators, chat/AI typing intros, coding-themed titles; set prefix and phrases[].",
+  "alpha": true,
+  "bytes": 29313,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/typewriter-delete-retype.webm"
+ },
+ {
+  "id": "wedding-save-the-date",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Wedding save the date (floral line art)",
+  "use": "Wedding and engagement announcements, save-the-date and invitation reels, anniversary parties, baby showers, any formal \"you are invited\" reveal. Replace names, date, venue, and set colours (sage + gold by default).",
+  "alpha": true,
+  "bytes": 419335,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/wedding-save-the-date.webm"
  }
 ]
