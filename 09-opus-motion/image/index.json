@@ -143,6 +143,17 @@
   "file": "09-opus-motion/image/knife-colour-relay.webm"
  },
  {
+  "id": "knife-paint-plate",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Knife paint plate",
+  "use": "Premium oil-painting look for heroes, art/culture brands and emotional ads; a paint-on reveal for any image.",
+  "alpha": false,
+  "bytes": 2130110,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/knife-paint-plate.webm"
+ },
+ {
   "id": "light-sweep",
   "category": "image",
   "category_ar": "صور ومعالجة",
@@ -262,5 +273,82 @@
   "bytes": 1622230,
   "duration": 4.0,
   "file": "09-opus-motion/image/sticker-cutout-burst.webm"
+ },
+ {
+  "id": "sticker-slap",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Sticker slap",
+  "use": "The universal photo-to-sticker treatment for explainers, social posts and product callouts. Give transparent PNG cut-outs as src; overlay-capable with background transparent.",
+  "alpha": true,
+  "bytes": 197928,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/sticker-slap.webm"
+ },
+ {
+  "id": "telestrator-freeze",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Telestrator freeze (analysis board)",
+  "use": "Sports and gameplay analysis, UX screen-recording teardowns (\"freeze the recording and circle the button\"), product demos, coaching, CCTV-style explainers over any footage or screenshot.",
+  "alpha": false,
+  "bytes": 390977,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/telestrator-freeze.webm"
+ },
+ {
+  "id": "tilt-shift-diorama",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Tilt-shift diorama",
+  "use": "Miniature look over any city / landscape plate, map overviews, \"toy world\" openers; overlay-capable as an image filter.",
+  "alpha": false,
+  "bytes": 302045,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/tilt-shift-diorama.webm"
+ },
+ {
+  "id": "torn-paper-collage",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Torn-paper collage",
+  "use": "Editorial explainers, music videos, zine-style social posts and recaps that show host photos: pass your images in pieces[].src and your words in headline.",
+  "alpha": false,
+  "bytes": 1267174,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/torn-paper-collage.webm"
+ },
+ {
+  "id": "wash-arrival",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Wash arrival",
+  "use": "\"Colour follows the product / runner / sunrise\" storytelling, sketch → finished-render reveals for architecture and real estate, onboarding illustrations that come alive.",
+  "alpha": false,
+  "bytes": 660157,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/wash-arrival.webm"
+ },
+ {
+  "id": "woodblock-print-reveal",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Woodblock print reveal",
+  "use": "\"Printing\" a logo, illustration, map or product shot into existence; heritage / craft / Japanese-themed openers; any multi-layer reveal (riso, screen-print).",
+  "alpha": false,
+  "bytes": 4188607,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/woodblock-print-reveal.webm"
+ },
+ {
+  "id": "woodcut-carve",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Woodcut carve (form-following knife cuts)",
+  "use": "A very crafted treatment for book trailers, folk / heritage brands, history explainers and editorial portraits: give it any still and it carves it live. Pairs with ken-burns for a push.",
+  "alpha": false,
+  "bytes": 1410761,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/woodcut-carve.webm"
  }
 ]
