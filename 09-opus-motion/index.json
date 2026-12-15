@@ -22,17 +22,6 @@
   "file": "09-opus-motion/text/alphabet-letter-trace.webm"
  },
  {
-  "id": "anniversary-years-badge",
-  "category": "text",
-  "category_ar": "دخول النصوص والعناوين",
-  "title": "Anniversary years badge (ribbons & laurel)",
-  "use": "Company and brand anniversaries, \"5 years of ...\" milestones, employee tenure, subscription / membership years, loyalty badges, awards and years-in-business trust marks. Set `years`, the headline and your colours.",
-  "alpha": true,
-  "bytes": 1210641,
-  "duration": 2.93,
-  "file": "09-opus-motion/text/anniversary-years-badge.webm"
- },
- {
   "id": "atomic-orbit-title",
   "category": "text",
   "category_ar": "دخول النصوص والعناوين",
@@ -50,8 +39,8 @@
   "title": "Big stat slide",
   "use": "The \"one number\" beat of a pitch or keynote deck, KPI reveals, annual-report highlights, data-led social posts and explainer videos that need a headline statistic with its source.",
   "alpha": true,
-  "bytes": 397856,
-  "duration": 3.97,
+  "bytes": 398693,
+  "duration": 4.0,
   "file": "09-opus-motion/text/big-stat-slide.webm"
  },
  {
@@ -108,5 +97,214 @@
   "bytes": 558518,
   "duration": 4.0,
   "file": "09-opus-motion/text/bulb-marquee-sign.webm"
+ },
+ {
+  "id": "carved-plaque",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Carved plaque (shadow-theatre title)",
+  "use": "Titles, end cards and chapter cards for heritage, myths and festivals (Lunar New Year, Diwali shadow plays), \"a tale of ...\" openers; works over lamp-screen or any bright backdrop.",
+  "alpha": false,
+  "bytes": 783014,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/carved-plaque.webm"
+ },
+ {
+  "id": "channel-intro-sting",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Channel intro sting (3 s)",
+  "use": "Channel / show intro bumpers, section stingers and \"from the makers of\" openers; optional logo picture above the name.",
+  "alpha": true,
+  "bytes": 205501,
+  "duration": 3.0,
+  "file": "09-opus-motion/text/channel-intro-sting.webm"
+ },
+ {
+  "id": "chapter-countdown",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Chapter countdown (3-2-1 ring)",
+  "use": "Chapter / section intros in tutorials, courses and long videos; \"starting in 3-2-1\" openers before a segment, with the chapter title.",
+  "alpha": true,
+  "bytes": 338269,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/chapter-countdown.webm"
+ },
+ {
+  "id": "chapter-header",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Chapter header",
+  "use": "Step-by-step explainers, timelines, era/location markers and chapter breaks.",
+  "alpha": true,
+  "bytes": 73034,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/chapter-header.webm"
+ },
+ {
+  "id": "chrome-80s-title",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Chrome 80s title",
+  "use": "Synthwave / retro / 80s anime title cards, YouTube intros and game or film trailers.",
+  "alpha": false,
+  "bytes": 414262,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/chrome-80s-title.webm"
+ },
+ {
+  "id": "chrome-title-slam",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Chrome title slam",
+  "use": "Retro title cards, gaming / esports intros, event posters and Y2K chrome brand moments; the extruded, slammed cousin of `chrome-80s-title`.",
+  "alpha": false,
+  "bytes": 389878,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/chrome-title-slam.webm"
+ },
+ {
+  "id": "cinematic-title-card",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Cinematic title card",
+  "use": "Film and documentary titles, trailers, \"a film by\" cards, episode titles and any moody opening over a photo or colour.",
+  "alpha": true,
+  "bytes": 296367,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/cinematic-title-card.webm"
+ },
+ {
+  "id": "comic-burst",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Comic SFX burst",
+  "use": "Impacts, punchlines, notifications and any \"sound you can see\" beat.",
+  "alpha": true,
+  "bytes": 1355539,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/comic-burst.webm"
+ },
+ {
+  "id": "countdown-new-year",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "New-year countdown with fireworks finale",
+  "use": "New-year countdowns, product-launch and live-stream countdowns, sale starts, \"going live in 10\" intros, festival openers, midnight reveals. Set `year`, `message`, `from` (start number) and `tick` (frames per number).",
+  "alpha": true,
+  "bytes": 877181,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/countdown-new-year.webm"
+ },
+ {
+  "id": "counting-objects",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Counting objects",
+  "use": "Early-years maths and number-recognition videos, kids' app promos, preschool lessons and \"how many?\" social posts — pass the count, the shape, the unit word and your colours.",
+  "alpha": true,
+  "bytes": 262955,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/counting-objects.webm"
+ },
+ {
+  "id": "deco-title-bar",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Art deco title bar",
+  "use": "Openers and end cards for galas, launches, 1920s themes, hotel / luxury brands and New Year countdowns.",
+  "alpha": false,
+  "bytes": 534588,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/deco-title-bar.webm"
+ },
+ {
+  "id": "definition-card",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Definition card",
+  "use": "Vocabulary and \"what does X mean\" explainers, glossary beats, language lessons, jargon-busting intros — pass the word, phonetic, part of speech, definition and example.",
+  "alpha": true,
+  "bytes": 85831,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/definition-card.webm"
+ },
+ {
+  "id": "diagonal-assemble-title",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Diagonal assemble title (shatter into title)",
+  "use": "Logo and name reveals (\"the chase ends at the brand\"), event openers, trailers: an assemble-the-title finale with real graphic punch.",
+  "alpha": false,
+  "bytes": 264597,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/diagonal-assemble-title.webm"
+ },
+ {
+  "id": "diagonal-band-title",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Diagonal band title",
+  "use": "Bold documentary, anniversary and report openers; launch numbers with real photos (pass src).",
+  "alpha": false,
+  "bytes": 1884695,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/diagonal-band-title.webm"
+ },
+ {
+  "id": "end-card-credits",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "End card credits",
+  "use": "Closing cards, \"how it was made\" stats, credits and calls to action over the last shot.",
+  "alpha": true,
+  "bytes": 494156,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/end-card-credits.webm"
+ },
+ {
+  "id": "end-screen-cards",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "End screen with video cards",
+  "use": "YouTube / social end screens, \"watch next\" outros and channel sign-offs; keep the card areas for the platform end-screen elements.",
+  "alpha": true,
+  "bytes": 1331937,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/end-screen-cards.webm"
+ },
+ {
+  "id": "event-ticket-reveal",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Event ticket reveal & stub tear",
+  "use": "Concert, festival, conference, cinema and match announcements, \"tickets on sale\" promos, event confirmations and booking flows, gift vouchers. Replace the event name, venue, date/time/seat details and colours; works as a vertical ticket in 9:16.",
+  "alpha": true,
+  "bytes": 329356,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/event-ticket-reveal.webm"
+ },
+ {
+  "id": "fill-in-the-blank",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Fill in the blank",
+  "use": "Grammar and vocabulary exercises, language-learning reels, classroom quiz clips, ESL practice posts and \"can you spot the right word?\" engagement videos — pass the sentence with ___ for the blank, the options and the answer.",
+  "alpha": true,
+  "bytes": 95216,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/fill-in-the-blank.webm"
+ },
+ {
+  "id": "flashcard-flip-deck",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Flashcard flip deck",
+  "use": "Vocabulary, revision and quiz-prep videos, language-learning reels, course trailers and \"test yourself\" social posts — pass your own cards (term + definition), labels and brand colours.",
+  "alpha": true,
+  "bytes": 242981,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/flashcard-flip-deck.webm"
  }
 ]
