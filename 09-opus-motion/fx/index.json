@@ -418,6 +418,17 @@
   "file": "09-opus-motion/fx/sdf-liquid-shade.webm"
  },
  {
+  "id": "smear-frame",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Smear frame",
+  "use": "Instant \"animator craft\" accents on hits, whooshes and logo slams; the multiples / smear grammar for any fast move in a hand-drawn piece.",
+  "alpha": true,
+  "bytes": 300757,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/smear-frame.webm"
+ },
+ {
   "id": "smoke-puffs",
   "category": "fx",
   "category_ar": "مؤثرات",

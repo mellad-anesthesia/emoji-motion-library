@@ -418,6 +418,17 @@
   "file": "09-opus-motion/fx/sdf-liquid-shade.webm"
  },
  {
+  "id": "smear-frame",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Smear frame",
+  "use": "Instant \"animator craft\" accents on hits, whooshes and logo slams; the multiples / smear grammar for any fast move in a hand-drawn piece.",
+  "alpha": true,
+  "bytes": 300757,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/smear-frame.webm"
+ },
+ {
   "id": "smoke-puffs",
   "category": "fx",
   "category_ar": "مؤثرات",
@@ -537,6 +548,215 @@
   "bytes": 344239,
   "duration": 4.0,
   "file": "09-opus-motion/shape/atom-model.webm"
+ },
+ {
+  "id": "bouncing-ball",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Bouncing ball (squash, anticipation, crack, hop)",
+  "use": "Explaining physics / animation principles, playful logo or mascot drops, \"charging then launch\" beats, heavy-impact emphasis.",
+  "alpha": false,
+  "bytes": 265402,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/bouncing-ball.webm"
+ },
+ {
+  "id": "branch-grow",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Branching growth (dendrites / tree / network)",
+  "use": "Growth, learning, neural networks, family trees, decision trees, \"one idea spreads into many\" beats.",
+  "alpha": false,
+  "bytes": 382308,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/branch-grow.webm"
+ },
+ {
+  "id": "brush-paint-in",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Watercolour brush paint-in",
+  "use": "Paint-on reveals of icons, logos, plants, horizons and illustrations in warm editorial / field-journal looks; hand-made accents for nature, craft, wellness and education brands.",
+  "alpha": false,
+  "bytes": 187539,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/brush-paint-in.webm"
+ },
+ {
+  "id": "burin-engrave-hatch",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Burin engrave hatch",
+  "use": "Heritage logo or product reveals, museum labels, banknote / certificate looks, editorial illustration from any SVG path.",
+  "alpha": false,
+  "bytes": 1340266,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/burin-engrave-hatch.webm"
+ },
+ {
+  "id": "call-response",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Call & response (two spheres)",
+  "use": "Two agents / users / systems communicating, a handshake or sync moment, \"a result blooms where two inputs meet\".",
+  "alpha": false,
+  "bytes": 704332,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/call-response.webm"
+ },
+ {
+  "id": "cel-shade-crescent",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Cel shade crescent",
+  "use": "Show or demo the cel-shading primitive; copy the CelShape recipe (clipPath + shape-minus-translated-copy) to give any flat character or prop an anime look with one prop.",
+  "alpha": false,
+  "bytes": 168040,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/cel-shade-crescent.webm"
+ },
+ {
+  "id": "cell-division",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Cell division doubling",
+  "use": "Exponential growth, doubling, compounding, replication, \"one becomes many\".",
+  "alpha": false,
+  "bytes": 1058884,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/cell-division.webm"
+ },
+ {
+  "id": "comet-pulse-guide",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Comet pulse guide",
+  "use": "Data or energy flowing: charging, network traffic, pipelines, audio-to-light; overlay pulses on UI diagrams and product shots.",
+  "alpha": true,
+  "bytes": 652251,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/comet-pulse-guide.webm"
+ },
+ {
+  "id": "compass-construct",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Compass geometry construct",
+  "use": "Sacred-geometry / \"first principles\" / \"how it is built\" openers, logo construction, a geometric intro or outro.",
+  "alpha": false,
+  "bytes": 310577,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/compass-construct.webm"
+ },
+ {
+  "id": "crayon-hatch-fill",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Crayon hatch fill",
+  "use": "Colouring-in as an action: kids/education charts, playful reports, filling a bar, region or silhouette by hand.",
+  "alpha": false,
+  "bytes": 1775552,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/crayon-hatch-fill.webm"
+ },
+ {
+  "id": "dash-flow-field",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Dash flow field",
+  "use": "Ambient \"rhythm / data flow / magnetic field\" backgrounds, interactive-feeling hero loops (the attractor reads like a cursor), music or pulse beats.",
+  "alpha": false,
+  "bytes": 2518875,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/dash-flow-field.webm"
+ },
+ {
+  "id": "easing-graph",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Easing graph + compare tracks",
+  "use": "Explaining easing / timing, UI motion specs, \"slow in, slow out\" lessons, any linear-vs-curved comparison.",
+  "alpha": false,
+  "bytes": 194747,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/easing-graph.webm"
+ },
+ {
+  "id": "exploded-view-balloons",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Exploded view with balloons",
+  "use": "Product teardowns, feature lists, \"what's inside\" hardware or SaaS architecture diagrams.",
+  "alpha": false,
+  "bytes": 20438350,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/exploded-view-balloons.webm"
+ },
+ {
+  "id": "flat-to-3d-sphere",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Flat disc to 3D sphere",
+  "use": "Explaining form / lighting / \"2D vs 3D\", product feature callouts on a hero object, before-after render reveals.",
+  "alpha": false,
+  "bytes": 218485,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/flat-to-3d-sphere.webm"
+ },
+ {
+  "id": "gears",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Meshing gears",
+  "use": "\"How it works\" / process / mechanism sections, cause and effect, teamwork, machinery of an idea.",
+  "alpha": false,
+  "bytes": 3492831,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/gears.webm"
+ },
+ {
+  "id": "grid-beat-construct",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Grid beat construct",
+  "use": "Beat-synced kinetic posters, music promos, logo builds from primitives and Swiss / rational explainer intros.",
+  "alpha": false,
+  "bytes": 242835,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/grid-beat-construct.webm"
+ },
+ {
+  "id": "heart-draw-fill",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Icon draw, fill & glow (heart)",
+  "use": "Love / thanks / success end beats, like-subscribe moments, a finished checkmark or a power-up icon.",
+  "alpha": false,
+  "bytes": 224240,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/heart-draw-fill.webm"
+ },
+ {
+  "id": "hex-comb-build",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Hex comb build",
+  "use": "Building a system cell by cell, modular growth, teamwork / hive, filling a grid of slots.",
+  "alpha": false,
+  "bytes": 710107,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/hex-comb-build.webm"
+ },
+ {
+  "id": "ink-brush-stroke",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Ink brush stroke",
+  "use": "Hand-made accent strokes, underlines, logo swooshes, dividers; the foundation stroke for any brush or calligraphy look.",
+  "alpha": true,
+  "bytes": 34803,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/ink-brush-stroke.webm"
  },
  {
   "id": "agenda-list-slide",
