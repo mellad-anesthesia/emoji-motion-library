@@ -11,6 +11,116 @@
   "file": "09-opus-motion/data/api-request-flow.webm"
  },
  {
+  "id": "atom-electron-cloud",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Atom electron cloud builder",
+  "use": "Chemistry and physics explainers, \"how elements are built\" lessons, periodic-table intros, science channel hero shots.",
+  "alpha": false,
+  "bytes": 402157,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/atom-electron-cloud.webm"
+ },
+ {
+  "id": "axis-ratchet-rescale",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Axis ratchet rescale",
+  "use": "\"Record-breaking\" moments — a viral spike, price bubble, flood level, heat record — in any chart story; pairs with number-counter.",
+  "alpha": false,
+  "bytes": 518592,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/axis-ratchet-rescale.webm"
+ },
+ {
+  "id": "bar-race",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Bar chart race",
+  "use": "Rankings over time: market share by year, top products by quarter, followers by month, league tables, \"who is winning\" stories. Give the names once and one values row per period in `frames`.",
+  "alpha": true,
+  "bytes": 338056,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/bar-race.webm"
+ },
+ {
+  "id": "beat-montage",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Accelerating beat montage",
+  "use": "Recaps, \"so many examples\" sequences, showreels, building energy before a reveal.",
+  "alpha": false,
+  "bytes": 1130251,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/beat-montage.webm"
+ },
+ {
+  "id": "bubble-scatter-grow",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Bubble scatter grow",
+  "use": "Three-variable comparisons: markets by size, growth and margin, countries, products, campaigns, startups. Pass points as [{label, x, y, size, group?, color?}], axis titles and number formats; works on a transparent background.",
+  "alpha": true,
+  "bytes": 232987,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/bubble-scatter-grow.webm"
+ },
+ {
+  "id": "budget-envelope-split",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Budget envelope split",
+  "use": "Personal-finance and budgeting apps, envelope / zero-based budgeting explainers, salary or revenue allocation stories, \"where does my money go\" reels. Pass the income and a list of labelled envelopes with amounts and colours.",
+  "alpha": true,
+  "bytes": 280835,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/budget-envelope-split.webm"
+ },
+ {
+  "id": "cause-effect-chain",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Cause and effect chain",
+  "use": "Domino-effect explainers, \"how X leads to Y\" chains, root-cause stories, economics / science / news cause chains — pass `steps` (2-7 short strings).",
+  "alpha": true,
+  "bytes": 226227,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/cause-effect-chain.webm"
+ },
+ {
+  "id": "chip-stack-bars",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Chip stack bars",
+  "use": "A unit-chart (isotype) alternative to bar charts for counts of things that have names: parts per system, features per tier, ingredients per category.",
+  "alpha": false,
+  "bytes": 208268,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/chip-stack-bars.webm"
+ },
+ {
+  "id": "clock-time-teach",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Clock time teach",
+  "use": "Telling-the-time lessons, kids' routine and schedule videos, ESL time vocabulary, timetable explainers and clock-based countdown/scheduling graphics — pass any list of times and optional captions.",
+  "alpha": true,
+  "bytes": 303389,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/clock-time-teach.webm"
+ },
+ {
+  "id": "comparison-dumbbell",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Comparison dumbbell",
+  "use": "Change between two states per item: before vs after, last year vs this year, plan vs actual, men vs women, A vs B, scores pre- and post-launch. Pass data as [{label, before, after}], set the two series names, colours, prefix / suffix and which direction is good.",
+  "alpha": true,
+  "bytes": 160868,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/comparison-dumbbell.webm"
+ },
+ {
   "id": "backlit-cutout",
   "category": "fx",
   "category_ar": "مؤثرات",
