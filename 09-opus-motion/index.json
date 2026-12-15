@@ -99,6 +99,127 @@
   "file": "09-opus-motion/fx/data-view-flash.webm"
  },
  {
+  "id": "drop-splash-crown",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Drop splash crown",
+  "use": "Drink, food and cosmetics ads, logo openers, \"drop\" product launches and loader hits.",
+  "alpha": false,
+  "bytes": 804472,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/drop-splash-crown.webm"
+ },
+ {
+  "id": "electric-arcs",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Electric arcs",
+  "use": "Energy, power, surges, sci-fi, \"electrifying\" ideas; around mode electrifies a logo or product.",
+  "alpha": true,
+  "bytes": 1694961,
+  "duration": 3.0,
+  "file": "09-opus-motion/fx/electric-arcs.webm"
+ },
+ {
+  "id": "emote-pop",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Emote pop",
+  "use": "Quick reactions over any character, face or UI element: surprise, confusion, idea, love, stress, joy.",
+  "alpha": true,
+  "bytes": 98093,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/emote-pop.webm"
+ },
+ {
+  "id": "eraser-rewind",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Eraser rewind (undo wipe)",
+  "use": "Undo / rewind beats, \"what if we hadn't…\" storytelling, clean wipes between whiteboard sections, correcting a wrong answer on screen.",
+  "alpha": false,
+  "bytes": 73072,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/eraser-rewind.webm"
+ },
+ {
+  "id": "explosion-burst",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Explosion burst",
+  "use": "Game trailers, dramatic reveals, comedy beats, history / battle stories, \"blow up the old way\" transitions.",
+  "alpha": false,
+  "bytes": 583608,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/explosion-burst.webm"
+ },
+ {
+  "id": "eyes-blink",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Eyes blink & look",
+  "use": "Give any shape, logo or object a personality; suspense / \"being watched\" beats in dark scenes.",
+  "alpha": true,
+  "bytes": 50872,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/eyes-blink.webm"
+ },
+ {
+  "id": "fire-flames",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Fire flames (cartoon / real / lava)",
+  "use": "Hearths and campfire ambience, danger beats, hot deals, forge / craft stories, lava worlds; drop over a dark scene with overlay=true.",
+  "alpha": true,
+  "bytes": 884346,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/fire-flames.webm"
+ },
+ {
+  "id": "focus-desaturate",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Focus desaturate",
+  "use": "\"This one\" moments — one user, one store, one product, one data point in a busy scene.",
+  "alpha": false,
+  "bytes": 310317,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/focus-desaturate.webm"
+ },
+ {
+  "id": "frame-blend-timelapse",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Frame-blend time-lapse",
+  "use": "Hyperlapse and time-lapse looks, \"time flies\" beats, light-trail backgrounds; the same speed-integration + sub-frame-average recipe applies to any procedural child.",
+  "alpha": false,
+  "bytes": 798538,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/frame-blend-timelapse.webm"
+ },
+ {
+  "id": "frame-breakout",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Frame breakout",
+  "use": "Thumbnail-style \"pop out of the frame\" moments for any framed media: a product leaving a phone screen, a character leaping from a comic panel, a chart line breaking its axis box; dramatic climaxes.",
+  "alpha": false,
+  "bytes": 680058,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/frame-breakout.webm"
+ },
+ {
+  "id": "freeze-frame-brackets",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Freeze-frame brackets",
+  "use": "\"Wait — look at this\" moments in reaction videos, tutorials, sports, news and explainers.",
+  "alpha": false,
+  "bytes": 486337,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/freeze-frame-brackets.webm"
+ },
+ {
   "id": "agenda-list-slide",
   "category": "text",
   "category_ar": "دخول النصوص والعناوين",
