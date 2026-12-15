@@ -218,5 +218,115 @@
   "bytes": 569069,
   "duration": 4.0,
   "file": "09-opus-motion/ui/empty-state-illustration.webm"
+ },
+ {
+  "id": "glass-lesson-card",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Glass lesson cards",
+  "use": "Lesson, step and definition overlays for educational explainers, product tours and course trailers; the card system of an \"interactive lesson\" video.",
+  "alpha": true,
+  "bytes": 617605,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/glass-lesson-card.webm"
+ },
+ {
+  "id": "glass-ui-cards",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Glass UI cards",
+  "use": "AI-assistant demos, app feature films and website heroes that want a translucent, premium UI look.",
+  "alpha": false,
+  "bytes": 441326,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/glass-ui-cards.webm"
+ },
+ {
+  "id": "hero-gradient-orbs",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Hero gradient orbs",
+  "use": "A full-bleed website hero or section backdrop behind HTML headlines, a landing-page \"mesh gradient\" that moves, or a soft ambient layer under UI mockups. Overlay-capable with background \"transparent\".",
+  "alpha": true,
+  "bytes": 1952393,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/hero-gradient-orbs.webm"
+ },
+ {
+  "id": "hotel-rating-card",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Hotel rating card",
+  "use": "Hotel, rental and resort promos, travel-booking app demos, \"top-rated stay\" reels, property / venue / restaurant rating cards — set the photo, name, stars, score, price and amenities.",
+  "alpha": true,
+  "bytes": 199772,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/hotel-rating-card.webm"
+ },
+ {
+  "id": "icon-grid-burst",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Icon grid burst",
+  "use": "Four benefits in four beats for product promos, feature recaps and slides; ends on a brand lockup.",
+  "alpha": false,
+  "bytes": 261440,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/icon-grid-burst.webm"
+ },
+ {
+  "id": "inspector-popover",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Inspector popover",
+  "use": "Product UI demos, design-tool and configurator promos, \"tweak a parameter\" explainers.",
+  "alpha": false,
+  "bytes": 199089,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/inspector-popover.webm"
+ },
+ {
+  "id": "iso-actuators",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Iso actuators",
+  "use": "IoT / maker / robotics content, \"the code drives the hardware\" explanations, playful product UIs; pair with circuit-rebuild or code-run-sync.",
+  "alpha": false,
+  "bytes": 264994,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/iso-actuators.webm"
+ },
+ {
+  "id": "itinerary-route-stops",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Itinerary route with photo stops",
+  "use": "Trip itineraries, tour and holiday packages, road-trip recaps, day-by-day plans, customer-journey stops — set stops (label, day, note, photo src).",
+  "alpha": true,
+  "bytes": 210222,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/itinerary-route-stops.webm"
+ },
+ {
+  "id": "keystroke-hud",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Keystroke HUD",
+  "use": "Tutorials, dev-tool and productivity-app demos, screen recordings that need the shortcuts shown; lay over a real recording with backdrop none.",
+  "alpha": true,
+  "bytes": 54316,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/keystroke-hud.webm"
+ },
+ {
+  "id": "lesson-carousel",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Lesson carousel",
+  "use": "Course / playlist / step navigation in app promos; a chapter selector at the bottom of an explainer.",
+  "alpha": false,
+  "bytes": 233484,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/lesson-carousel.webm"
  }
 ]
