@@ -55,6 +55,17 @@
   "file": "09-opus-motion/3d/brick-snap-build.webm"
  },
  {
+  "id": "colour-ignition-wave",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Colour ignition wave",
+  "use": "A universal \"before → after / switched on / launch\" hero moment for product, city, platform and data dioramas.",
+  "alpha": false,
+  "bytes": 745578,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/colour-ignition-wave.webm"
+ },
+ {
   "id": "holo-globe",
   "category": "3d",
   "category_ar": "ثلاثي الأبعاد",
