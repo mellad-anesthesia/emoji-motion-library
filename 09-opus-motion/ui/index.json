@@ -636,5 +636,38 @@
   "bytes": 130485,
   "duration": 4.0,
   "file": "09-opus-motion/ui/typing-indicator-chat.webm"
+ },
+ {
+  "id": "ui-shape-morph",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "UI shape morph (one shape, many states)",
+  "use": "Product promos, app-store previews, onboarding heroes and \"what our app does\" loops: edit the `states` table (kind, label, size, radius, colour), set `accent` and `beatFrames` to your music; pairs with cursor-driver.",
+  "alpha": false,
+  "bytes": 251485,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/ui-shape-morph.webm"
+ },
+ {
+  "id": "upload-progress",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Upload progress card",
+  "use": "Upload / download / export states, file-sharing and cloud-storage product demos, \"your file is being processed\" beats, app-store style screenshots.",
+  "alpha": true,
+  "bytes": 144756,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/upload-progress.webm"
+ },
+ {
+  "id": "versus-roster",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Versus roster",
+  "use": "\"Four contenders\" intros for comparisons, tournaments, model or product line-ups and team introductions.",
+  "alpha": false,
+  "bytes": 971183,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/versus-roster.webm"
  }
 ]

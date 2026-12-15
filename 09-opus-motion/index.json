@@ -539,6 +539,94 @@
   "file": "09-opus-motion/fx/wax-resist-reveal.webm"
  },
  {
+  "id": "agent-roster",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Agent roster",
+  "use": "Multi-agent dashboards, leaderboards and AI benchmark videos; overlay-capable with background \"transparent\".",
+  "alpha": true,
+  "bytes": 204816,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/agent-roster.webm"
+ },
+ {
+  "id": "alert-reink-wave",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Alert re-ink wave",
+  "use": "The climax beat of any HUD, alert or \"status changed\" moment; generalises to any palette swap (day to night, calm to alarm, brand A to brand B).",
+  "alpha": false,
+  "bytes": 761849,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/alert-reink-wave.webm"
+ },
+ {
+  "id": "blur-redact-region",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Blur / pixelate redact region",
+  "use": "Hide names, emails, keys or faces in a screen recording or screenshot walkthrough: pass `regions` (0-1 rects) with a `mode` and a label like \"Hidden\".",
+  "alpha": true,
+  "bytes": 59249,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/blur-redact-region.webm"
+ },
+ {
+  "id": "breaking-news-takeover",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Breaking news takeover",
+  "use": "Urgent news beats, alert announcements, \"just in\" updates, product-incident or outage notices, news-style explainers and parody bulletins.",
+  "alpha": true,
+  "bytes": 314854,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/breaking-news-takeover.webm"
+ },
+ {
+  "id": "callout-labels",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Callout labels",
+  "use": "Label the parts of a product, diagram, room or scene; attach facts to moving objects; link vignettes to a central diagram.",
+  "alpha": false,
+  "bytes": 179339,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/callout-labels.webm"
+ },
+ {
+  "id": "cam-chip-sync-badge",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Cam chip + sync badge",
+  "use": "Honest multi-source footage labelling over any split screen, multicam recap, surveillance / CCTV look or UGC wall.",
+  "alpha": true,
+  "bytes": 163586,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/cam-chip-sync-badge.webm"
+ },
+ {
+  "id": "click-ripple-markers",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Click ripple markers",
+  "use": "Show exactly where and when something was clicked in a screen recording, UX test replay or bug report: pass `clicks` with x/y, the frame `at` and the `kind`.",
+  "alpha": true,
+  "bytes": 126490,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/click-ripple-markers.webm"
+ },
+ {
+  "id": "day-ring-dial",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Day ring dial",
+  "use": "A \"day in the life\" clock for time-lapse films, shift / operations timelines or any time-of-day structure; overlay it (background transparent) on footage.",
+  "alpha": true,
+  "bytes": 114975,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/day-ring-dial.webm"
+ },
+ {
   "id": "atom-model",
   "category": "shape",
   "category_ar": "أشكال",
@@ -2517,5 +2605,38 @@
   "bytes": 130485,
   "duration": 4.0,
   "file": "09-opus-motion/ui/typing-indicator-chat.webm"
+ },
+ {
+  "id": "ui-shape-morph",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "UI shape morph (one shape, many states)",
+  "use": "Product promos, app-store previews, onboarding heroes and \"what our app does\" loops: edit the `states` table (kind, label, size, radius, colour), set `accent` and `beatFrames` to your music; pairs with cursor-driver.",
+  "alpha": false,
+  "bytes": 251485,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/ui-shape-morph.webm"
+ },
+ {
+  "id": "upload-progress",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Upload progress card",
+  "use": "Upload / download / export states, file-sharing and cloud-storage product demos, \"your file is being processed\" beats, app-store style screenshots.",
+  "alpha": true,
+  "bytes": 144756,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/upload-progress.webm"
+ },
+ {
+  "id": "versus-roster",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Versus roster",
+  "use": "\"Four contenders\" intros for comparisons, tournaments, model or product line-ups and team introductions.",
+  "alpha": false,
+  "bytes": 971183,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/versus-roster.webm"
  }
 ]
