@@ -251,5 +251,16 @@
   "bytes": 1061602,
   "duration": 4.0,
   "file": "09-opus-motion/image/split-grid-countdown.webm"
+ },
+ {
+  "id": "sticker-cutout-burst",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Sticker cutout burst",
+  "use": "Meme / reaction freeze-frame moments, product hero stickers and thumbnails in motion; give it a transparent PNG as `src`.",
+  "alpha": false,
+  "bytes": 1622230,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/sticker-cutout-burst.webm"
  }
 ]
