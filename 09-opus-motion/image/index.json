@@ -9,5 +9,27 @@
   "bytes": 1951281,
   "duration": 4.0,
   "file": "09-opus-motion/image/ascii-image-grid.webm"
+ },
+ {
+  "id": "autofocus-hunt",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Autofocus hunt",
+  "use": "Suspense reveals, \"did you see that?\" beats, found-footage openers, product reveals with a lens feel.",
+  "alpha": false,
+  "bytes": 428689,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/autofocus-hunt.webm"
+ },
+ {
+  "id": "brush-stroke-reveal",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Brush-stroke reveal",
+  "use": "Ink / painterly titles, heritage and cultural stories, festival greetings, art-brand reveals: pass `src` and `title`, or your own `strokes` as 0-1 coordinates.",
+  "alpha": false,
+  "bytes": 204412,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/brush-stroke-reveal.webm"
  }
 ]
