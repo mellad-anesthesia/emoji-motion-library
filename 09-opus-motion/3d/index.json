@@ -66,6 +66,83 @@
   "file": "09-opus-motion/3d/colour-ignition-wave.webm"
  },
  {
+  "id": "exploded-stack",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Exploded stack (teardown 3D)",
+  "use": "Hardware launches, \"what is inside\" explainers, layered architecture (UI, API, DB as slabs), feature stacks on landing pages; any product screenshot can be one layer via src.",
+  "alpha": false,
+  "bytes": 325433,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/exploded-stack.webm"
+ },
+ {
+  "id": "exploded-view-3d",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Exploded view (3D parts, labels, cutaway)",
+  "use": "Hardware launches, engineering and teaching explainers, \"how it is made\" and product feature call-outs. Replace `parts` (mesh box / cyl / tube / gear / board / sphere / ring) to explode your own object; the axis turns vertical in portrait.",
+  "alpha": false,
+  "bytes": 493231,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/exploded-view-3d.webm"
+ },
+ {
+  "id": "faceted-sea",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Faceted sea",
+  "use": "Calm 3D backdrop for island / travel / logistics / calm-brand heroes and diorama scenes; a looping website hero; put title words in HTML over it.",
+  "alpha": false,
+  "bytes": 508835,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/faceted-sea.webm"
+ },
+ {
+  "id": "floating-devices-stack",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Floating devices stack (3D laptop, tablet, phone)",
+  "use": "App / SaaS launches, \"works on every device\" beats, store previews and landing-page heroes. Pass `screens` (your screenshots), `devices` order, brand colours and a `title`.",
+  "alpha": true,
+  "bytes": 469697,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/floating-devices-stack.webm"
+ },
+ {
+  "id": "glass-strip-sweep",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Glass strip-light sweep",
+  "use": "Premium product reveals for SaaS / hardware brands, app-icon glass hero, launch-film openers.",
+  "alpha": false,
+  "bytes": 404872,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/glass-strip-sweep.webm"
+ },
+ {
+  "id": "globe-3d",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Globe (3D, day/night, arcs)",
+  "use": "Global reach stats, travel and logistics routes, climate and space explainers, \"we ship worldwide\" beats. Use `textureSrc` for a real equirectangular map; set `background: \"transparent\"` to overlay.",
+  "alpha": true,
+  "bytes": 356475,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/globe-3d.webm"
+ },
+ {
+  "id": "hex-island-grow",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Hex island grow",
+  "use": "\"Growth\" stories — a startup year, city planning, community, a product ecosystem; a satisfying loop for websites; pair with the faceted-sea look.",
+  "alpha": false,
+  "bytes": 491017,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/hex-island-grow.webm"
+ },
+ {
   "id": "holo-globe",
   "category": "3d",
   "category_ar": "ثلاثي الأبعاد",
@@ -86,6 +163,39 @@
   "bytes": 3497104,
   "duration": 4.0,
   "file": "09-opus-motion/3d/holo-solid-ignite.webm"
+ },
+ {
+  "id": "iso-blocks-3d",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Iso blocks (3D clay)",
+  "use": "Declining (or any) metric stories, step-by-step progress, playful looping data explainers in real 3D.",
+  "alpha": false,
+  "bytes": 230681,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/iso-blocks-3d.webm"
+ },
+ {
+  "id": "iso-city-build",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Iso city build",
+  "use": "Smart-city, platform, ecosystem and architecture explainers; \"watch it grow\" openers; pass your own map rows and leave room for a title after the pull-back.",
+  "alpha": false,
+  "bytes": 526579,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/iso-city-build.webm"
+ },
+ {
+  "id": "isometric-room-build",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Isometric room build (3D furniture drop-in)",
+  "use": "Interior design, real estate, home / furniture e-commerce, \"build your space\" and game-lobby beats. Choose the `furniture` list, palette colours and `wallArt` image; add a `title`.",
+  "alpha": true,
+  "bytes": 459401,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/isometric-room-build.webm"
  },
  {
   "id": "lidar-canopy-peel",
