@@ -253,6 +253,17 @@
   "file": "09-opus-motion/fx/grease-pencil-mark.webm"
  },
  {
+  "id": "impact-frame",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Impact frame (flash, shake, punch)",
+  "use": "Beat drops, fight and comedy shorts, stat slams, game trailers. Set `scene: false` and `background: \"transparent\"` to lay the flash + speed lines over other layers; pairs with comic-burst and speed-lines.",
+  "alpha": true,
+  "bytes": 799219,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/impact-frame.webm"
+ },
+ {
   "id": "ink-blot-stop",
   "category": "fx",
   "category_ar": "مؤثرات",
@@ -295,6 +306,105 @@
   "bytes": 1753527,
   "duration": 4.0,
   "file": "09-opus-motion/fx/loupe-magnify.webm"
+ },
+ {
+  "id": "magnifier-loupe",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Magnifier reading loupe",
+  "use": "Drawing attention to fine print, a definition, a UI detail or a chart value; \"look closer\" and \"read along\" beats in explainers and product tours.",
+  "alpha": true,
+  "bytes": 758018,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/magnifier-loupe.webm"
+ },
+ {
+  "id": "marker-ring-arrow",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Marker ring and arrow",
+  "use": "Annotating any video, map, chart or UI capture; sports analysis, \"what happened vs what should have\", callouts and pointers; a punchy alternative to pencil / blueprint annotation looks.",
+  "alpha": true,
+  "bytes": 104846,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/marker-ring-arrow.webm"
+ },
+ {
+  "id": "palette-reink",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Palette re-ink (squeegee recolour)",
+  "use": "Time passing (day/night hours), seasons, product colourways, A/B variants — any \"same thing, new palette\" beat.",
+  "alpha": false,
+  "bytes": 259553,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/palette-reink.webm"
+ },
+ {
+  "id": "physics-pile",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Physics pile (falling, stacking shapes)",
+  "use": "Playful product demos, logos or words that fall into a heap, music-from-collisions, data drops (one body per item), toy / game stories.",
+  "alpha": false,
+  "bytes": 1220471,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/physics-pile.webm"
+ },
+ {
+  "id": "portal-glow",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Portal glow",
+  "use": "\"The goal / destination / unlock\" beat, level-ups and launches; ends in a white-out you can cut on.",
+  "alpha": false,
+  "bytes": 501343,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/portal-glow.webm"
+ },
+ {
+  "id": "practical-light-shadow-jump",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Practical light shadow jump",
+  "use": "\"Switching on\" moments: product power-on, store opening, an idea lighting up, a story turning from dark to hopeful.",
+  "alpha": false,
+  "bytes": 108213,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/practical-light-shadow-jump.webm"
+ },
+ {
+  "id": "registration-snap",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Registration snap (loose print layers clamp)",
+  "use": "The \"everything locks into place\" beat before a date, price or launch fact; multi-plane parallax that does not look like moving mountains.",
+  "alpha": false,
+  "bytes": 957154,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/registration-snap.webm"
+ },
+ {
+  "id": "scribble-ball",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Scribble ball",
+  "use": "Frustration, confusion, overthinking, \"problem\" states, bad moods.",
+  "alpha": true,
+  "bytes": 738431,
+  "duration": 3.0,
+  "file": "09-opus-motion/fx/scribble-ball.webm"
+ },
+ {
+  "id": "sdf-liquid-shade",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "SDF liquid shade",
+  "use": "The shading look under liquid motions: drops, logo melts, blob loaders, liquid buttons and transitions; also a standalone glossy-goo background.",
+  "alpha": false,
+  "bytes": 989617,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/sdf-liquid-shade.webm"
  },
  {
   "id": "agenda-list-slide",
