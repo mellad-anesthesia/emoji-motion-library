@@ -6,7 +6,7 @@
   "title": "Agenda list slide",
   "use": "Meeting and webinar agendas, chapter lists, course outlines, table-of-contents beats and \"what we will cover\" slides in decks and videos.",
   "alpha": true,
-  "bytes": 512150,
+  "bytes": 374299,
   "duration": 4.0,
   "file": "09-opus-motion/text/agenda-list-slide.webm"
  },
@@ -17,7 +17,7 @@
   "title": "Alphabet letter trace",
   "use": "Kids' phonics and handwriting videos, alphabet series, ESL letter lessons, number-writing practice and educational app promos. Works for A-Z, a-z and 0-9 (up to 3 characters at once, e.g. \"Aa\"); pass a built-in picture or your own image.",
   "alpha": true,
-  "bytes": 115746,
+  "bytes": 81334,
   "duration": 4.0,
   "file": "09-opus-motion/text/alphabet-letter-trace.webm"
  },
@@ -28,8 +28,85 @@
   "title": "Anniversary years badge (ribbons & laurel)",
   "use": "Company and brand anniversaries, \"5 years of ...\" milestones, employee tenure, subscription / membership years, loyalty badges, awards and years-in-business trust marks. Set `years`, the headline and your colours.",
   "alpha": true,
-  "bytes": 0,
-  "duration": null,
+  "bytes": 1210641,
+  "duration": 2.93,
   "file": "09-opus-motion/text/anniversary-years-badge.webm"
+ },
+ {
+  "id": "atomic-orbit-title",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Atomic orbit title (retro toon)",
+  "use": "Playful show or episode titles, product names for tech and comedy brands, YouTube intros; complements stamp-slam and blur-in-title.",
+  "alpha": false,
+  "bytes": 820429,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/atomic-orbit-title.webm"
+ },
+ {
+  "id": "big-stat-slide",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Big stat slide",
+  "use": "The \"one number\" beat of a pitch or keynote deck, KPI reveals, annual-report highlights, data-led social posts and explainer videos that need a headline statistic with its source.",
+  "alpha": true,
+  "bytes": 397856,
+  "duration": 3.97,
+  "file": "09-opus-motion/text/big-stat-slide.webm"
+ },
+ {
+  "id": "birthday-cake-candles",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Birthday cake, candles & blow-out",
+  "use": "Birthday greetings and reels, party invites, \"happy birthday\" posts, team-member birthdays, kids party intros, any \"make a wish\" reveal. Replace the name, title and colours; set the candle count to the age (up to 12).",
+  "alpha": true,
+  "bytes": 2484288,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/birthday-cake-candles.webm"
+ },
+ {
+  "id": "blob-to-wordmark",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Blob to wordmark",
+  "use": "Liquid logo reveals for beverages, cosmetics and apps named after liquids; end cards.",
+  "alpha": false,
+  "bytes": 331821,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/blob-to-wordmark.webm"
+ },
+ {
+  "id": "blur-in-title",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Blur-in title card",
+  "use": "Documentary title cards, chapter/zone names, place names and calm caption swaps.",
+  "alpha": true,
+  "bytes": 164098,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/blur-in-title.webm"
+ },
+ {
+  "id": "bouncing-ball-singalong",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Bouncing-ball singalong",
+  "use": "Jingles, slogans, safety rhymes, karaoke captions, kids learning content; works over any backdrop motion (set `background` transparent-ish or pass `src`).",
+  "alpha": false,
+  "bytes": 204145,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/bouncing-ball-singalong.webm"
+ },
+ {
+  "id": "bulb-marquee-sign",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Bulb marquee sign",
+  "use": "Counted reveals (countdowns, launch names, award winners), premiere / Vegas / theatre titles, event openers.",
+  "alpha": false,
+  "bytes": 558518,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/bulb-marquee-sign.webm"
  }
 ]
