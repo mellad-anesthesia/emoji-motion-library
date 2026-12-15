@@ -330,6 +330,17 @@
   "file": "09-opus-motion/fx/marker-ring-arrow.webm"
  },
  {
+  "id": "mix",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Mix (layer motions together)",
+  "use": "Building a richer shot out of several motions at once (e.g. aurora sky + neon sign + embers, or a photo look + callouts + captions).",
+  "alpha": false,
+  "bytes": 337428,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/mix.webm"
+ },
+ {
   "id": "palette-reink",
   "category": "fx",
   "category_ar": "مؤثرات",
@@ -482,6 +493,17 @@
   "bytes": 640438,
   "duration": 4.0,
   "file": "09-opus-motion/fx/theatre-gate.webm"
+ },
+ {
+  "id": "vhs-crt-pass",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "VHS CRT pass",
+  "use": "Retro, 80s, found-footage and synthwave looks over any picture; use overlay:true for a scanline/grille/corner/noise finish over other layers; the power-on and tracking bursts double as a tape transition.",
+  "alpha": true,
+  "bytes": 16252928,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/vhs-crt-pass.webm"
  },
  {
   "id": "wash-bloom-colour",

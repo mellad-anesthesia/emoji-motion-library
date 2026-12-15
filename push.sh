@@ -7,7 +7,7 @@ for f in $(cd /home/sandbox/eml/09-opus-motion && ls */*.webm 2>/dev/null); do
   [ -f "/home/sandbox/out-opus/$f" ] || { echo "stale: $f"; rm -f "/home/sandbox/eml/09-opus-motion/$f"; }
 done
 for f in /home/sandbox/out-opus/*/*.webm; do
-  sz=$(stat -c%s "$f"); if [ "$sz" -gt 8000000 ]; then
+  sz=$(stat -c%s "$f"); if [ "$sz" -gt 25000000 ]; then
     ffmpeg -v error -y -c:v libvpx-vp9 -i "$f" -c:v libvpx-vp9 -crf 48 -b:v 0 -pix_fmt yuva420p -auto-alt-ref 0 -row-mt 1 -an "$f.small.webm" && mv "$f.small.webm" "$f" && echo "shrunk $(basename $f) $sz -> $(stat -c%s "$f")"
   fi
 done

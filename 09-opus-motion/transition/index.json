@@ -1,0 +1,24 @@
+[
+ {
+  "id": "match-cut",
+  "category": "transition",
+  "category_ar": "انتقالات",
+  "title": "Match cut (shape continues)",
+  "use": "Premium launch films, showreels and one-shot explainers: copy the rect/clip-path maths into any scene change so a button, screen or circle continues as a shape in the next scene (pairs with cursor-driver and ui-shape-morph).",
+  "alpha": false,
+  "bytes": 100753,
+  "duration": 4.0,
+  "file": "09-opus-motion/transition/match-cut.webm"
+ },
+ {
+  "id": "transition-reel",
+  "category": "transition",
+  "category_ar": "انتقالات",
+  "title": "Transition reel",
+  "use": "Previewing and choosing transitions; each panel names the transition (and variant) that revealed it.",
+  "alpha": false,
+  "bytes": 420412,
+  "duration": 4.0,
+  "file": "09-opus-motion/transition/transition-reel.webm"
+ }
+]

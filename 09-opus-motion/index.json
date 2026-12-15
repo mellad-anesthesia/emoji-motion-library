@@ -330,6 +330,17 @@
   "file": "09-opus-motion/fx/marker-ring-arrow.webm"
  },
  {
+  "id": "mix",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Mix (layer motions together)",
+  "use": "Building a richer shot out of several motions at once (e.g. aurora sky + neon sign + embers, or a photo look + callouts + captions).",
+  "alpha": false,
+  "bytes": 337428,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/mix.webm"
+ },
+ {
   "id": "palette-reink",
   "category": "fx",
   "category_ar": "مؤثرات",
@@ -484,6 +495,17 @@
   "file": "09-opus-motion/fx/theatre-gate.webm"
  },
  {
+  "id": "vhs-crt-pass",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "VHS CRT pass",
+  "use": "Retro, 80s, found-footage and synthwave looks over any picture; use overlay:true for a scanline/grille/corner/noise finish over other layers; the power-on and tracking bursts double as a tape transition.",
+  "alpha": true,
+  "bytes": 16252928,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/vhs-crt-pass.webm"
+ },
+ {
   "id": "wash-bloom-colour",
   "category": "fx",
   "category_ar": "مؤثرات",
@@ -504,6 +526,17 @@
   "bytes": 6164411,
   "duration": 4.0,
   "file": "09-opus-motion/fx/wax-resist-reveal.webm"
+ },
+ {
+  "id": "atom-model",
+  "category": "shape",
+  "category_ar": "أشكال",
+  "title": "Atom / molecule model",
+  "use": "Chemistry / physics explainers, end stage of a scale-dive, science and materials brands.",
+  "alpha": false,
+  "bytes": 344239,
+  "duration": 4.0,
+  "file": "09-opus-motion/shape/atom-model.webm"
  },
  {
   "id": "agenda-list-slide",
@@ -1373,5 +1406,27 @@
   "bytes": 419335,
   "duration": 4.0,
   "file": "09-opus-motion/text/wedding-save-the-date.webm"
+ },
+ {
+  "id": "match-cut",
+  "category": "transition",
+  "category_ar": "انتقالات",
+  "title": "Match cut (shape continues)",
+  "use": "Premium launch films, showreels and one-shot explainers: copy the rect/clip-path maths into any scene change so a button, screen or circle continues as a shape in the next scene (pairs with cursor-driver and ui-shape-morph).",
+  "alpha": false,
+  "bytes": 100753,
+  "duration": 4.0,
+  "file": "09-opus-motion/transition/match-cut.webm"
+ },
+ {
+  "id": "transition-reel",
+  "category": "transition",
+  "category_ar": "انتقالات",
+  "title": "Transition reel",
+  "use": "Previewing and choosing transitions; each panel names the transition (and variant) that revealed it.",
+  "alpha": false,
+  "bytes": 420412,
+  "duration": 4.0,
+  "file": "09-opus-motion/transition/transition-reel.webm"
  }
 ]
