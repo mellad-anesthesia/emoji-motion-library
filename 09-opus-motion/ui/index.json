@@ -328,5 +328,126 @@
   "bytes": 233484,
   "duration": 4.0,
   "file": "09-opus-motion/ui/lesson-carousel.webm"
+ },
+ {
+  "id": "loader-spinner-set",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Loader / spinner set",
+  "use": "Loading, buffering, \"generating…\" and splash screens for apps and websites; pick the variant that matches the brand, or show all six as a sheet.",
+  "alpha": true,
+  "bytes": 116123,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/loader-spinner-set.webm"
+ },
+ {
+  "id": "logo-wall-grid",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Logo wall grid",
+  "use": "Client / partner / customer logo walls, \"as seen in\" and sponsor slides, integration lists and social-proof sections of decks, sales videos and landing pages.",
+  "alpha": true,
+  "bytes": 569903,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/logo-wall-grid.webm"
+ },
+ {
+  "id": "magnet-pin",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Magnet pin (board token)",
+  "use": "The hero token on any board or map: you-are-here, a delivery truck, a player piece, a \"we are here\" marker; pairs with map-route and board-camera.",
+  "alpha": false,
+  "bytes": 97455,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/magnet-pin.webm"
+ },
+ {
+  "id": "masonry-gallery-switch",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Ring to masonry gallery switch",
+  "use": "Showcase and portfolio reveals, app tours (\"switch between views\"), template or asset library intros, \"browse everything\" beats.",
+  "alpha": false,
+  "bytes": 321040,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/masonry-gallery-switch.webm"
+ },
+ {
+  "id": "menu-board-items",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Menu board (chalk or clean)",
+  "use": "Cafe, restaurant, bakery and food-truck menus, price lists, specials boards, event menus, any \"items with prices\" list in sections — set sections, items, prices and colours.",
+  "alpha": true,
+  "bytes": 102443,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/menu-board-items.webm"
+ },
+ {
+  "id": "notification-stack",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Notification stack (iOS / macOS / Android / toast)",
+  "use": "Social proof (\"new order!\"), app demos, urgency hooks in ads, \"your inbox in 10 seconds\" gags; pass your own items.",
+  "alpha": true,
+  "bytes": 211826,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/notification-stack.webm"
+ },
+ {
+  "id": "planned-vs-heard-checklist",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Planned vs heard checklist",
+  "use": "Launch checklists, project timelines, run-of-show vs reality, onboarding steps, release-day minute-by-minute; overlay-capable (background transparent).",
+  "alpha": true,
+  "bytes": 68833,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/planned-vs-heard-checklist.webm"
+ },
+ {
+  "id": "player-toolbar",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Lesson player toolbar",
+  "use": "Making a narrated explainer, tutorial or product walkthrough feel like a real interactive player; an on-screen caption bar with step progress.",
+  "alpha": true,
+  "bytes": 447278,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/player-toolbar.webm"
+ },
+ {
+  "id": "poll-results-bars",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Poll results bars",
+  "use": "Poll and survey results, \"you voted\" reveals, audience-choice moments, A/B vote summaries, quiz answers and social engagement posts.",
+  "alpha": true,
+  "bytes": 99502,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/poll-results-bars.webm"
+ },
+ {
+  "id": "property-listing-card",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Property listing card",
+  "use": "Real-estate, rental and hospitality listings, property-site hero animations, agent promo reels, marketplace item cards. Pass a photo src, the price, beds / baths / area, the location and feature tags; horizontal card in 16:9, vertical in 1:1 and 9:16.",
+  "alpha": true,
+  "bytes": 200794,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/property-listing-card.webm"
+ },
+ {
+  "id": "recipe-ingredients-steps",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Recipe: ingredients then timed steps",
+  "use": "Recipe and cooking reels, meal-kit and food-brand promos, how-to-make-it explainers, kitchen app demos — set the dish, ingredients, steps (with minutes) and a dish photo.",
+  "alpha": true,
+  "bytes": 127615,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/recipe-ingredients-steps.webm"
  }
 ]
