@@ -242,6 +242,72 @@
   "file": "09-opus-motion/3d/low-poly-terrain-flyover.webm"
  },
  {
+  "id": "ocean-surface-3d",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Ocean surface 3D",
+  "use": "Travel, maritime and calm brand heroes, film openers, looping website backgrounds (put the words in HTML over it). For a stylised low-poly sea use faceted-sea instead.",
+  "alpha": false,
+  "bytes": 2074452,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/ocean-surface-3d.webm"
+ },
+ {
+  "id": "orbiting-icons-sphere",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Orbiting icons sphere",
+  "use": "Integrations / \"works with\" walls, feature or skills clouds, ecosystem and partner beats, community and category hubs. Pass `items` (labels), optional `icons` names or `images` (logos) and brand `colors`.",
+  "alpha": true,
+  "bytes": 1711772,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/orbiting-icons-sphere.webm"
+ },
+ {
+  "id": "particle-shape-morph",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Particle shape morph",
+  "use": "\"Ideas / data take shape\" beats, logo-to-particle intros, tech-product hero loops; the collapse hands off to a shockwave or flash transition.",
+  "alpha": false,
+  "bytes": 7226620,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/particle-shape-morph.webm"
+ },
+ {
+  "id": "plan-tilt",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Plan tilt to 3D",
+  "use": "Architecture, product or system explainers: show that the diagram and the 3D thing are the same; walk into a space.",
+  "alpha": false,
+  "bytes": 1187815,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/plan-tilt.webm"
+ },
+ {
+  "id": "plinth-progress-ring",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Plinth progress ring",
+  "use": "A loading / unlocking / onboarding-step indicator on a product pedestal; bind `progress` (0..1) to a counter, or leave it at -1 to auto-run fill, hold and drain.",
+  "alpha": false,
+  "bytes": 314255,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/plinth-progress-ring.webm"
+ },
+ {
+  "id": "pointcloud-orbit",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Point cloud orbit",
+  "use": "Turn any still into a living 3D data sculpture; \"Thanos snap\" exits; tech/AI vision moments.",
+  "alpha": false,
+  "bytes": 5268612,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/pointcloud-orbit.webm"
+ },
+ {
   "id": "popup-spread",
   "category": "3d",
   "category_ar": "ثلاثي الأبعاد",
