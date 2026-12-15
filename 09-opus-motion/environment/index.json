@@ -1,0 +1,24 @@
+[
+ {
+  "id": "aurora",
+  "category": "environment",
+  "category_ar": "بيئات ومشاهد",
+  "title": "Aurora curtain",
+  "use": "Polar / night / wonder / title-card backdrops; transparent overlay for any night sky.",
+  "alpha": true,
+  "bytes": 1223906,
+  "duration": 4.0,
+  "file": "09-opus-motion/environment/aurora.webm"
+ },
+ {
+  "id": "bubbles",
+  "category": "environment",
+  "category_ar": "بيئات ومشاهد",
+  "title": "Iridescent bubbles",
+  "use": "Clean / fresh / soap / fizz / bubbly-mood beats, underwater ambience; overlay bubbles on footage.",
+  "alpha": true,
+  "bytes": 2197087,
+  "duration": 4.0,
+  "file": "09-opus-motion/environment/bubbles.webm"
+ }
+]

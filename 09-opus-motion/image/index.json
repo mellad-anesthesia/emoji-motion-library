@@ -350,5 +350,16 @@
   "bytes": 1410761,
   "duration": 4.0,
   "file": "09-opus-motion/image/woodcut-carve.webm"
+ },
+ {
+  "id": "xray-scan",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "X-ray scan reveal",
+  "use": "Showing what is inside / how it works, scanning or analysing beats, tech and science explainers.",
+  "alpha": false,
+  "bytes": 2308876,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/xray-scan.webm"
  }
 ]
