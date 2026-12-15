@@ -1,5 +1,16 @@
 [
  {
+  "id": "api-request-flow",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "API request flow",
+  "use": "Explaining how an API call works, backend architecture, REST / HTTP basics, error-handling stories (a 500 shakes the node), latency and developer-docs videos.",
+  "alpha": true,
+  "bytes": 224277,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/api-request-flow.webm"
+ },
+ {
   "id": "backlit-cutout",
   "category": "fx",
   "category_ar": "مؤثرات",
@@ -801,6 +812,127 @@
   "bytes": 1101182,
   "duration": 4.0,
   "file": "09-opus-motion/hud/prompt-wall.webm"
+ },
+ {
+  "id": "radial-blueprint",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Radial blueprint plan",
+  "use": "Hero background for systems / knowledge / network stories; reveal 3-8 categories around a hub.",
+  "alpha": false,
+  "bytes": 3331173,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/radial-blueprint.webm"
+ },
+ {
+  "id": "scribble-circle-highlight",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Scribble circle highlight",
+  "use": "Circle the button, underline the setting, box the table or highlight the number in any screen recording: pass `marks` with the region (x, y, w, h in 0-1), the mark `type` and your own label.",
+  "alpha": true,
+  "bytes": 223869,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/scribble-circle-highlight.webm"
+ },
+ {
+  "id": "social-post-embed",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Social post embed",
+  "use": "Showing what someone posted in a news piece, explainer or reaction video: a quote, a viral claim, a customer comment, a screenshot-style callout.",
+  "alpha": true,
+  "bytes": 249772,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/social-post-embed.webm"
+ },
+ {
+  "id": "spec-chip-rail",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Spec chip rail",
+  "use": "Spec sheets, feature checklists, pricing summaries — keeps every fact on screen long enough to read.",
+  "alpha": true,
+  "bytes": 2169630,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/spec-chip-rail.webm"
+ },
+ {
+  "id": "spotlight-dim-focus",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Spotlight dim focus",
+  "use": "Walk a viewer through parts of a screen recording one region at a time (\"first the search bar, then the chart, then save\"): pass `regions` (0-1 rects) with captions.",
+  "alpha": true,
+  "bytes": 71536,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/spotlight-dim-focus.webm"
+ },
+ {
+  "id": "sync-grid",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Sync grid (evidence on one clock)",
+  "use": "Dashcam + CCTV + log comparisons, \"which happened first\", sports replays, launch/telemetry reconstructions, A/B latency demos (three apps responding to one tap), product race comparisons.",
+  "alpha": false,
+  "bytes": 159403,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/sync-grid.webm"
+ },
+ {
+  "id": "target-lock-box",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Target lock box",
+  "use": "\"Look here now\" pointers for product features, UI walkthroughs, sports/video analysis and spec explainers.",
+  "alpha": true,
+  "bytes": 3062992,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/target-lock-box.webm"
+ },
+ {
+  "id": "target-lock",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Target lock",
+  "use": "Gaming edits, tech reviews (\"found the bug\") and product highlights on a screenshot, face or map; pairs with target-lock-box (different 45-degree style).",
+  "alpha": true,
+  "bytes": 79536,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/target-lock.webm"
+ },
+ {
+  "id": "tooltip-pointer",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Tooltip pointer",
+  "use": "Explain a control in a product tour, onboarding walkthrough or screen-recording tutorial: pass `tips` with the target x/y, a title and a sentence of text.",
+  "alpha": true,
+  "bytes": 130229,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/tooltip-pointer.webm"
+ },
+ {
+  "id": "zoom-inset-box",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Zoom inset box",
+  "use": "Show tiny UI detail legibly in a screen recording (a menu item, a number, a toggle): set `zooms` with the source region, the inset position and a still of the footage in `src`.",
+  "alpha": true,
+  "bytes": 55444,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/zoom-inset-box.webm"
+ },
+ {
+  "id": "zoom-tunnel",
+  "category": "hud",
+  "category_ar": "HUD وشاشات تقنية",
+  "title": "Zoom-through tunnel",
+  "use": "\"Entering the system\" / hyperspace beats that land on a single key word.",
+  "alpha": false,
+  "bytes": 3685374,
+  "duration": 4.0,
+  "file": "09-opus-motion/hud/zoom-tunnel.webm"
  },
  {
   "id": "atom-model",
