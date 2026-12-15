@@ -471,5 +471,192 @@
   "bytes": 1810361,
   "duration": 4.0,
   "file": "09-opus-motion/text/letters-become-image.webm"
+ },
+ {
+  "id": "logo-assemble",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Logo assemble (wireframe, shards lock in)",
+  "use": "Logo stings, brand intros and end cards; set text to the brand name or src to a logo file.",
+  "alpha": false,
+  "bytes": 755764,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/logo-assemble.webm"
+ },
+ {
+  "id": "logo-reveal-lines",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Logo reveal: sweeping lines",
+  "use": "Clean logo intros and outros for a channel, product or studio; wordmark text or your own logo image.",
+  "alpha": true,
+  "bytes": 204062,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/logo-reveal-lines.webm"
+ },
+ {
+  "id": "marquee-ticker",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Marquee ticker",
+  "use": "Hype reels, event promos, client-logo walls (pill style), website section dividers, \"now playing\" bars; replace the items with your own words.",
+  "alpha": false,
+  "bytes": 773459,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/marquee-ticker.webm"
+ },
+ {
+  "id": "mask-rise-title",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Mask-rise title",
+  "use": "Chapter titles, principle/step headers, end-card headlines and list reveals.",
+  "alpha": true,
+  "bytes": 116842,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/mask-rise-title.webm"
+ },
+ {
+  "id": "myth-vs-fact",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Myth vs fact",
+  "use": "Myth-busting beats, misconception explainers, health / science / finance \"common belief vs reality\" shorts, quiz answers — pass your own myth and fact.",
+  "alpha": true,
+  "bytes": 252974,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/myth-vs-fact.webm"
+ },
+ {
+  "id": "neon-sign",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Neon sign ignite",
+  "use": "Shop/venue names, nightlife or retro beats, \"open\" moments and glowing titles.",
+  "alpha": false,
+  "bytes": 241237,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/neon-sign.webm"
+ },
+ {
+  "id": "news-strap",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "News strap (broadcast lower third)",
+  "use": "News / market / update videos, podcast name straps (PROFILE tab), changelog bulletins — one strap that holds the headline for the whole programme.",
+  "alpha": true,
+  "bytes": 49254,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/news-strap.webm"
+ },
+ {
+  "id": "newsreel-ident",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Newsreel ident (searchlights & globe)",
+  "use": "Vintage intros and outros for history channels, anniversaries, retro launches, \"this week in…\" shows; reprise it as the end card.",
+  "alpha": false,
+  "bytes": 791092,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/newsreel-ident.webm"
+ },
+ {
+  "id": "number-counter",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Number counter",
+  "use": "Depth/altitude/speed meters, growing stats, countdowns, progress percentages and scoreboards.",
+  "alpha": true,
+  "bytes": 538610,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/number-counter.webm"
+ },
+ {
+  "id": "outline-to-fill-text",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Outline to fill text",
+  "use": "Bold website hero words, section titles, poster-style stat words, title cards and reel openers; works as a looping brand headline.",
+  "alpha": true,
+  "bytes": 112760,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/outline-to-fill-text.webm"
+ },
+ {
+  "id": "paper-strip-title",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Paper strip title (scroll unroll + seal)",
+  "use": "East-Asian festival titles, poems, recipes, letters, wedding / anniversary cards; any \"unrolling scroll\" title over a dark scene.",
+  "alpha": true,
+  "bytes": 43049,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/paper-strip-title.webm"
+ },
+ {
+  "id": "per-letter-wave",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Per-letter wave",
+  "use": "Playful titles, loading and waiting states, \"hello\" greetings, party / music / kids content, website hero words, looping caption accents; replace the text.",
+  "alpha": true,
+  "bytes": 291531,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/per-letter-wave.webm"
+ },
+ {
+  "id": "pixel-logo-drop",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Pixel logo drop",
+  "use": "Retro title cards, game-jam and stream intros, \"achievement unlocked\" end cards.",
+  "alpha": false,
+  "bytes": 246895,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/pixel-logo-drop.webm"
+ },
+ {
+  "id": "qa-slide",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Q&A slide",
+  "use": "FAQ and Q&A segments in decks, webinars and explainer videos, \"common questions\" slides, interview-style answers and objection handling beats.",
+  "alpha": true,
+  "bytes": 84000,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/qa-slide.webm"
+ },
+ {
+  "id": "quiz-question-reveal",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Quiz question reveal",
+  "use": "Quiz shorts, \"can you guess\" engagement beats, classroom / course videos, trivia — pass the question, options and the correct index.",
+  "alpha": true,
+  "bytes": 185267,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/quiz-question-reveal.webm"
+ },
+ {
+  "id": "quote-slide",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Quote slide",
+  "use": "Testimonial and pull-quote slides, customer or founder quotes in pitch decks, interview highlights, quote cards for social and videos.",
+  "alpha": true,
+  "bytes": 91176,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/quote-slide.webm"
+ },
+ {
+  "id": "ransom-note-type",
+  "category": "text",
+  "category_ar": "دخول النصوص والعناوين",
+  "title": "Ransom-note type",
+  "use": "Punk and editorial titles, music promos, meme captions and zine-style hero words. Distinct from comic-burst and stamp-slam.",
+  "alpha": false,
+  "bytes": 265462,
+  "duration": 4.0,
+  "file": "09-opus-motion/text/ransom-note-type.webm"
  }
 ]
