@@ -220,6 +220,138 @@
   "file": "09-opus-motion/data/empty-next-cell.webm"
  },
  {
+  "id": "energy-jar-fill",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Energy jar fill",
+  "use": "Visualising stores and quantities (energy, budget, storage, progress) as glowing jars — a physical alternative to a bar chart in explainers and lessons.",
+  "alpha": false,
+  "bytes": 1507941,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/energy-jar-fill.webm"
+ },
+ {
+  "id": "fitness-activity-rings",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Fitness activity rings",
+  "use": "Fitness, wellness and habit apps and promos: daily steps / calories / active minutes, closing-your-rings moments, streak and weekly-consistency stories. Each ring has its own label, value, goal, unit and colour; the week row and streak count are props.",
+  "alpha": true,
+  "bytes": 401301,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/fitness-activity-rings.webm"
+ },
+ {
+  "id": "flame-test-colors",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Flame test colours",
+  "use": "Chemistry lessons on flame tests and emission, \"why fireworks have colours\", element-by-element reveals, school science channels.",
+  "alpha": false,
+  "bytes": 273890,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/flame-test-colors.webm"
+ },
+ {
+  "id": "floorplan-draw",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Floor plan draw",
+  "use": "Real-estate listings and new-build promos, interior design and renovation reveals, office or store layouts, venue plans. Describe the layout with a rooms list of {label, x, y, w, h} in your own units (metres, feet); areas are computed or given.",
+  "alpha": true,
+  "bytes": 93799,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/floorplan-draw.webm"
+ },
+ {
+  "id": "flow-diagram",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Flow diagram (packets on edges)",
+  "use": "How-it-works explainers (APIs, AI agents, networks, payments), onboarding and architecture videos: pass `nodes` + `edges`; optionally `steps` to script which edge fires when.",
+  "alpha": false,
+  "bytes": 235174,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/flow-diagram.webm"
+ },
+ {
+  "id": "function-plot",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Function plot (curve, tangent, area)",
+  "use": "Maths and physics teaching, finance curves, \"explain the formula\" and derivative / integral explainers.",
+  "alpha": false,
+  "bytes": 145596,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/function-plot.webm"
+ },
+ {
+  "id": "funnel-conversion",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Funnel conversion",
+  "use": "Sales and signup funnels, hiring pipelines, checkout drop-off, content-to-lead stories, any \"how many survive each step\" breakdown. Replace stages, colours, prefix / suffix.",
+  "alpha": true,
+  "bytes": 145164,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/funnel-conversion.webm"
+ },
+ {
+  "id": "gantt-timeline",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Gantt timeline",
+  "use": "Schedules and roadmaps: project plans, launch timelines, sprint plans, production calendars, course or treatment plans. Pass tasks as [{label, start, end, group?, progress?}] and milestones as [{label, at}] in any unit (days, weeks, months); use tickLabels for named periods.",
+  "alpha": true,
+  "bytes": 143661,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/gantt-timeline.webm"
+ },
+ {
+  "id": "gauge-kpi-dial",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Gauge KPI dial",
+  "use": "One headline KPI with a good / ok / bad reading: NPS, uptime, conversion rate, utilisation, health score, goal progress. Set value, min, max, zones, prefix / suffix.",
+  "alpha": true,
+  "bytes": 276030,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/gauge-kpi-dial.webm"
+ },
+ {
+  "id": "git-branch-graph",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Git branch graph",
+  "use": "Explaining branching and merging, release flow, pull-request workflows, version-control tutorials, \"how our team ships\" and developer-tool promos.",
+  "alpha": true,
+  "bytes": 200045,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/git-branch-graph.webm"
+ },
+ {
+  "id": "grid-exception",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Grid exception (the one that breaks out)",
+  "use": "\"One product or person that breaks the mould\" stories, the outlier in the data, launch films: a system plus one exception.",
+  "alpha": false,
+  "bytes": 156375,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/grid-exception.webm"
+ },
+ {
+  "id": "grid-score",
+  "category": "data",
+  "category_ar": "بيانات وأرقام",
+  "title": "Grid score (poster is the score)",
+  "use": "Music or audio brand films, event posters, timetables, \"your data is the design\" reveals, spec sheets; a data-driven Swiss poster instead of a generic bar chart.",
+  "alpha": false,
+  "bytes": 43850,
+  "duration": 4.0,
+  "file": "09-opus-motion/data/grid-score.webm"
+ },
+ {
   "id": "backlit-cutout",
   "category": "fx",
   "category_ar": "مؤثرات",
