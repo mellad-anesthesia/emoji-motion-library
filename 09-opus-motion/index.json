@@ -44,6 +44,17 @@
   "file": "09-opus-motion/3d/brick-fx-fire-smoke.webm"
  },
  {
+  "id": "brick-snap-build",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Brick snap build",
+  "use": "\"Built from the ground up\" brand / product / logo builds, education and kids' content, countdowns.",
+  "alpha": false,
+  "bytes": 1001515,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/brick-snap-build.webm"
+ },
+ {
   "id": "holo-globe",
   "category": "3d",
   "category_ar": "ثلاثي الأبعاد",
