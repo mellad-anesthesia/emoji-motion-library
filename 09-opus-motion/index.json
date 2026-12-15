@@ -1760,6 +1760,39 @@
   "file": "09-opus-motion/image/brush-stroke-reveal.webm"
  },
  {
+  "id": "crayon-pressure-pass",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Crayon pressure pass",
+  "use": "Kids / edu / family brands, \"hand-drawn by a child\" moments, playful onboarding and recap drawings; the wax filter idea works on any stroke art.",
+  "alpha": false,
+  "bytes": 1507716,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/crayon-pressure-pass.webm"
+ },
+ {
+  "id": "dot-matrix",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Dot matrix / halftone / particle image",
+  "use": "Music-video stylisation, beat-synced reveals of a picture, retro LED signage, print/poster looks.",
+  "alpha": false,
+  "bytes": 1534214,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/dot-matrix.webm"
+ },
+ {
+  "id": "duotone",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Duotone recolour",
+  "use": "Brand-colour unification of mixed stills, mood switches (calm -> panic, day -> night), print-style looks.",
+  "alpha": false,
+  "bytes": 376706,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/duotone.webm"
+ },
+ {
   "id": "atom-model",
   "category": "shape",
   "category_ar": "أشكال",
