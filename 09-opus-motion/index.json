@@ -1870,6 +1870,116 @@
   "file": "09-opus-motion/image/knife-colour-relay.webm"
  },
  {
+  "id": "light-sweep",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Night light sweep",
+  "use": "Mood beats in night scenes: a car passing, arriving somewhere at night, a reveal of someone at the door.",
+  "alpha": false,
+  "bytes": 1175764,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/light-sweep.webm"
+ },
+ {
+  "id": "negative-develop-reveal",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Negative develop reveal",
+  "use": "Before/after reveals: archive photos, \"the real picture\" moments, X-ray → product, a teaser image coming into view.",
+  "alpha": false,
+  "bytes": 544811,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/negative-develop-reveal.webm"
+ },
+ {
+  "id": "perspective-flatten",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Perspective flatten",
+  "use": "Turning any oblique photo into a map or plan: sports shot maps, floor plans from a room photo, a whiteboard photo straightened into a clean diagram, real-estate site plans. A strong \"how did they do that\" moment.",
+  "alpha": false,
+  "bytes": 610988,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/perspective-flatten.webm"
+ },
+ {
+  "id": "photomontage-tower",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Photomontage tower",
+  "use": "\"People built this\" — company growth, team milestones, user photos stacked into a product, building or logo.",
+  "alpha": false,
+  "bytes": 2029783,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/photomontage-tower.webm"
+ },
+ {
+  "id": "pixel-dither",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Pixelate + Bayer dither look",
+  "use": "Retro game / pixel-art cinematics, moody cold opens, unifying mixed stills into one pixel style.",
+  "alpha": false,
+  "bytes": 1341132,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/pixel-dither.webm"
+ },
+ {
+  "id": "press-lift",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Press and lift (entrance / exit preset)",
+  "use": "A universal comes-into-focus / fades-into-memory entrance for any layer: a rumour growing, a deadline pressing in, forgotten items lifting away. Copy the numbers (scale 2.6 -> 1, blur 34 -> 0, 0.55 s; lift 1 -> 1.9, 0.9 s) onto any wrapper.",
+  "alpha": false,
+  "bytes": 311592,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/press-lift.webm"
+ },
+ {
+  "id": "proportion-sweep",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Proportion sweep",
+  "use": "Any \"X % of …\" statistic over a photo or video — share lost, churn, coverage — instantly readable with the sound off.",
+  "alpha": false,
+  "bytes": 209082,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/proportion-sweep.webm"
+ },
+ {
+  "id": "riso-plate-reveal",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Riso plate reveal",
+  "use": "Brand / product reveals where a new colour is a new feature, history timelines (one ink per era), \"colour returning\" recoveries, zine and indie title intros. Pass `src` to print any image in three plates.",
+  "alpha": false,
+  "bytes": 280258,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/riso-plate-reveal.webm"
+ },
+ {
+  "id": "spinning-headline",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Spinning headline (newsreel paper)",
+  "use": "\"The headline said…\" beats in history, PR, legal, true-crime and news explainers; works with your own front-page image.",
+  "alpha": false,
+  "bytes": 1950441,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/spinning-headline.webm"
+ },
+ {
+  "id": "split-grid-countdown",
+  "category": "image",
+  "category_ar": "صور ومعالجة",
+  "title": "Split-grid countdown",
+  "use": "Launches, product drops, election / sports / score countdowns, multi-camera event recaps and \"many sources agree\" evidence beats; pass your own `images`.",
+  "alpha": false,
+  "bytes": 1061602,
+  "duration": 4.0,
+  "file": "09-opus-motion/image/split-grid-countdown.webm"
+ },
+ {
   "id": "atom-model",
   "category": "shape",
   "category_ar": "أشكال",
