@@ -75,5 +75,27 @@
   "bytes": 4836153,
   "duration": 4.0,
   "file": "09-opus-motion/fx/crayon-wax-shader.webm"
+ },
+ {
+  "id": "cyanotype-water-bloom",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Cyanotype water bloom",
+  "use": "Rain / flood / emotion beats on any paper-based motion; a melancholy turn in a blueprint or patent story.",
+  "alpha": false,
+  "bytes": 1083599,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/cyanotype-water-bloom.webm"
+ },
+ {
+  "id": "data-view-flash",
+  "category": "fx",
+  "category_ar": "مؤثرات",
+  "title": "Data view flash",
+  "use": "Rhythmic \"under the hood / what the AI sees\" accents; hiding hard cuts on music beats.",
+  "alpha": false,
+  "bytes": 432489,
+  "duration": 4.0,
+  "file": "09-opus-motion/fx/data-view-flash.webm"
  }
 ]
