@@ -2418,5 +2418,104 @@
   "bytes": 164542,
   "duration": 4.0,
   "file": "09-opus-motion/ui/story-progress-frames.webm"
+ },
+ {
+  "id": "success-check-burst",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Success / error check burst",
+  "use": "Payment done, form submitted, upload finished, task failed — a confirmation state for apps, checkout flows, onboarding and product demos.",
+  "alpha": true,
+  "bytes": 465335,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/success-check-burst.webm"
+ },
+ {
+  "id": "talking-head-pip",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Talking head PiP",
+  "use": "Course videos, creator explainers, product walkthroughs with a host; pair with caption-style motions for subtitles.",
+  "alpha": false,
+  "bytes": 435897,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/talking-head-pip.webm"
+ },
+ {
+  "id": "team-grid-photos",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Team grid with photos",
+  "use": "Meet-the-team and about-us slides, speaker lineups, advisor and contributor walls, org intros in pitch decks, videos and landing pages.",
+  "alpha": true,
+  "bytes": 308055,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/team-grid-photos.webm"
+ },
+ {
+  "id": "terminal-install-progress",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Terminal install progress",
+  "use": "Install / setup / \"get started in one command\" beats, CLI and package-manager promos, developer onboarding, build or deploy output, release trailers.",
+  "alpha": true,
+  "bytes": 72637,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/terminal-install-progress.webm"
+ },
+ {
+  "id": "testimonial-card-carousel",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Testimonial card carousel",
+  "use": "Social proof sections, customer-love videos, case-study teasers, landing-page testimonial strips, review roundups and app-store style praise.",
+  "alpha": true,
+  "bytes": 267640,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/testimonial-card-carousel.webm"
+ },
+ {
+  "id": "three-column-features",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Three-column features",
+  "use": "Feature and benefit slides, \"why us\" and pillars of a plan, product overviews, service lists and three-point summaries for decks, promos and landing pages.",
+  "alpha": true,
+  "bytes": 107820,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/three-column-features.webm"
+ },
+ {
+  "id": "toast-stack-loop",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Toast stack loop",
+  "use": "Product demos of feedback and notifications, a UX-patterns explainer, loading/err states for websites, or an overlay that makes a screenshot feel alive.",
+  "alpha": true,
+  "bytes": 284908,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/toast-stack-loop.webm"
+ },
+ {
+  "id": "tv-wall-switch-on",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "TV wall switch-on",
+  "use": "Showcasing many outputs (videos, testimonials, products, social proof) in one warm composition; pass up to five `images`.",
+  "alpha": false,
+  "bytes": 2528549,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/tv-wall-switch-on.webm"
+ },
+ {
+  "id": "typing-indicator-chat",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Chat with typing indicator",
+  "use": "Support-bot, AI-assistant and messaging product demos, \"talk to us\" website sections, onboarding conversations, any \"someone is typing…\" beat.",
+  "alpha": true,
+  "bytes": 130485,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/typing-indicator-chat.webm"
  }
 ]
