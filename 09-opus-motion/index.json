@@ -2330,5 +2330,93 @@
   "bytes": 127615,
   "duration": 4.0,
   "file": "09-opus-motion/ui/recipe-ingredients-steps.webm"
+ },
+ {
+  "id": "review-stars-rating",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Review stars rating",
+  "use": "App-store / product ratings, \"rated 4.8 by customers\" proof, review summaries, satisfaction scores, restaurant / course / service rating reveals and landing-page trust badges.",
+  "alpha": true,
+  "bytes": 217549,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/review-stars-rating.webm"
+ },
+ {
+  "id": "roadmap-swimlanes",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Roadmap swimlanes",
+  "use": "Product and project roadmaps, release plans, quarterly OKR timelines, programme schedules and \"what ships when\" slides for decks, videos and status pages.",
+  "alpha": true,
+  "bytes": 249480,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/roadmap-swimlanes.webm"
+ },
+ {
+  "id": "screen-recorder-camera",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Screen recorder camera",
+  "use": "Make any UI demo look like a premium product recording: SaaS walkthroughs, feature launches, tutorials; edit keys to aim the camera at your own panes.",
+  "alpha": false,
+  "bytes": 547023,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/screen-recorder-camera.webm"
+ },
+ {
+  "id": "skeleton-shimmer",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Skeleton shimmer",
+  "use": "Loading states for websites and apps — a \"content is on its way\" backdrop, product demos of fast-loading UI, or a loading overlay before real content fades in.",
+  "alpha": true,
+  "bytes": 25392,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/skeleton-shimmer.webm"
+ },
+ {
+  "id": "sms-thread",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "SMS thread on a phone",
+  "use": "Product explainers that show an automated text conversation, follow-up sequences (\"Day 2 / Day 5\"), booking confirmations.",
+  "alpha": false,
+  "bytes": 204122,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/sms-thread.webm"
+ },
+ {
+  "id": "snap-grid-collapse",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Snap grid collapse",
+  "use": "The \"we organise it all\" promise for SaaS, CMS, schedulers, file managers and inbox tools; the effect after ui-accumulation-storm.",
+  "alpha": false,
+  "bytes": 1855651,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/snap-grid-collapse.webm"
+ },
+ {
+  "id": "split-compare",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Split-screen compare",
+  "use": "Before/after, A vs B, two tools / two styles / two renderers of the same thing.",
+  "alpha": false,
+  "bytes": 8540612,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/split-compare.webm"
+ },
+ {
+  "id": "story-progress-frames",
+  "category": "ui",
+  "category_ar": "واجهات",
+  "title": "Story progress frames",
+  "use": "Story / reel mockups, \"swipe through\" product tours, social recaps, vertical slideshow promos and app-store style feature walk-throughs.",
+  "alpha": true,
+  "bytes": 164542,
+  "duration": 4.0,
+  "file": "09-opus-motion/ui/story-progress-frames.webm"
  }
 ]
