@@ -9,5 +9,49 @@
   "bytes": 2036549,
   "duration": 4.0,
   "file": "09-opus-motion/document/doc-highlight-evidence.webm"
+ },
+ {
+  "id": "document-marker-highlight",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Document marker highlight",
+  "use": "Evidence explainers, legal/finance/news videos, \"the report says…\" beats, investor updates. (A dark-desk yellow-highlighter take lives in doc-highlight-evidence.)",
+  "alpha": false,
+  "bytes": 1589651,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/document-marker-highlight.webm"
+ },
+ {
+  "id": "document-zoom-highlight",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Document zoom + highlight",
+  "use": "Quoting a report, contract, court filing, policy or press release on screen - \"here is the line that matters\" - with the source credited.",
+  "alpha": false,
+  "bytes": 1238938,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/document-zoom-highlight.webm"
+ },
+ {
+  "id": "evidence-board",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Evidence board",
+  "use": "\"N sources agree\" moments: fact-checks, incident reports, product teardowns (\"reviews, benchmarks and the spec sheet all point to the battery\"), investigative explainers, legal / compliance stories.",
+  "alpha": false,
+  "bytes": 233259,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/evidence-board.webm"
+ },
+ {
+  "id": "lift-the-flap",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Lift the flap",
+  "use": "Quiz and answer reveals, \"before you guess…\" moments, myth-vs-fact beats and interactive-feeling explainers.",
+  "alpha": false,
+  "bytes": 540898,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/lift-the-flap.webm"
  }
 ]
