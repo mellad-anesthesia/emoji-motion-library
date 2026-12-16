@@ -64,5 +64,27 @@
   "bytes": 347825,
   "duration": 4.0,
   "file": "09-opus-motion/camera/orbit-parallax.webm"
+ },
+ {
+  "id": "rack-focus",
+  "category": "camera",
+  "category_ar": "كاميرا",
+  "title": "Rack focus",
+  "use": "Shifting attention from one thing to another in a still-image scene; cinematic reveals; product-then-environment shots; drama beats.",
+  "alpha": false,
+  "bytes": 167236,
+  "duration": 4.0,
+  "file": "09-opus-motion/camera/rack-focus.webm"
+ },
+ {
+  "id": "time-remap-clock",
+  "category": "camera",
+  "category_ar": "كاميرا",
+  "title": "Time remap clock",
+  "use": "Visualising or tuning holds / slow-mo on beats; template for retiming any library motion without drifting off the timeline.",
+  "alpha": false,
+  "bytes": 180925,
+  "duration": 4.0,
+  "file": "09-opus-motion/camera/time-remap-clock.webm"
  }
 ]
