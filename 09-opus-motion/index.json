@@ -1980,6 +1980,61 @@
   "file": "09-opus-motion/game/match-stats-compare.webm"
  },
  {
+  "id": "medal-podium",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Medal podium",
+  "use": "Results and winners reveals: Olympic-style medal ceremonies, tournament top three, race and contest podiums, quiz or sales leaderboards, \"top 3 of the year\" slides. Give the winners as {name, detail, colors[], src}, in order 1st, 2nd, 3rd.",
+  "alpha": true,
+  "bytes": 363271,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/medal-podium.webm"
+ },
+ {
+  "id": "palette-lut-grade",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Palette LUT grade",
+  "use": "Honest pixel-art day/night, mood shifts and spotlight effects that never leave the palette; the grading model for any pixel scene (slot-indexed art + per-stage colour table).",
+  "alpha": false,
+  "bytes": 861359,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/palette-lut-grade.webm"
+ },
+ {
+  "id": "pixel-platformer-scene",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Pixel platformer scene",
+  "use": "Gaming channels, indie-game trailers, \"level up\" beats in explainers and nostalgic brand ads; set `events` to land coins and stomps on the music.",
+  "alpha": false,
+  "bytes": 714077,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/pixel-platformer-scene.webm"
+ },
+ {
+  "id": "pixel-reward-burst",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Pixel reward burst",
+  "use": "Unlock / reward / reveal beats in gamified product videos, giveaways and \"new feature\" reveals.",
+  "alpha": false,
+  "bytes": 186077,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/pixel-reward-burst.webm"
+ },
+ {
+  "id": "pixel-sprite-scene",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Pixel sprite scene (state machine)",
+  "use": "Retro game promos, indie-dev trailers, nostalgic social posts and loading loops. Pass `sprite`, `palette` and `states` to retheme; for a lit-set storytelling look use lit-pixel-sprite instead.",
+  "alpha": false,
+  "bytes": 64435,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/pixel-sprite-scene.webm"
+ },
+ {
   "id": "agent-roster",
   "category": "hud",
   "category_ar": "HUD وشاشات تقنية",
