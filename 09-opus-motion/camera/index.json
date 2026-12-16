@@ -86,5 +86,16 @@
   "bytes": 180925,
   "duration": 4.0,
   "file": "09-opus-motion/camera/time-remap-clock.webm"
+ },
+ {
+  "id": "whip-pan",
+  "category": "camera",
+  "category_ar": "كاميرا",
+  "title": "Whip pan",
+  "use": "Energetic cuts between product shots, locations, slides or portfolio images; a swish-pan transition inside one clip; travel and event recaps.",
+  "alpha": false,
+  "bytes": 216715,
+  "duration": 4.0,
+  "file": "09-opus-motion/camera/whip-pan.webm"
  }
 ]
