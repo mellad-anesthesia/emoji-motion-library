@@ -20,5 +20,49 @@
   "bytes": 1255934,
   "duration": 4.0,
   "file": "09-opus-motion/map/city-zoom-label.webm"
+ },
+ {
+  "id": "coverage-route",
+  "category": "map",
+  "category_ar": "خرائط",
+  "title": "Coverage route (floor plan)",
+  "use": "Robot vacuums / mowers, delivery rounds, sprinkler or cleaning coverage, \"how the algorithm covers the space\" payoffs.",
+  "alpha": true,
+  "bytes": 1924200,
+  "duration": 4.0,
+  "file": "09-opus-motion/map/coverage-route.webm"
+ },
+ {
+  "id": "elevation-profile",
+  "category": "map",
+  "category_ar": "خرائط",
+  "title": "Elevation profile",
+  "use": "Hike, ride, run and race route explainers, stage profiles, any height-versus-distance story. Pass `data` (heights, evenly spaced along the route) and `distance`.",
+  "alpha": true,
+  "bytes": 409459,
+  "duration": 4.0,
+  "file": "09-opus-motion/map/elevation-profile.webm"
+ },
+ {
+  "id": "flight-arcs",
+  "category": "map",
+  "category_ar": "خرائط",
+  "title": "Flight arcs (great-circle routes)",
+  "use": "Global reach, shipping and travel routes, network/hub-and-spoke stories, \"from here to there\" beats; swap `routes` for any lat/lon pairs.",
+  "alpha": true,
+  "bytes": 467558,
+  "duration": 4.0,
+  "file": "09-opus-motion/map/flight-arcs.webm"
+ },
+ {
+  "id": "hairline-feature-trace",
+  "category": "map",
+  "category_ar": "خرائط",
+  "title": "Hairline feature trace",
+  "use": "Route, network and boundary reveals on terrains and maps; complements map-route and topdown-terrain.",
+  "alpha": false,
+  "bytes": 195284,
+  "duration": 4.0,
+  "file": "09-opus-motion/map/hairline-feature-trace.webm"
  }
 ]
