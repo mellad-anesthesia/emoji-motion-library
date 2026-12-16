@@ -88,6 +88,17 @@
   "file": "09-opus-motion/character/crowd-bob.webm"
  },
  {
+  "id": "flame-sprite",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Flame sprite",
+  "use": "A warm mascot for energy, ideas, \"spark\" and craft metaphors; intros, explainers and stickers with hand-animation charm.",
+  "alpha": false,
+  "bytes": 3079839,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/flame-sprite.webm"
+ },
+ {
   "id": "flat-person-desk",
   "category": "character",
   "category_ar": "شخصيات",
@@ -97,5 +108,27 @@
   "bytes": 346296,
   "duration": 4.0,
   "file": "09-opus-motion/character/flat-person-desk.webm"
+ },
+ {
+  "id": "paper-critter-rig",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Paper critter rig",
+  "use": "A reusable storybook hero for explainers, kids’ content and brand journeys; a mascot in a paper world.",
+  "alpha": true,
+  "bytes": 454703,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/paper-critter-rig.webm"
+ },
+ {
+  "id": "pictogram-figure",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Pictogram figure (geometric athlete)",
+  "use": "\"Person doing X\" icon animation for explainers, onboarding, sports, workplace steps, fitness and safety instructions — any brand colour, no character design needed.",
+  "alpha": true,
+  "bytes": 261516,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/pictogram-figure.webm"
  }
 ]
