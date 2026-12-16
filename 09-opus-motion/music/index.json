@@ -119,5 +119,93 @@
   "bytes": 150954,
   "duration": 4.0,
   "file": "09-opus-motion/music/mixer-faders.webm"
+ },
+ {
+  "id": "now-playing-card",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Now playing card (album art + scrubber + controls)",
+  "use": "Music release and playlist promos, \"now playing\" overlays for streams and radio, app-store screenshots for audio apps, podcast and audiobook UI beats. Swap track, artist and cover art; pass audioSrc to make the art breathe.",
+  "alpha": true,
+  "bytes": 120444,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/now-playing-card.webm"
+ },
+ {
+  "id": "podcast-audiogram",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Podcast audiogram (cover + waveform + captions)",
+  "use": "Podcast episode teasers, quote clips for Reels / Shorts / LinkedIn, voice-note and radio promos, spoken-word and interview highlights. Pass audioSrc for real audio-reactive bounce.",
+  "alpha": true,
+  "bytes": 681363,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/podcast-audiogram.webm"
+ },
+ {
+  "id": "shutter-blur",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Shutter motion blur (wrapper demo)",
+  "use": "Premium finish for type slams, whips and crash zooms — wrap just the hit moments (cost scales with samples).",
+  "alpha": true,
+  "bytes": 123255,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/shutter-blur.webm"
+ },
+ {
+  "id": "stage-curtain",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Painted stage + curtains",
+  "use": "“And now…” announcements, show/reveal framing, open/close bookends, a recurring chorus set, kids’ and storybook videos.",
+  "alpha": true,
+  "bytes": 2359833,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/stage-curtain.webm"
+ },
+ {
+  "id": "time-stutter",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Time stutter (DJ retrig)",
+  "use": "Emphasis edits on a word like “repeat”, pre-drop tension, promo retrigs; wrap any motion and list the stutter points.",
+  "alpha": true,
+  "bytes": 333346,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/time-stutter.webm"
+ },
+ {
+  "id": "token-sampler-prompt",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Token sampler prompt (LLM typing)",
+  "use": "AI-product videos, “how an LLM picks the next word” explainers, prompt demos; feed `lyrics` to type exactly on the vocal.",
+  "alpha": true,
+  "bytes": 1860230,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/token-sampler-prompt.webm"
+ },
+ {
+  "id": "token-tree",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Token tree (what the model could have said)",
+  "use": "LLM explainers (“what the model could have said”), decision trees, branching-story or A/B moments; pairs with token-sampler-prompt.",
+  "alpha": true,
+  "bytes": 1065231,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/token-tree.webm"
+ },
+ {
+  "id": "tracklist-reveal",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Tracklist reveal (numbered tracks + durations)",
+  "use": "Album and EP announcements, playlist and mixtape reveals, setlists, podcast chapter lists, festival lineups (use the duration column for set times), \"what is on the record\" beats.",
+  "alpha": true,
+  "bytes": 314537,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/tracklist-reveal.webm"
  }
 ]
