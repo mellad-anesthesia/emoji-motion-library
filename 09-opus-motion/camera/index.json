@@ -31,5 +31,38 @@
   "bytes": 1040827,
   "duration": 4.0,
   "file": "09-opus-motion/camera/canvas-flythrough.webm"
+ },
+ {
+  "id": "crash-zoom",
+  "category": "camera",
+  "category_ar": "كاميرا",
+  "title": "Crash zoom",
+  "use": "Comedic or dramatic emphasis on a face, product, number or object in any image; reaction beats; \"wait, what?\" moments.",
+  "alpha": false,
+  "bytes": 786490,
+  "duration": 4.0,
+  "file": "09-opus-motion/camera/crash-zoom.webm"
+ },
+ {
+  "id": "dolly-zoom",
+  "category": "camera",
+  "category_ar": "كاميرا",
+  "title": "Dolly zoom (vertigo)",
+  "use": "A moment of dread, realisation or \"oh no\" on a portrait, product or place photo; thriller and true-crime beats; dramatic reveal punctuation.",
+  "alpha": false,
+  "bytes": 144540,
+  "duration": 4.0,
+  "file": "09-opus-motion/camera/dolly-zoom.webm"
+ },
+ {
+  "id": "orbit-parallax",
+  "category": "camera",
+  "category_ar": "كاميرا",
+  "title": "Orbit parallax",
+  "use": "Bringing a still product, person or character photo to life; hero images and portfolio shots; photo-to-3D-feel loops.",
+  "alpha": false,
+  "bytes": 347825,
+  "duration": 4.0,
+  "file": "09-opus-motion/camera/orbit-parallax.webm"
  }
 ]
