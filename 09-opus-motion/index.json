@@ -5060,6 +5060,17 @@
   "file": "09-opus-motion/texture/hide-carve-patterns.webm"
  },
  {
+  "id": "pattern-scroll",
+  "category": "texture",
+  "category_ar": "خامات وخشوم",
+  "title": "Pattern scroll",
+  "use": "Brandable looping backgrounds behind titles, lower thirds, slides and web sections; retro / Memphis / editorial wallpaper; set background transparent for a pattern overlay.",
+  "alpha": true,
+  "bytes": 1611954,
+  "duration": 4.0,
+  "file": "09-opus-motion/texture/pattern-scroll.webm"
+ },
+ {
   "id": "match-cut",
   "category": "transition",
   "category_ar": "انتقالات",
