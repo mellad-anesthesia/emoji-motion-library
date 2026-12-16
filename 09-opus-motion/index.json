@@ -1364,6 +1364,39 @@
   "file": "09-opus-motion/document/lift-the-flap.webm"
  },
  {
+  "id": "line-light-up",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Line light-up (backlit document)",
+  "use": "Quoting a source document on screen — contracts, receipts, patents, reports, clippings — for documentary, news and explainer videos.",
+  "alpha": false,
+  "bytes": 1167653,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/line-light-up.webm"
+ },
+ {
+  "id": "mugshot-height-chart",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Mugshot height chart",
+  "use": "\"Meet the suspect\" intros with humour — a new feature, a bug, a species, a product, a team member; pass `src` for a photo.",
+  "alpha": false,
+  "bytes": 8821192,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/mugshot-height-chart.webm"
+ },
+ {
+  "id": "redaction-bars",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Redaction bars",
+  "use": "Leaks, spoilers, surprise reveals, compliance and privacy explainers, true-crime style beats.",
+  "alpha": false,
+  "bytes": 1478267,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/redaction-bars.webm"
+ },
+ {
   "id": "aurora",
   "category": "environment",
   "category_ar": "بيئات ومشاهد",
