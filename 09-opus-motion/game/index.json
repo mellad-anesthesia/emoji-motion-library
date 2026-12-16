@@ -1,0 +1,57 @@
+[
+ {
+  "id": "achievement-unlock",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Achievement unlock toast",
+  "use": "Game and gamified-app reward pop-ups, trophy / badge unlocks in tutorials and courses, milestone \"you earned\" toasts, stream alerts. Replace the items (title, description, points, icon or your own iconSrc) and colours; use background \"transparent\" over gameplay.",
+  "alpha": true,
+  "bytes": 424245,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/achievement-unlock.webm"
+ },
+ {
+  "id": "army-formation",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Army formation",
+  "use": "\"AI models / teams / products compete\" stories, strategy explainers, market-share battles, game trailers.",
+  "alpha": false,
+  "bytes": 755148,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/army-formation.webm"
+ },
+ {
+  "id": "bracket-advance",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Bracket advance",
+  "use": "Esports and sports tournament announcements, playoff recaps, \"road to the final\" posts, quiz or pitch-competition brackets. Give `teams` (2-16) and `results` (0 = upper side won, 1 = lower side won per match, per round).",
+  "alpha": true,
+  "bytes": 470026,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/bracket-advance.webm"
+ },
+ {
+  "id": "candy-set-backdrop",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Candy set backdrop",
+  "use": "Instant loud backdrop for quizzes, kids content, sales promos, chapter cards; pairs with kinetic-captions, comic-burst and bean mascots.",
+  "alpha": true,
+  "bytes": 162109,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/candy-set-backdrop.webm"
+ },
+ {
+  "id": "countdown-to-kickoff",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Countdown to kick-off",
+  "use": "Match-day teasers, \"kick-off in\" promos, tip-off, race-start, tournament and event countdowns. Set the starting days / hours / minutes / seconds, the two teams (names, colours, optional logos), the date and venue.",
+  "alpha": true,
+  "bytes": 507388,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/countdown-to-kickoff.webm"
+ }
+]

@@ -20,5 +20,16 @@
   "bytes": 2197087,
   "duration": 4.0,
   "file": "09-opus-motion/environment/bubbles.webm"
+ },
+ {
+  "id": "city-rooftops-rain-window",
+  "category": "environment",
+  "category_ar": "بيئات ومشاهد",
+  "title": "City rooftops rain window",
+  "use": "Moody lo-fi / study-beats / podcast backdrops, melancholy or cosy titles, noir and thriller scenes, weather and \"rainy day\" content, city-life brand heroes; add a title or put your own UI over the glass.",
+  "alpha": false,
+  "bytes": 984891,
+  "duration": 4.0,
+  "file": "09-opus-motion/environment/city-rooftops-rain-window.webm"
  }
 ]
