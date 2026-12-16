@@ -429,6 +429,17 @@
   "file": "09-opus-motion/3d/voxel-diorama.webm"
  },
  {
+  "id": "voxel-rain-build",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Voxel rain build",
+  "use": "An \"assembling the product / team / feature\" beat, a loader that builds a mascot or logo, or the opening of a voxel-studio loop.",
+  "alpha": false,
+  "bytes": 1673259,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/voxel-rain-build.webm"
+ },
+ {
   "id": "white-model-projection",
   "category": "3d",
   "category_ar": "ثلاثي الأبعاد",
@@ -438,5 +449,16 @@
   "bytes": 291374,
   "duration": 4.0,
   "file": "09-opus-motion/3d/white-model-projection.webm"
+ },
+ {
+  "id": "wireframe-build",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Wireframe build",
+  "use": "\"From plan to product\" reveals, build/compile metaphors, engineering and making-of sequences.",
+  "alpha": false,
+  "bytes": 1670447,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/wireframe-build.webm"
  }
 ]
