@@ -53,5 +53,93 @@
   "bytes": 507388,
   "duration": 4.0,
   "file": "09-opus-motion/game/countdown-to-kickoff.webm"
+ },
+ {
+  "id": "fuse-beat-timer",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Fuse beat timer",
+  "use": "Countdowns for quizzes, challenges and limited-time offers; on-beat timers; game-show / microgame formats; set stage=false to overlay the fuse on any scene.",
+  "alpha": false,
+  "bytes": 491510,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/fuse-beat-timer.webm"
+ },
+ {
+  "id": "kill-streak-banner",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Streak banner (double / triple / ...)",
+  "use": "Multi-kill and combo callouts in gaming highlights, win streaks, quiz or sales streaks, \"combo x3\" moments in app demos. Rename labels, suffix, player and points; background \"transparent\" overlays gameplay footage.",
+  "alpha": true,
+  "bytes": 1797762,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/kill-streak-banner.webm"
+ },
+ {
+  "id": "level-up-burst",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Level-up burst",
+  "use": "Game progression and reward moments, gamified apps and courses (\"you reached level 12\"), streak or rank-up celebrations, creator milestone cards. Replace title, level, xp and perks; works as an overlay with background \"transparent\".",
+  "alpha": true,
+  "bytes": 2915719,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/level-up-burst.webm"
+ },
+ {
+  "id": "lit-pixel-sprite",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Lit pixel sprites",
+  "use": "Retro-game storytelling, pixel mascots in a lit set, HD-2D mood; pairs with pixel-dither.",
+  "alpha": false,
+  "bytes": 262864,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/lit-pixel-sprite.webm"
+ },
+ {
+  "id": "lives-counter",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Lives counter",
+  "use": "Battery / retries / chances metaphors, gamified explainers, quiz shows, \"you only get three tries\" beats.",
+  "alpha": false,
+  "bytes": 423340,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/lives-counter.webm"
+ },
+ {
+  "id": "loot-reveal",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Loot reveal",
+  "use": "Achievements, onboarding rewards, \"you unlocked X\" moments in apps, giveaway reveals and promo hooks. Set rarity for the colour set, image for the item art and title for the banner.",
+  "alpha": false,
+  "bytes": 624243,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/loot-reveal.webm"
+ },
+ {
+  "id": "match-scoreboard",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Match scoreboard",
+  "use": "Esports and sports match overlays, tournament recaps, \"score so far\" cards and stream scenes. Give your team names, tags, logos and colours; use background \"transparent\" to lay it over footage.",
+  "alpha": true,
+  "bytes": 141524,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/match-scoreboard.webm"
+ },
+ {
+  "id": "match-stats-compare",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Match stats comparison",
+  "use": "Post-match and half-time stats (possession, shots, corners), head-to-head previews, player-vs-player or product-vs-product comparisons. Give the two team names, colours (and logos) and the stats as {label, a, b}.",
+  "alpha": true,
+  "bytes": 309463,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/match-stats-compare.webm"
  }
 ]
