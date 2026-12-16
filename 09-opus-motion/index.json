@@ -3124,6 +3124,50 @@
   "file": "09-opus-motion/map/hairline-feature-trace.webm"
  },
  {
+  "id": "iso-diorama-board",
+  "category": "map",
+  "category_ar": "خرائط",
+  "title": "Iso diorama board",
+  "use": "Supply chains, onboarding flows, product journeys, \"how X works\" explainers as one premium map.",
+  "alpha": false,
+  "bytes": 270375,
+  "duration": 4.0,
+  "file": "09-opus-motion/map/iso-diorama-board.webm"
+ },
+ {
+  "id": "map-mask-reveal",
+  "category": "map",
+  "category_ar": "خرائط",
+  "title": "Map mask reveal",
+  "use": "Location stories, store / branch reveals, travel and real-estate videos, regional news.",
+  "alpha": false,
+  "bytes": 209892,
+  "duration": 4.0,
+  "file": "09-opus-motion/map/map-mask-reveal.webm"
+ },
+ {
+  "id": "painted-choropleth",
+  "category": "map",
+  "category_ar": "خرائط",
+  "title": "Painted choropleth map",
+  "use": "Climate / data stories in a warm editorial look; election or survey maps for softer brands; \"how X spread\" maps. Pass your own `stations` and bands.",
+  "alpha": false,
+  "bytes": 161900,
+  "duration": 4.0,
+  "file": "09-opus-motion/map/painted-choropleth.webm"
+ },
+ {
+  "id": "pin-drop-cluster",
+  "category": "map",
+  "category_ar": "خرائط",
+  "title": "Pin drop + clustering map",
+  "use": "Store/user/event locators, \"customers worldwide\", coverage and density stories, any list of lat/lon points that needs to read as a map with counts.",
+  "alpha": true,
+  "bytes": 432860,
+  "duration": 4.0,
+  "file": "09-opus-motion/map/pin-drop-cluster.webm"
+ },
+ {
   "id": "audio-spectrum",
   "category": "music",
   "category_ar": "موسيقى وإيقاع",
