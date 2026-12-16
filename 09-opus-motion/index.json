@@ -1,5 +1,16 @@
 [
  {
+  "id": "3d-text-extrude-spin",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "3D text extrude and spin (settles)",
+  "use": "Title cards, logo-style hero words, brand stings, countdown numbers and chapter openers: set `text`, `faceColor`, `sideColor`, `accent` and the background.",
+  "alpha": true,
+  "bytes": 409605,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/3d-text-extrude-spin.webm"
+ },
+ {
   "id": "accum-render-3d",
   "category": "3d",
   "category_ar": "ثلاثي الأبعاد",
@@ -352,6 +363,17 @@
   "file": "09-opus-motion/3d/shockwave-flip-field.webm"
  },
  {
+  "id": "stack-plates-3d",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Stack of plates (data physicalization)",
+  "use": "Premium annual-report / ESG / investor / energy / budget numbers built as countable physical objects.",
+  "alpha": false,
+  "bytes": 307456,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/stack-plates-3d.webm"
+ },
+ {
   "id": "studio-plinth-stage",
   "category": "3d",
   "category_ar": "ثلاثي الأبعاد",
@@ -372,6 +394,39 @@
   "bytes": 335395,
   "duration": 4.0,
   "file": "09-opus-motion/3d/sun-shadow-measure.webm"
+ },
+ {
+  "id": "terrain-build-3d",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Terrain build (3D)",
+  "use": "\"How it is made\" / generative-art explainers: show a world being built step by step, then reward with a hero fly-through.",
+  "alpha": false,
+  "bytes": 97816,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/terrain-build-3d.webm"
+ },
+ {
+  "id": "voxel-burst-swirl",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Voxel burst swirl",
+  "use": "A dramatic \"disrupt / transform / remix\" beat, data turning into particles, or a loop outro that returns to the empty stage; reverse it for a gather-in intro.",
+  "alpha": false,
+  "bytes": 2850865,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/voxel-burst-swirl.webm"
+ },
+ {
+  "id": "voxel-diorama",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Voxel diorama",
+  "use": "Gaming content, playful brand \"worlds\", kids explainers, a loader or intro that builds a place. Pass heightmap (rows of integer column heights) to build your own terrain.",
+  "alpha": false,
+  "bytes": 1077800,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/voxel-diorama.webm"
  },
  {
   "id": "white-model-projection",
