@@ -273,5 +273,49 @@
   "bytes": 620793,
   "duration": 4.0,
   "file": "09-opus-motion/game/stream-starting-soon.webm"
+ },
+ {
+  "id": "tactical-map",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Tactical map",
+  "use": "Abstract strategy diagrams, \"simulation view\" of any system, a data-overlay twin of a scene (pairs with army-formation).",
+  "alpha": false,
+  "bytes": 1288910,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/tactical-map.webm"
+ },
+ {
+  "id": "team-lineup-pitch",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Team line-up on pitch",
+  "use": "Starting-XI graphics, team sheets, tactics explainers, five-a-side or basketball starting fives, fantasy picks and match-day previews. Give the players as {name, number, x, y} (x = 0 own goal to 1 opposing goal, y = 0 to 1 across), your team colour and a title.",
+  "alpha": true,
+  "bytes": 256896,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/team-lineup-pitch.webm"
+ },
+ {
+  "id": "transfer-announcement",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Transfer announcement",
+  "use": "Signing, transfer and trade announcements, new-hire or new-member reveals, \"joins\" and \"moves to\" news cards. Pass the player name, photo (src), the two clubs with colours and tags (or logos), the fee, the date and a note.",
+  "alpha": true,
+  "bytes": 206053,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/transfer-announcement.webm"
+ },
+ {
+  "id": "vs-splash",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "VS splash",
+  "use": "Any A-vs-B comparison (products, models, plans, teams), sports / esports promos and battle intros.",
+  "alpha": false,
+  "bytes": 828226,
+  "duration": 3.0,
+  "file": "09-opus-motion/game/vs-splash.webm"
  }
 ]

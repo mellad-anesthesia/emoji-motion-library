@@ -2112,6 +2112,50 @@
   "file": "09-opus-motion/game/stream-starting-soon.webm"
  },
  {
+  "id": "tactical-map",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Tactical map",
+  "use": "Abstract strategy diagrams, \"simulation view\" of any system, a data-overlay twin of a scene (pairs with army-formation).",
+  "alpha": false,
+  "bytes": 1288910,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/tactical-map.webm"
+ },
+ {
+  "id": "team-lineup-pitch",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Team line-up on pitch",
+  "use": "Starting-XI graphics, team sheets, tactics explainers, five-a-side or basketball starting fives, fantasy picks and match-day previews. Give the players as {name, number, x, y} (x = 0 own goal to 1 opposing goal, y = 0 to 1 across), your team colour and a title.",
+  "alpha": true,
+  "bytes": 256896,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/team-lineup-pitch.webm"
+ },
+ {
+  "id": "transfer-announcement",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Transfer announcement",
+  "use": "Signing, transfer and trade announcements, new-hire or new-member reveals, \"joins\" and \"moves to\" news cards. Pass the player name, photo (src), the two clubs with colours and tags (or logos), the fee, the date and a note.",
+  "alpha": true,
+  "bytes": 206053,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/transfer-announcement.webm"
+ },
+ {
+  "id": "vs-splash",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "VS splash",
+  "use": "Any A-vs-B comparison (products, models, plans, teams), sports / esports promos and battle intros.",
+  "alpha": false,
+  "bytes": 828226,
+  "duration": 3.0,
+  "file": "09-opus-motion/game/vs-splash.webm"
+ },
+ {
   "id": "agent-roster",
   "category": "hud",
   "category_ar": "HUD وشاشات تقنية",
@@ -2858,6 +2902,50 @@
   "bytes": 2308876,
   "duration": 4.0,
   "file": "09-opus-motion/image/xray-scan.webm"
+ },
+ {
+  "id": "audio-spectrum",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Audio spectrum (bars / circle / wave / scope)",
+  "use": "Music promos, podcast and audiogram clips, DJ / event ads, lyric-video backdrops; pass the same soundtrack path the composition plays.",
+  "alpha": false,
+  "bytes": 235737,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/audio-spectrum.webm"
+ },
+ {
+  "id": "beat-camera",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Beat camera (snap reframes)",
+  "use": "Makes any static motion feel edited to music — wrap a scene in a `mix` with this on top, or use it as the demo explains; promos, recaps, music videos.",
+  "alpha": true,
+  "bytes": 20517,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/beat-camera.webm"
+ },
+ {
+  "id": "beat-grid",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Beat grid (music clock HUD)",
+  "use": "Music-production / DJ / metronome visuals, “how the edit is cut to the beat” explainers, a beat HUD overlay; feed it your song’s `beats` analysis to check sync.",
+  "alpha": true,
+  "bytes": 594616,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/beat-grid.webm"
+ },
+ {
+  "id": "beat-pulse-rings",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Beat pulse rings (bpm grid)",
+  "use": "Beat-synced hooks and drops, DJ / club / radio promos, metronome and tempo explainers, heartbeat or sonar-style attention pulses behind a logo or title. Match bpm to the soundtrack.",
+  "alpha": true,
+  "bytes": 2071040,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/beat-pulse-rings.webm"
  },
  {
   "id": "atom-model",

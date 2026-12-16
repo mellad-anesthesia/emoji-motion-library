@@ -1,0 +1,46 @@
+[
+ {
+  "id": "audio-spectrum",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Audio spectrum (bars / circle / wave / scope)",
+  "use": "Music promos, podcast and audiogram clips, DJ / event ads, lyric-video backdrops; pass the same soundtrack path the composition plays.",
+  "alpha": false,
+  "bytes": 235737,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/audio-spectrum.webm"
+ },
+ {
+  "id": "beat-camera",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Beat camera (snap reframes)",
+  "use": "Makes any static motion feel edited to music — wrap a scene in a `mix` with this on top, or use it as the demo explains; promos, recaps, music videos.",
+  "alpha": true,
+  "bytes": 20517,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/beat-camera.webm"
+ },
+ {
+  "id": "beat-grid",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Beat grid (music clock HUD)",
+  "use": "Music-production / DJ / metronome visuals, “how the edit is cut to the beat” explainers, a beat HUD overlay; feed it your song’s `beats` analysis to check sync.",
+  "alpha": true,
+  "bytes": 594616,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/beat-grid.webm"
+ },
+ {
+  "id": "beat-pulse-rings",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Beat pulse rings (bpm grid)",
+  "use": "Beat-synced hooks and drops, DJ / club / radio promos, metronome and tempo explainers, heartbeat or sonar-style attention pulses behind a logo or title. Match bpm to the soundtrack.",
+  "alpha": true,
+  "bytes": 2071040,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/beat-pulse-rings.webm"
+ }
+]
