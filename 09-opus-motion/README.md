@@ -11,4 +11,4 @@
 
 الحركات مصدّرة من Opus Motion، رخصة MIT، حقوق ٢٠٢٦ Govindu Sasanka.
 نص الرخصة الكامل وإشعارات الأطراف الثالثة في مجلد `LICENCES`.
-ما تحتاج تكتب إسناد على الفيديو نفسه. إذا وزّعت الملفات، خلّي مجلد `LICENCES` معها.
+إذا نشرت مقطع أو وزّعت الملفات، اذكر المصدر مع الرابط https://github.com/GovinduSasanka/opus-motion-library وخلّي مجلد `LICENCES` معها.
