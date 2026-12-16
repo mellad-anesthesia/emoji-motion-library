@@ -1654,5 +1654,149 @@
   "bytes": 10494,
   "file": "10-sounds/money/money-coin-soft-2-10.mp3",
   "origin": "sounds/plinkfx/pickup/coin-soft-2.ogg"
+ },
+ {
+  "name": "whoosh-sting-airy-short-23",
+  "role": "whoosh",
+  "duration": 2.65,
+  "gain_db": 14.8,
+  "bytes": 54485,
+  "file": "10-sounds/whoosh/whoosh-sting-airy-short-23.mp3",
+  "origin": "sounds/sfx-kit/logo-stings/sting-airy-short.wav"
+ },
+ {
+  "name": "whoosh-reverse-whoosh-long-soft-24",
+  "role": "whoosh",
+  "duration": 0.77,
+  "gain_db": 16.2,
+  "bytes": 16877,
+  "file": "10-sounds/whoosh/whoosh-reverse-whoosh-long-soft-24.mp3",
+  "origin": "sounds/sfx-kit/reverse-whooshes/reverse-whoosh-long-soft.wav"
+ },
+ {
+  "name": "pop-celebration-popper-21",
+  "role": "pop",
+  "duration": 0.75,
+  "gain_db": 5.1,
+  "bytes": 16349,
+  "file": "10-sounds/pop/pop-celebration-popper-21.mp3",
+  "origin": "sounds/sfx-kit/celebration/celebration-popper.wav"
+ },
+ {
+  "name": "pop-bubble-1-2-22",
+  "role": "pop",
+  "duration": 0.54,
+  "gain_db": -0.5,
+  "bytes": 12081,
+  "file": "10-sounds/pop/pop-bubble-1-2-22.mp3",
+  "origin": "sounds/soundkit/sfx/bubble-1-2.wav"
+ },
+ {
+  "name": "click-props-tape-25",
+  "role": "click",
+  "duration": 0.61,
+  "gain_db": 14.7,
+  "bytes": 13728,
+  "file": "10-sounds/click/click-props-tape-25.mp3",
+  "origin": "sounds/sfx-kit/everyday-props/props-tape.wav"
+ },
+ {
+  "name": "click-money-card-tap-26",
+  "role": "click",
+  "duration": 0.27,
+  "gain_db": 9.1,
+  "bytes": 6940,
+  "file": "10-sounds/click/click-money-card-tap-26.mp3",
+  "origin": "sounds/sfx-kit/money/money-card-tap.wav"
+ },
+ {
+  "name": "transition-foley-card-slide-19",
+  "role": "transition",
+  "duration": 0.36,
+  "gain_db": 21.2,
+  "bytes": 8510,
+  "file": "10-sounds/transition/transition-foley-card-slide-19.mp3",
+  "origin": "sounds/sfx-kit/foley/foley-card-slide.wav"
+ },
+ {
+  "name": "transition-foley-fabric-slide-20",
+  "role": "transition",
+  "duration": 0.41,
+  "gain_db": 17.1,
+  "bytes": 9557,
+  "file": "10-sounds/transition/transition-foley-fabric-slide-20.mp3",
+  "origin": "sounds/sfx-kit/foley/foley-fabric-slide.wav"
+ },
+ {
+  "name": "impact-boom-hit-strong-23",
+  "role": "impact",
+  "duration": 1.25,
+  "gain_db": 10.8,
+  "bytes": 26272,
+  "file": "10-sounds/impact/impact-boom-hit-strong-23.mp3",
+  "origin": "sounds/sfx-kit/booms-and-bass/boom-hit-strong.wav"
+ },
+ {
+  "name": "impact-cinematic-drum-big-24",
+  "role": "impact",
+  "duration": 1.81,
+  "gain_db": 7.7,
+  "bytes": 37769,
+  "file": "10-sounds/impact/impact-cinematic-drum-big-24.mp3",
+  "origin": "sounds/sfx-kit/cinematic-hits/cinematic-drum-big.wav"
+ },
+ {
+  "name": "correct-tone-ding-high-23",
+  "role": "correct",
+  "duration": 0.5,
+  "gain_db": 19.9,
+  "bytes": 11642,
+  "file": "10-sounds/correct/correct-tone-ding-high-23.mp3",
+  "origin": "sounds/sfx-kit/tones/tone-ding-high.wav"
+ },
+ {
+  "name": "correct-tone-ding-low-24",
+  "role": "correct",
+  "duration": 0.72,
+  "gain_db": 18.5,
+  "bytes": 15821,
+  "file": "10-sounds/correct/correct-tone-ding-low-24.mp3",
+  "origin": "sounds/sfx-kit/tones/tone-ding-low.wav"
+ },
+ {
+  "name": "error-buzzer-17",
+  "role": "error",
+  "duration": 1.92,
+  "gain_db": 7.0,
+  "bytes": 39769,
+  "file": "10-sounds/error/error-buzzer-17.mp3",
+  "origin": "sounds/soundkit/sfx/buzzer.wav"
+ },
+ {
+  "name": "camera-keyboard-letter-firm-15",
+  "role": "camera",
+  "duration": 0.08,
+  "gain_db": 9.0,
+  "bytes": 3289,
+  "file": "10-sounds/camera/camera-keyboard-letter-firm-15.mp3",
+  "origin": "sounds/sfx-kit/keyboard/keyboard-letter-firm.wav"
+ },
+ {
+  "name": "money-coin-spin-11",
+  "role": "money",
+  "duration": 1.93,
+  "gain_db": 17.8,
+  "bytes": 40378,
+  "file": "10-sounds/money/money-coin-spin-11.mp3",
+  "origin": "sounds/sfx-kit/money/money-coin-spin.wav"
+ },
+ {
+  "name": "money-coin-stack-12",
+  "role": "money",
+  "duration": 0.86,
+  "gain_db": 10.2,
+  "bytes": 18436,
+  "file": "10-sounds/money/money-coin-stack-12.mp3",
+  "origin": "sounds/sfx-kit/money/money-coin-stack.wav"
  }
 ]

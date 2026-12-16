@@ -9,6 +9,7 @@
 | الملف | المدة | الأصل |
 |---|---|---|
 | `10-sounds/camera/camera-fs-416777-digital-typing-wav-03.mp3` | 1.0s | `sounds/barty-motion-graphics/typing/fs-416777-digital-typing-wav.ogg` |
+| `10-sounds/camera/camera-keyboard-letter-firm-15.mp3` | 0.08s | `sounds/sfx-kit/keyboard/keyboard-letter-firm.wav` |
 | `10-sounds/camera/camera-keyboard-space-firm-13.mp3` | 0.12s | `sounds/sfx-kit/keyboard/keyboard-space-firm.wav` |
 | `10-sounds/camera/camera-keyboard-space-soft-14.mp3` | 0.12s | `sounds/sfx-kit/keyboard/keyboard-space-soft.wav` |
 | `10-sounds/camera/camera-keyboard-typing-quick-short-02.mp3` | 0.73s | `sounds/sfx-kit/keyboard/keyboard-typing-quick-short.wav` |
@@ -31,9 +32,11 @@
 | `10-sounds/click/click-clap-soft-02.mp3` | 0.12s | `sounds/sfx-kit/interface/click-clap-soft.wav` |
 | `10-sounds/click/click-kenney-interface-click-001-13.mp3` | 0.05s | `sounds/barty-motion-graphics/click/kenney-interface-click-001.ogg` |
 | `10-sounds/click/click-kenney-interface-select-003-01.mp3` | 0.2s | `sounds/barty-motion-graphics/click/kenney-interface-select-003.ogg` |
+| `10-sounds/click/click-money-card-tap-26.mp3` | 0.27s | `sounds/sfx-kit/money/money-card-tap.wav` |
 | `10-sounds/click/click-mouse-firm-14.mp3` | 0.09s | `sounds/sfx-kit/interface/click-mouse-firm.wav` |
 | `10-sounds/click/click-mouse-medium-15.mp3` | 0.09s | `sounds/sfx-kit/interface/click-mouse-medium.wav` |
 | `10-sounds/click/click-mouse-soft-12.mp3` | 0.1s | `sounds/sfx-kit/interface/click-mouse-soft.wav` |
+| `10-sounds/click/click-props-tape-25.mp3` | 0.61s | `sounds/sfx-kit/everyday-props/props-tape.wav` |
 | `10-sounds/click/click-select-1-11.mp3` | 0.12s | `sounds/plinkfx/ui/select-1.ogg` |
 | `10-sounds/click/click-select-2-08.mp3` | 0.1s | `sounds/plinkfx/ui/select-2.ogg` |
 | `10-sounds/click/click-select-3-10.mp3` | 0.1s | `sounds/plinkfx/ui/select-3.ogg` |
@@ -68,6 +71,9 @@
 | `10-sounds/correct/correct-notification-success-sparkle-10.mp3` | 0.45s | `sounds/sfx-kit/notifications/notification-success-sparkle.wav` |
 | `10-sounds/correct/correct-notification-success-warm-07.mp3` | 0.48s | `sounds/sfx-kit/notifications/notification-success-warm.wav` |
 | `10-sounds/correct/correct-ring-4-17.mp3` | 0.5s | `sounds/plinkfx/pickup/ring-4.ogg` |
+| `10-sounds/correct/correct-tone-ding-high-23.mp3` | 0.50s | `sounds/sfx-kit/tones/tone-ding-high.wav` |
+| `10-sounds/correct/correct-tone-ding-low-24.mp3` | 0.72s | `sounds/sfx-kit/tones/tone-ding-low.wav` |
+| `10-sounds/error/error-buzzer-17.mp3` | 1.92s | `sounds/soundkit/sfx/buzzer.wav` |
 | `10-sounds/error/error-buzzer-wrong-1-11.mp3` | 0.53s | `sounds/plinkfx/alert/buzzer-wrong-1.ogg` |
 | `10-sounds/error/error-buzzer-wrong-2-07.mp3` | 0.54s | `sounds/plinkfx/alert/buzzer-wrong-2.ogg` |
 | `10-sounds/error/error-buzzer-wrong-3-09.mp3` | 0.53s | `sounds/plinkfx/alert/buzzer-wrong-3.ogg` |
@@ -90,6 +96,8 @@
 | `10-sounds/impact/impact-bass-sub-drop-short-02.mp3` | 1.15s | `sounds/sfx-kit/booms-and-bass/bass-sub-drop-short.wav` |
 | `10-sounds/impact/impact-boom-hit-medium-10.mp3` | 1.01s | `sounds/sfx-kit/booms-and-bass/boom-hit-medium.wav` |
 | `10-sounds/impact/impact-boom-hit-soft-03.mp3` | 0.54s | `sounds/sfx-kit/booms-and-bass/boom-hit-soft.wav` |
+| `10-sounds/impact/impact-boom-hit-strong-23.mp3` | 1.25s | `sounds/sfx-kit/booms-and-bass/boom-hit-strong.wav` |
+| `10-sounds/impact/impact-cinematic-drum-big-24.mp3` | 1.81s | `sounds/sfx-kit/cinematic-hits/cinematic-drum-big.wav` |
 | `10-sounds/impact/impact-deep-firm-01.mp3` | 0.9s | `sounds/sfx-kit/impacts/impact-deep-firm.wav` |
 | `10-sounds/impact/impact-deep-hard-04.mp3` | 0.88s | `sounds/sfx-kit/impacts/impact-deep-hard.wav` |
 | `10-sounds/impact/impact-deep-soft-09.mp3` | 0.93s | `sounds/sfx-kit/impacts/impact-deep-soft.wav` |
@@ -116,6 +124,10 @@
 | `10-sounds/money/money-coin-soft-1-04.mp3` | 0.45s | `sounds/plinkfx/pickup/coin-soft-1.ogg` |
 | `10-sounds/money/money-coin-soft-2-10.mp3` | 0.47s | `sounds/plinkfx/pickup/coin-soft-2.ogg` |
 | `10-sounds/money/money-coin-soft-3-07.mp3` | 0.44s | `sounds/plinkfx/pickup/coin-soft-3.ogg` |
+| `10-sounds/money/money-coin-spin-11.mp3` | 1.93s | `sounds/sfx-kit/money/money-coin-spin.wav` |
+| `10-sounds/money/money-coin-stack-12.mp3` | 0.86s | `sounds/sfx-kit/money/money-coin-stack.wav` |
+| `10-sounds/pop/pop-bubble-1-2-22.mp3` | 0.54s | `sounds/soundkit/sfx/bubble-1-2.wav` |
+| `10-sounds/pop/pop-celebration-popper-21.mp3` | 0.75s | `sounds/sfx-kit/celebration/celebration-popper.wav` |
 | `10-sounds/pop/pop-eat-1-13.mp3` | 0.28s | `sounds/plinkfx/pickup/eat-1.ogg` |
 | `10-sounds/pop/pop-eat-2-15.mp3` | 0.27s | `sounds/plinkfx/pickup/eat-2.ogg` |
 | `10-sounds/pop/pop-eat-3-12.mp3` | 0.26s | `sounds/plinkfx/pickup/eat-3.ogg` |
@@ -160,6 +172,8 @@
 | `10-sounds/transition/transition-digital-scan-clear-15.mp3` | 0.84s | `sounds/sfx-kit/digital/digital-scan-clear.wav` |
 | `10-sounds/transition/transition-digital-scan-subtle-13.mp3` | 0.81s | `sounds/sfx-kit/digital/digital-scan-subtle.wav` |
 | `10-sounds/transition/transition-digital-scramble-17.mp3` | 0.96s | `sounds/sfx-kit/digital/digital-scramble.wav` |
+| `10-sounds/transition/transition-foley-card-slide-19.mp3` | 0.36s | `sounds/sfx-kit/foley/foley-card-slide.wav` |
+| `10-sounds/transition/transition-foley-fabric-slide-20.mp3` | 0.41s | `sounds/sfx-kit/foley/foley-fabric-slide.wav` |
 | `10-sounds/transition/transition-fs-702773-swipe-wav-14.mp3` | 0.43s | `sounds/barty-motion-graphics/transition/fs-702773-swipe-wav.ogg` |
 | `10-sounds/transition/transition-kenney-interface-scroll-001-18.mp3` | 0.96s | `sounds/barty-motion-graphics/transition/kenney-interface-scroll-001.ogg` |
 | `10-sounds/transition/transition-transform-deflate-01.mp3` | 0.89s | `sounds/sfx-kit/shape-changes/transform-deflate.wav` |
@@ -176,6 +190,7 @@
 | `10-sounds/whoosh/whoosh-medium-hard-03.mp3` | 0.48s | `sounds/sfx-kit/whooshes/whoosh-medium-hard.wav` |
 | `10-sounds/whoosh/whoosh-medium-medium-07.mp3` | 0.42s | `sounds/sfx-kit/whooshes/whoosh-medium-medium.wav` |
 | `10-sounds/whoosh/whoosh-medium-soft-05.mp3` | 0.39s | `sounds/sfx-kit/whooshes/whoosh-medium-soft.wav` |
+| `10-sounds/whoosh/whoosh-reverse-whoosh-long-soft-24.mp3` | 0.77s | `sounds/sfx-kit/reverse-whooshes/reverse-whoosh-long-soft.wav` |
 | `10-sounds/whoosh/whoosh-reverse-whoosh-medium-soft-02.mp3` | 0.51s | `sounds/sfx-kit/reverse-whooshes/reverse-whoosh-medium-soft.wav` |
 | `10-sounds/whoosh/whoosh-reverse-whoosh-medium-strong-01.mp3` | 0.58s | `sounds/sfx-kit/reverse-whooshes/reverse-whoosh-medium-strong.wav` |
 | `10-sounds/whoosh/whoosh-reverse-whoosh-short-soft-08.mp3` | 0.33s | `sounds/sfx-kit/reverse-whooshes/reverse-whoosh-short-soft.wav` |
@@ -183,6 +198,7 @@
 | `10-sounds/whoosh/whoosh-slow-hard-06.mp3` | 0.91s | `sounds/sfx-kit/whooshes/whoosh-slow-hard.wav` |
 | `10-sounds/whoosh/whoosh-slow-medium-04.mp3` | 0.68s | `sounds/sfx-kit/whooshes/whoosh-slow-medium.wav` |
 | `10-sounds/whoosh/whoosh-slow-soft-09.mp3` | 0.71s | `sounds/sfx-kit/whooshes/whoosh-slow-soft.wav` |
+| `10-sounds/whoosh/whoosh-sting-airy-short-23.mp3` | 2.65s | `sounds/sfx-kit/logo-stings/sting-airy-short.wav` |
 | `10-sounds/whoosh/whoosh-swipe-medium-firm-18.mp3` | 0.27s | `sounds/sfx-kit/swipes/swipe-medium-firm.wav` |
 | `10-sounds/whoosh/whoosh-swipe-medium-soft-16.mp3` | 0.27s | `sounds/sfx-kit/swipes/swipe-medium-soft.wav` |
 | `10-sounds/whoosh/whoosh-swipe-slow-firm-12.mp3` | 0.41s | `sounds/sfx-kit/swipes/swipe-slow-firm.wav` |

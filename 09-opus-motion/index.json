@@ -3322,6 +3322,17 @@
   "file": "09-opus-motion/map/pin-drop-cluster.webm"
  },
  {
+  "id": "beat-dance",
+  "category": "mascot",
+  "category_ar": "تمائم",
+  "title": "Beat dance (Nib + crew)",
+  "use": "Music videos, celebration / success states, party end cards, “we shipped it” moments synced to the host’s tempo.",
+  "alpha": true,
+  "bytes": 1721990,
+  "duration": 4.0,
+  "file": "09-opus-motion/mascot/beat-dance.webm"
+ },
+ {
   "id": "chomp-lid",
   "category": "mascot",
   "category_ar": "تمائم",
@@ -3331,6 +3342,17 @@
   "bytes": 687049,
   "duration": 4.0,
   "file": "09-opus-motion/mascot/chomp-lid.webm"
+ },
+ {
+  "id": "emotion-idle-beat",
+  "category": "mascot",
+  "category_ar": "تمائم",
+  "title": "Emotion idles on the beat (Nib line-up)",
+  "use": "Keep characters alive on long holds in sync with the host’s music; compare moods; a playful “how are you feeling?” beat or poll result.",
+  "alpha": true,
+  "bytes": 1999510,
+  "duration": 4.0,
+  "file": "09-opus-motion/mascot/emotion-idle-beat.webm"
  },
  {
   "id": "audio-spectrum",
