@@ -50,13 +50,51 @@
   .sfx.playing { background: #d9b45b; color: #14171d; }
   .sfx em { font-style: normal; color: #8f887e; }
   .sfx.playing em { color: #14171d; }
+
+  /* ---- accent design ---- */
+  .hero { position: relative; overflow: hidden; border-radius: 22px; padding: 34px 26px 28px; margin: 0 0 24px;
+          background: linear-gradient(160deg, #151b28 0%, #10141c 45%, #0d0f13 100%); border: 1px solid #1e2430; }
+  .hero::before { content: ""; position: absolute; inset: -60% -10% auto -10%; height: 260px;
+          background: radial-gradient(55% 100% at 18% 0%, rgba(111,183,255,.28), transparent 70%),
+                      radial-gradient(50% 100% at 62% 0%, rgba(185,140,255,.22), transparent 72%),
+                      radial-gradient(45% 100% at 92% 0%, rgba(255,127,181,.18), transparent 70%); }
+  .hero::after { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+          background: linear-gradient(90deg, #6fb7ff, #b98cff, #ff7fb5, #ffcf5c, #45d9c0); }
+  .hero > * { position: relative; }
+  .byline { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; font-size: 15px; }
+  .mname { font-weight: 800; letter-spacing: .02em; font-size: 17px;
+          background: linear-gradient(90deg, #6fb7ff, #b98cff, #ff7fb5); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .mhandle { color: #a49c92; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.16); direction: ltr; unicode-bidi: isolate; }
+  .mhandle:hover { color: #f2efe9; }
+  .card { transition: box-shadow .18s ease, transform .18s ease, border-color .18s ease; }
+  .card:hover { transform: translateY(-2px); border-color: var(--accent, #d9b45b);
+          box-shadow: 0 12px 32px -20px var(--accent, #d9b45b), 0 0 0 1px var(--accent-line, rgba(217,180,91,.4)); }
+  .card p.count { color: var(--accent, #a49c92); font-weight: 600; }
+  .grid.plain > .card:nth-child(1) { --accent: #e0a94a; --accent-line: rgba(224,169,74,.42); }
+  .grid.plain > .card:nth-child(2) { --accent: #45d9c0; --accent-line: rgba(69,217,192,.42); }
+  .grid.plain > .card:nth-child(3) { --accent: #ffcf5c; --accent-line: rgba(255,207,92,.42); }
+  .grid.plain > .card:nth-child(4) { --accent: #7ee07a; --accent-line: rgba(126,224,122,.42); }
+  .grid.plain > .card:nth-child(5) { --accent: #b98cff; --accent-line: rgba(185,140,255,.42); }
+  .grid.plain > .card:nth-child(6) { --accent: #ff7fb5; --accent-line: rgba(255,127,181,.42); }
+  .grid.plain > .card:nth-child(7) { --accent: #6fb7ff; --accent-line: rgba(111,183,255,.42); }
+  .grid.plain > .card:nth-child(8) { --accent: #ffa163; --accent-line: rgba(255,161,99,.42); }
+  .catsec { margin: 14px 0 22px; padding: 10px 12px 12px; border-radius: 16px;
+          border-inline-start: 3px solid var(--accent, #2c2f37);
+          background: linear-gradient(180deg, var(--tint, rgba(255,255,255,.02)), transparent 65%); }
+  .catline { margin: 6px 0 12px; }
+  .catline h3 { color: var(--accent, #f2efe9); }
+  .catline h3::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px;
+          background: var(--accent, #d9b45b); margin-inline-end: 8px; vertical-align: middle; }
 </style>
 </head>
 <body>
   <main class="wrap">
+    <header class="hero">
     <h1>مكتبة الهوكات والإيموجي والحركة</h1>
     <p class="lead">هوكات جاهزة للشاشة، وملصقات إيموجي وأيقونات وانتقالات ومؤثرات صوتية للريلز والمونتاج. تاخذ الملف وتحطه على التراكم من أول فريم.</p>
     <p class="fact">١٢٠ هوك · ٤٤ حركة · ٨ أيقونات متحركة · ٨ أصوات · ٥٢٤ حركة أوبس</p>
+    <p class="byline"><span class="mname">Mellad</span><a class="mhandle" href="https://www.instagram.com/just_mela/">@just_mela</a></p>
+    </header>
     <div class="actions">
       <a class="btn primary" href="https://drive.google.com/uc?export=download&id=1iQW_DG9bFgs5IpwvtpsR3Keqo3Lh0YzF">تحميل المكتبة كاملة</a>
       <a class="btn quiet" href="hooks.html">٢٤٠ هوك جاهز</a>
@@ -66,7 +104,7 @@
 
     <h2>المجلدات</h2>
     <p class="sub">كل مجلد بصيغتين: webm بخلفية شفافة وgif، والأصوات mp3.</p>
-    <div class="grid">
+    <div class="grid plain">
       <article class="card">
         <h3>العدّاد</h3>
         <p>عدّاد دائري ٥ ثواني يوضع فوق سؤال الخمس ثواني</p>
@@ -114,26 +152,27 @@
 <p class="sub">حركات من مكتبة <a href="https://github.com/GovinduSasanka/opus-motion-library" style="color:#d9b45b">Opus Motion</a> مصدّرة ١٠٨٠×١٩٢٠ بملفات webm — الخلفية شفافة بالمحركات اللي تسمح. اسم الملف هو اسم الحركة، والرخصة MIT (النص الكامل في <code style="direction:ltr;unicode-bidi:isolate">09-opus-motion/LICENCES</code>).</p>
 <p class="sub" style="margin:6px 0 20px">STILL: المكتبة قيد البناء — الحالي ٥٢٤ حركة من ٦١٧. الباقي: دخول النصوص والعناوين ٥ · أشكال ١ · بيانات وأرقام ١ · صور ومعالجة ١ · ثلاثي الأبعاد ٥ · بيئات ومشاهد ٤٤ · موسيقى وإيقاع ١ · شخصيات ١٣ · مستندات ٦ · خرائط ١ · تمائم ١٠ · كاميرا ١ · خامات وخشوم ٤. الرقم هذا مو نهائي، وكل دفعة جديدة تنزل بنفس المكان.</p>
 <div class="grid">
-<article class="card"><h3>دخول النصوص والعناوين</h3><p>٧٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/text">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/text">تحميل</a></div></article>
-<article class="card"><h3>مؤثرات</h3><p>٤٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/fx">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/fx">تحميل</a></div></article>
-<article class="card"><h3>أشكال</h3><p>٤١ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/shape">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/shape">تحميل</a></div></article>
-<article class="card"><h3>واجهات</h3><p>٦٥ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/ui">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/ui">تحميل</a></div></article>
-<article class="card"><h3>HUD وشاشات تقنية</h3><p>٣٥ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/hud">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/hud">تحميل</a></div></article>
-<article class="card"><h3>بيانات وأرقام</h3><p>٧٣ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/data">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/data">تحميل</a></div></article>
-<article class="card"><h3>صور ومعالجة</h3><p>٣٣ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/image">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/image">تحميل</a></div></article>
-<article class="card"><h3>انتقالات</h3><p>٢ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/transition">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/transition">تحميل</a></div></article>
-<article class="card"><h3>ثلاثي الأبعاد</h3><p>٤٢ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/3d">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/3d">تحميل</a></div></article>
-<article class="card"><h3>بيئات ومشاهد</h3><p>٣ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/environment">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/environment">تحميل</a></div></article>
-<article class="card"><h3>موسيقى وإيقاع</h3><p>٢٢ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/music">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/music">تحميل</a></div></article>
-<article class="card"><h3>منتجات</h3><p>١٨ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/product">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/product">تحميل</a></div></article>
-<article class="card"><h3>شخصيات</h3><p>٤ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/character">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/character">تحميل</a></div></article>
-<article class="card"><h3>ألعاب</h3><p>٢٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/game">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/game">تحميل</a></div></article>
-<article class="card"><h3>مستندات</h3><p>١٠ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/document">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/document">تحميل</a></div></article>
-<article class="card"><h3>خرائط</h3><p>١٠ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/map">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/map">تحميل</a></div></article>
-<article class="card"><h3>تمائم</h3><p>١ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/mascot">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/mascot">تحميل</a></div></article>
-<article class="card"><h3>كاميرا</h3><p>٨ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/camera">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/camera">تحميل</a></div></article>
+<article class="card" style="--accent:#6fb7ff;--accent-line:rgba(111,183,255,0.45);--tint:rgba(111,183,255,0.1)"><h3>دخول النصوص والعناوين</h3><p class="count">٧٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/text">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/text">تحميل</a></div></article>
+<article class="card" style="--accent:#ff7a5c;--accent-line:rgba(255,122,92,0.45);--tint:rgba(255,122,92,0.1)"><h3>مؤثرات</h3><p class="count">٤٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/fx">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/fx">تحميل</a></div></article>
+<article class="card" style="--accent:#b98cff;--accent-line:rgba(185,140,255,0.45);--tint:rgba(185,140,255,0.1)"><h3>أشكال</h3><p class="count">٤١ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/shape">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/shape">تحميل</a></div></article>
+<article class="card" style="--accent:#45d9c0;--accent-line:rgba(69,217,192,0.45);--tint:rgba(69,217,192,0.1)"><h3>واجهات</h3><p class="count">٦٥ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/ui">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/ui">تحميل</a></div></article>
+<article class="card" style="--accent:#4fd8ee;--accent-line:rgba(79,216,238,0.45);--tint:rgba(79,216,238,0.1)"><h3>HUD وشاشات تقنية</h3><p class="count">٣٥ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/hud">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/hud">تحميل</a></div></article>
+<article class="card" style="--accent:#ffcf5c;--accent-line:rgba(255,207,92,0.45);--tint:rgba(255,207,92,0.1)"><h3>بيانات وأرقام</h3><p class="count">٧٣ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/data">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/data">تحميل</a></div></article>
+<article class="card" style="--accent:#ff7fb5;--accent-line:rgba(255,127,181,0.45);--tint:rgba(255,127,181,0.1)"><h3>صور ومعالجة</h3><p class="count">٣٣ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/image">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/image">تحميل</a></div></article>
+<article class="card" style="--accent:#b9e05c;--accent-line:rgba(185,224,92,0.45);--tint:rgba(185,224,92,0.1)"><h3>انتقالات</h3><p class="count">٢ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/transition">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/transition">تحميل</a></div></article>
+<article class="card" style="--accent:#8f9dff;--accent-line:rgba(143,157,255,0.45);--tint:rgba(143,157,255,0.1)"><h3>ثلاثي الأبعاد</h3><p class="count">٤٢ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/3d">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/3d">تحميل</a></div></article>
+<article class="card" style="--accent:#62d9a3;--accent-line:rgba(98,217,163,0.45);--tint:rgba(98,217,163,0.1)"><h3>بيئات ومشاهد</h3><p class="count">٣ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/environment">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/environment">تحميل</a></div></article>
+<article class="card" style="--accent:#ffa163;--accent-line:rgba(255,161,99,0.45);--tint:rgba(255,161,99,0.1)"><h3>موسيقى وإيقاع</h3><p class="count">٢٢ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/music">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/music">تحميل</a></div></article>
+<article class="card" style="--accent:#d6d95c;--accent-line:rgba(214,217,92,0.45);--tint:rgba(214,217,92,0.1)"><h3>منتجات</h3><p class="count">١٨ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/product">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/product">تحميل</a></div></article>
+<article class="card" style="--accent:#e58cff;--accent-line:rgba(229,140,255,0.45);--tint:rgba(229,140,255,0.1)"><h3>شخصيات</h3><p class="count">٤ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/character">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/character">تحميل</a></div></article>
+<article class="card" style="--accent:#7ee07a;--accent-line:rgba(126,224,122,0.45);--tint:rgba(126,224,122,0.1)"><h3>ألعاب</h3><p class="count">٢٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/game">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/game">تحميل</a></div></article>
+<article class="card" style="--accent:#ffc06b;--accent-line:rgba(255,192,107,0.45);--tint:rgba(255,192,107,0.1)"><h3>مستندات</h3><p class="count">١٠ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/document">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/document">تحميل</a></div></article>
+<article class="card" style="--accent:#57d6b8;--accent-line:rgba(87,214,184,0.45);--tint:rgba(87,214,184,0.1)"><h3>خرائط</h3><p class="count">١٠ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/map">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/map">تحميل</a></div></article>
+<article class="card" style="--accent:#ff8ad0;--accent-line:rgba(255,138,208,0.45);--tint:rgba(255,138,208,0.1)"><h3>تمائم</h3><p class="count">١ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/mascot">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/mascot">تحميل</a></div></article>
+<article class="card" style="--accent:#ff9470;--accent-line:rgba(255,148,112,0.45);--tint:rgba(255,148,112,0.1)"><h3>كاميرا</h3><p class="count">٨ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/camera">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/camera">تحميل</a></div></article>
 </div>
 <p class="sub" style="margin-top:26px">المعاينات تشتغل لما تمرّر عليها — أو اضغط عليها بالجوال. كل ملف ينزل لحاله من مجلده.</p>
+<section class="catsec" style="--accent:#6fb7ff;--accent-line:rgba(111,183,255,0.45);--tint:rgba(111,183,255,0.1)">
 <div class="catline"><h3>دخول النصوص والعناوين</h3><span>٧٩ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/text/agenda-list-slide.webm" poster="09-opus-motion/text/posters/agenda-list-slide.jpg" muted loop playsinline preload="none"></video><figcaption>agenda-list-slide</figcaption></figure>
@@ -216,6 +255,8 @@
 <figure class="prev"><video src="09-opus-motion/text/typewriter-signature.webm" poster="09-opus-motion/text/posters/typewriter-signature.jpg" muted loop playsinline preload="none"></video><figcaption>typewriter-signature</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/text/wedding-save-the-date.webm" poster="09-opus-motion/text/posters/wedding-save-the-date.jpg" muted loop playsinline preload="none"></video><figcaption>wedding-save-the-date</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#ff7a5c;--accent-line:rgba(255,122,92,0.45);--tint:rgba(255,122,92,0.1)">
 <div class="catline"><h3>مؤثرات</h3><span>٤٩ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/fx/backlit-cutout.webm" poster="09-opus-motion/fx/posters/backlit-cutout.jpg" muted loop playsinline preload="none"></video><figcaption>backlit-cutout</figcaption></figure>
@@ -268,6 +309,8 @@
 <figure class="prev"><video src="09-opus-motion/fx/wash-bloom-colour.webm" poster="09-opus-motion/fx/posters/wash-bloom-colour.jpg" muted loop playsinline preload="none"></video><figcaption>wash-bloom-colour</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/fx/wax-resist-reveal.webm" poster="09-opus-motion/fx/posters/wax-resist-reveal.jpg" muted loop playsinline preload="none"></video><figcaption>wax-resist-reveal</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#b98cff;--accent-line:rgba(185,140,255,0.45);--tint:rgba(185,140,255,0.1)">
 <div class="catline"><h3>أشكال</h3><span>٤١ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/shape/atom-model.webm" poster="09-opus-motion/shape/posters/atom-model.jpg" muted loop playsinline preload="none"></video><figcaption>atom-model</figcaption></figure>
@@ -312,6 +355,8 @@
 <figure class="prev"><video src="09-opus-motion/shape/swimmers-converge.webm" poster="09-opus-motion/shape/posters/swimmers-converge.jpg" muted loop playsinline preload="none"></video><figcaption>swimmers-converge</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/shape/toon-cel-shape.webm" poster="09-opus-motion/shape/posters/toon-cel-shape.jpg" muted loop playsinline preload="none"></video><figcaption>toon-cel-shape</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#45d9c0;--accent-line:rgba(69,217,192,0.45);--tint:rgba(69,217,192,0.1)">
 <div class="catline"><h3>واجهات</h3><span>٦٥ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/ui/agent-log-panel.webm" poster="09-opus-motion/ui/posters/agent-log-panel.jpg" muted loop playsinline preload="none"></video><figcaption>agent-log-panel</figcaption></figure>
@@ -380,6 +425,8 @@
 <figure class="prev"><video src="09-opus-motion/ui/upload-progress.webm" poster="09-opus-motion/ui/posters/upload-progress.jpg" muted loop playsinline preload="none"></video><figcaption>upload-progress</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/ui/versus-roster.webm" poster="09-opus-motion/ui/posters/versus-roster.jpg" muted loop playsinline preload="none"></video><figcaption>versus-roster</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#4fd8ee;--accent-line:rgba(79,216,238,0.45);--tint:rgba(79,216,238,0.1)">
 <div class="catline"><h3>HUD وشاشات تقنية</h3><span>٣٥ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/hud/agent-roster.webm" poster="09-opus-motion/hud/posters/agent-roster.jpg" muted loop playsinline preload="none"></video><figcaption>agent-roster</figcaption></figure>
@@ -418,6 +465,8 @@
 <figure class="prev"><video src="09-opus-motion/hud/zoom-inset-box.webm" poster="09-opus-motion/hud/posters/zoom-inset-box.jpg" muted loop playsinline preload="none"></video><figcaption>zoom-inset-box</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/hud/zoom-tunnel.webm" poster="09-opus-motion/hud/posters/zoom-tunnel.jpg" muted loop playsinline preload="none"></video><figcaption>zoom-tunnel</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#ffcf5c;--accent-line:rgba(255,207,92,0.45);--tint:rgba(255,207,92,0.1)">
 <div class="catline"><h3>بيانات وأرقام</h3><span>٧٣ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/data/api-request-flow.webm" poster="09-opus-motion/data/posters/api-request-flow.jpg" muted loop playsinline preload="none"></video><figcaption>api-request-flow</figcaption></figure>
@@ -494,6 +543,8 @@
 <figure class="prev"><video src="09-opus-motion/data/waterfall-bridge.webm" poster="09-opus-motion/data/posters/waterfall-bridge.jpg" muted loop playsinline preload="none"></video><figcaption>waterfall-bridge</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/data/weather-forecast-strip.webm" poster="09-opus-motion/data/posters/weather-forecast-strip.jpg" muted loop playsinline preload="none"></video><figcaption>weather-forecast-strip</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#ff7fb5;--accent-line:rgba(255,127,181,0.45);--tint:rgba(255,127,181,0.1)">
 <div class="catline"><h3>صور ومعالجة</h3><span>٣٣ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/image/ascii-image-grid.webm" poster="09-opus-motion/image/posters/ascii-image-grid.jpg" muted loop playsinline preload="none"></video><figcaption>ascii-image-grid</figcaption></figure>
@@ -530,11 +581,15 @@
 <figure class="prev"><video src="09-opus-motion/image/woodcut-carve.webm" poster="09-opus-motion/image/posters/woodcut-carve.jpg" muted loop playsinline preload="none"></video><figcaption>woodcut-carve</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/image/xray-scan.webm" poster="09-opus-motion/image/posters/xray-scan.jpg" muted loop playsinline preload="none"></video><figcaption>xray-scan</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#b9e05c;--accent-line:rgba(185,224,92,0.45);--tint:rgba(185,224,92,0.1)">
 <div class="catline"><h3>انتقالات</h3><span>٢ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/transition/match-cut.webm" poster="09-opus-motion/transition/posters/match-cut.jpg" muted loop playsinline preload="none"></video><figcaption>match-cut</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/transition/transition-reel.webm" poster="09-opus-motion/transition/posters/transition-reel.jpg" muted loop playsinline preload="none"></video><figcaption>transition-reel</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#8f9dff;--accent-line:rgba(143,157,255,0.45);--tint:rgba(143,157,255,0.1)">
 <div class="catline"><h3>ثلاثي الأبعاد</h3><span>٤٢ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/3d/3d-text-extrude-spin.webm" poster="09-opus-motion/3d/posters/3d-text-extrude-spin.jpg" muted loop playsinline preload="none"></video><figcaption>3d-text-extrude-spin</figcaption></figure>
@@ -580,12 +635,16 @@
 <figure class="prev"><video src="09-opus-motion/3d/white-model-projection.webm" poster="09-opus-motion/3d/posters/white-model-projection.jpg" muted loop playsinline preload="none"></video><figcaption>white-model-projection</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/3d/wireframe-build.webm" poster="09-opus-motion/3d/posters/wireframe-build.jpg" muted loop playsinline preload="none"></video><figcaption>wireframe-build</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#62d9a3;--accent-line:rgba(98,217,163,0.45);--tint:rgba(98,217,163,0.1)">
 <div class="catline"><h3>بيئات ومشاهد</h3><span>٣ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/environment/aurora.webm" poster="09-opus-motion/environment/posters/aurora.jpg" muted loop playsinline preload="none"></video><figcaption>aurora</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/environment/bubbles.webm" poster="09-opus-motion/environment/posters/bubbles.jpg" muted loop playsinline preload="none"></video><figcaption>bubbles</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/environment/city-rooftops-rain-window.webm" poster="09-opus-motion/environment/posters/city-rooftops-rain-window.jpg" muted loop playsinline preload="none"></video><figcaption>city-rooftops-rain-window</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#ffa163;--accent-line:rgba(255,161,99,0.45);--tint:rgba(255,161,99,0.1)">
 <div class="catline"><h3>موسيقى وإيقاع</h3><span>٢٢ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/music/audio-spectrum.webm" poster="09-opus-motion/music/posters/audio-spectrum.jpg" muted loop playsinline preload="none"></video><figcaption>audio-spectrum</figcaption></figure>
@@ -611,6 +670,8 @@
 <figure class="prev"><video src="09-opus-motion/music/width-pressure-type.webm" poster="09-opus-motion/music/posters/width-pressure-type.jpg" muted loop playsinline preload="none"></video><figcaption>width-pressure-type</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/music/word-slam-hook.webm" poster="09-opus-motion/music/posters/word-slam-hook.jpg" muted loop playsinline preload="none"></video><figcaption>word-slam-hook</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#d6d95c;--accent-line:rgba(214,217,92,0.45);--tint:rgba(214,217,92,0.1)">
 <div class="catline"><h3>منتجات</h3><span>١٨ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/product/add-to-cart-fly.webm" poster="09-opus-motion/product/posters/add-to-cart-fly.jpg" muted loop playsinline preload="none"></video><figcaption>add-to-cart-fly</figcaption></figure>
@@ -632,6 +693,8 @@
 <figure class="prev"><video src="09-opus-motion/product/sunburst-hero.webm" poster="09-opus-motion/product/posters/sunburst-hero.jpg" muted loop playsinline preload="none"></video><figcaption>sunburst-hero</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/product/unbox-lid-lift.webm" poster="09-opus-motion/product/posters/unbox-lid-lift.jpg" muted loop playsinline preload="none"></video><figcaption>unbox-lid-lift</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#e58cff;--accent-line:rgba(229,140,255,0.45);--tint:rgba(229,140,255,0.1)">
 <div class="catline"><h3>شخصيات</h3><span>٤ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/character/blob-mascot.webm" poster="09-opus-motion/character/posters/blob-mascot.jpg" muted loop playsinline preload="none"></video><figcaption>blob-mascot</figcaption></figure>
@@ -639,6 +702,8 @@
 <figure class="prev"><video src="09-opus-motion/character/box-bot.webm" poster="09-opus-motion/character/posters/box-bot.jpg" muted loop playsinline preload="none"></video><figcaption>box-bot</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/character/character-rig-2d.webm" poster="09-opus-motion/character/posters/character-rig-2d.jpg" muted loop playsinline preload="none"></video><figcaption>character-rig-2d</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#7ee07a;--accent-line:rgba(126,224,122,0.45);--tint:rgba(126,224,122,0.1)">
 <div class="catline"><h3>ألعاب</h3><span>٢٩ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/game/achievement-unlock.webm" poster="09-opus-motion/game/posters/achievement-unlock.jpg" muted loop playsinline preload="none"></video><figcaption>achievement-unlock</figcaption></figure>
@@ -671,6 +736,8 @@
 <figure class="prev"><video src="09-opus-motion/game/transfer-announcement.webm" poster="09-opus-motion/game/posters/transfer-announcement.jpg" muted loop playsinline preload="none"></video><figcaption>transfer-announcement</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/game/vs-splash.webm" poster="09-opus-motion/game/posters/vs-splash.jpg" muted loop playsinline preload="none"></video><figcaption>vs-splash</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#ffc06b;--accent-line:rgba(255,192,107,0.45);--tint:rgba(255,192,107,0.1)">
 <div class="catline"><h3>مستندات</h3><span>١٠ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/document/doc-highlight-evidence.webm" poster="09-opus-motion/document/posters/doc-highlight-evidence.jpg" muted loop playsinline preload="none"></video><figcaption>doc-highlight-evidence</figcaption></figure>
@@ -684,6 +751,8 @@
 <figure class="prev"><video src="09-opus-motion/document/screenprint-poster.webm" poster="09-opus-motion/document/posters/screenprint-poster.jpg" muted loop playsinline preload="none"></video><figcaption>screenprint-poster</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/document/textbook-energy-lab.webm" poster="09-opus-motion/document/posters/textbook-energy-lab.jpg" muted loop playsinline preload="none"></video><figcaption>textbook-energy-lab</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#57d6b8;--accent-line:rgba(87,214,184,0.45);--tint:rgba(87,214,184,0.1)">
 <div class="catline"><h3>خرائط</h3><span>١٠ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/map/choropleth-fill.webm" poster="09-opus-motion/map/posters/choropleth-fill.jpg" muted loop playsinline preload="none"></video><figcaption>choropleth-fill</figcaption></figure>
@@ -697,10 +766,14 @@
 <figure class="prev"><video src="09-opus-motion/map/painted-choropleth.webm" poster="09-opus-motion/map/posters/painted-choropleth.jpg" muted loop playsinline preload="none"></video><figcaption>painted-choropleth</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/map/pin-drop-cluster.webm" poster="09-opus-motion/map/posters/pin-drop-cluster.jpg" muted loop playsinline preload="none"></video><figcaption>pin-drop-cluster</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#ff8ad0;--accent-line:rgba(255,138,208,0.45);--tint:rgba(255,138,208,0.1)">
 <div class="catline"><h3>تمائم</h3><span>١ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/mascot/chomp-lid.webm" poster="09-opus-motion/mascot/posters/chomp-lid.jpg" muted loop playsinline preload="none"></video><figcaption>chomp-lid</figcaption></figure>
 </div>
+</section>
+<section class="catsec" style="--accent:#ff9470;--accent-line:rgba(255,148,112,0.45);--tint:rgba(255,148,112,0.1)">
 <div class="catline"><h3>كاميرا</h3><span>٨ حركة</span></div>
 <div class="prevgrid">
 <figure class="prev"><video src="09-opus-motion/camera/auto-frame-camera.webm" poster="09-opus-motion/camera/posters/auto-frame-camera.jpg" muted loop playsinline preload="none"></video><figcaption>auto-frame-camera</figcaption></figure>
@@ -712,6 +785,7 @@
 <figure class="prev"><video src="09-opus-motion/camera/rack-focus.webm" poster="09-opus-motion/camera/posters/rack-focus.jpg" muted loop playsinline preload="none"></video><figcaption>rack-focus</figcaption></figure>
 <figure class="prev"><video src="09-opus-motion/camera/time-remap-clock.webm" poster="09-opus-motion/camera/posters/time-remap-clock.jpg" muted loop playsinline preload="none"></video><figcaption>time-remap-clock</figcaption></figure>
 </div>
+</section>
 <script>
 (function () {
   document.querySelectorAll('figure.prev video').forEach(function (v) {
