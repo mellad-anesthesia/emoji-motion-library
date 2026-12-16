@@ -85,6 +85,20 @@
   .catline h3 { color: var(--accent, #f2efe9); }
   .catline h3::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px;
           background: var(--accent, #d9b45b); margin-inline-end: 8px; vertical-align: middle; }
+
+  .cardprev { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 10px;
+          background: #0a0b0e; display: block; margin: 0 0 12px; }
+  .audioprev { display: flex; align-items: center; gap: 10px; width: 100%; margin: 0 0 12px;
+          padding: 10px 12px; border-radius: 10px; background: #0a0b0e;
+          border: 1px solid var(--accent-line, #23262d); color: var(--accent, #d9b45b);
+          font: inherit; font-size: 12px; cursor: pointer; }
+  .audioprev .bars { display: flex; align-items: flex-end; gap: 2px; height: 26px; flex: 1; }
+  .audioprev .bars i { display: block; width: 3px; background: currentColor; border-radius: 2px; opacity: .8; }
+  .audioprev.playing .bars i { opacity: 1; }
+  .audioprev .aplbl { font-weight: 700; }
+  .hookprev { margin: 0 0 12px; padding: 10px 12px; border-radius: 10px; background: #0a0b0e;
+          border: 1px solid var(--accent-line, #23262d); font-size: 12.5px; color: #cfc8bd; line-height: 1.5; }
+  .hookprev b { color: var(--accent, #ffcf5c); display: block; margin-bottom: 4px; font-size: 11px; }
 </style>
 </head>
 <body>
@@ -105,42 +119,42 @@
     <h2>المجلدات</h2>
     <p class="sub">كل مجلد بصيغتين: webm بخلفية شفافة وgif، والأصوات mp3.</p>
     <div class="grid plain">
-      <article class="card">
+      <article class="card"><video class="cardprev" poster="01-timer/posters/countdown-5s.jpg" data-src="01-timer/countdown-5s.webm" muted loop playsinline preload="none"></video>
         <h3>العدّاد</h3>
         <p>عدّاد دائري ٥ ثواني يوضع فوق سؤال الخمس ثواني</p>
         <div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/01-timer">المجلد</a><a class="solid" href="https://drive.google.com/uc?export=download&id=15eUsHS64UfxFnXJolEjgpECpx5tTjbBd">تحميل</a></div>
       </article>
-      <article class="card">
+      <article class="card"><video class="cardprev" poster="02-marks/posters/arrow-mark.jpg" data-src="02-marks/arrow-mark.webm" muted loop playsinline preload="none"></video>
         <h3>العلامات</h3>
         <p>صح وخطأ وسؤال وسهم ترتسم بحركة</p>
         <div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/02-marks">المجلد</a><a class="solid" href="https://drive.google.com/uc?export=download&id=13YVy043_uzzQHj9mMHg_LHi-vTNjCvcM">تحميل</a></div>
       </article>
-      <article class="card">
+      <article class="card"><video class="cardprev" poster="03-emoji/posters/emoji-alarm.jpg" data-src="03-emoji/emoji-alarm.webm" muted loop playsinline preload="none"></video>
         <h3>الإيموجي</h3>
         <p>١٤ ملصق متحرك ينط ويستقر</p>
         <div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/03-emoji">المجلد</a><a class="solid" href="https://drive.google.com/uc?export=download&id=1IW1DkZ35PJ7py70pTqS6oEFgoBif2-an">تحميل</a></div>
       </article>
-      <article class="card">
+      <article class="card"><video class="cardprev" poster="04-medical/posters/icon-bp-monitor.jpg" data-src="04-medical/icon-bp-monitor.webm" muted loop playsinline preload="none"></video>
         <h3>الأيقونات الطبية</h3>
         <p>١٢ أيقونة تخدير وطب</p>
         <div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/04-medical">المجلد</a><a class="solid" href="https://drive.google.com/uc?export=download&id=19-z64Ptrx_hwJABR8CIVLvFKV24FhH1Y">تحميل</a></div>
       </article>
-      <article class="card">
+      <article class="card"><video class="cardprev" poster="05-transitions/posters/wipe-blinds.jpg" data-src="05-transitions/wipe-blinds.webm" muted loop playsinline preload="none"></video>
         <h3>الانتقالات</h3>
         <p>٥ انتقالات بمقاس ١٠٨٠×١٩٢٠</p>
         <div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/05-transitions">المجلد</a><a class="solid" href="https://drive.google.com/uc?export=download&id=16xkJvgS87vgKXWXVEYDjRgIBlLRrrjic">تحميل</a></div>
       </article>
-      <article class="card">
+      <article class="card"><button class="audioprev" id="sfxPreview" data-src="06-sounds/camera-shutter.mp3" aria-label="استمع لصوت من المجلد"><span class="bars"><i style="height:10px"></i><i style="height:18px"></i><i style="height:26px"></i><i style="height:14px"></i><i style="height:22px"></i><i style="height:8px"></i><i style="height:20px"></i><i style="height:26px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:24px"></i><i style="height:9px"></i><i style="height:16px"></i><i style="height:22px"></i><i style="height:11px"></i><i style="height:20px"></i></span><span class="aplbl">استمع</span></button>
         <h3>الأصوات</h3>
         <p>٨ مؤثرات قصيرة mp3</p>
         <div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/06-sounds">المجلد</a><a class="solid" href="https://drive.google.com/uc?export=download&id=1DyUHtKDodcPSH2lIp7nkIMorIMvGIKeh">تحميل</a></div>
       </article>
-      <article class="card">
+      <article class="card"><video class="cardprev" poster="07-animated-icons/posters/anim-alert.jpg" data-src="07-animated-icons/anim-alert.webm" muted loop playsinline preload="none"></video>
         <h3>الأيقونات المتحركة</h3>
         <p>٨ أيقونات حالة وواجهة</p>
         <div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/07-animated-icons">المجلد</a><a class="solid" href="https://drive.google.com/uc?export=download&id=1EeBheYkAG0u8apSsZOrKTRNIpLinccGr">تحميل</a></div>
       </article>
-      <article class="card">
+      <article class="card"><div class="hookprev"><b>نموذج من الهوكات</b>«شنو الشي اللي كل الناس تسويه وانت متأكد إنه غلط؟»</div>
         <h3>الهوكات</h3>
         <p>٢٤٠ هوك على ١٠ أنواع، باللهجة والفصحى</p>
         <div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/08-hooks">المجلد</a><a class="solid" href="https://drive.google.com/uc?export=download&id=1L3zzjsHAs2OUo719LKheQu4We6e5_srG">تحميل</a></div>
@@ -152,24 +166,24 @@
 <p class="sub">حركات من مكتبة <a href="https://github.com/GovinduSasanka/opus-motion-library" style="color:#d9b45b">Opus Motion</a> مصدّرة ١٠٨٠×١٩٢٠ بملفات webm — الخلفية شفافة بالمحركات اللي تسمح. اسم الملف هو اسم الحركة، والرخصة MIT (النص الكامل في <code style="direction:ltr;unicode-bidi:isolate">09-opus-motion/LICENCES</code>).</p>
 <p class="sub" style="margin:6px 0 20px">STILL: المكتبة قيد البناء — الحالي ٥٢٥ حركة من ٦١٧. الباقي: دخول النصوص والعناوين ٥ · أشكال ١ · بيانات وأرقام ١ · صور ومعالجة ١ · ثلاثي الأبعاد ٥ · بيئات ومشاهد ٤٤ · موسيقى وإيقاع ١ · شخصيات ١٣ · مستندات ٦ · خرائط ١ · تمائم ١٠ · خامات وخشوم ٤. الرقم هذا مو نهائي، وكل دفعة جديدة تنزل بنفس المكان.</p>
 <div class="grid">
-<article class="card" style="--accent:#6fb7ff;--accent-line:rgba(111,183,255,0.45);--tint:rgba(111,183,255,0.1)"><h3>دخول النصوص والعناوين</h3><p class="count">٧٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/text">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/text">تحميل</a></div></article>
-<article class="card" style="--accent:#ff7a5c;--accent-line:rgba(255,122,92,0.45);--tint:rgba(255,122,92,0.1)"><h3>مؤثرات</h3><p class="count">٤٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/fx">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/fx">تحميل</a></div></article>
-<article class="card" style="--accent:#b98cff;--accent-line:rgba(185,140,255,0.45);--tint:rgba(185,140,255,0.1)"><h3>أشكال</h3><p class="count">٤١ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/shape">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/shape">تحميل</a></div></article>
-<article class="card" style="--accent:#45d9c0;--accent-line:rgba(69,217,192,0.45);--tint:rgba(69,217,192,0.1)"><h3>واجهات</h3><p class="count">٦٥ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/ui">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/ui">تحميل</a></div></article>
-<article class="card" style="--accent:#4fd8ee;--accent-line:rgba(79,216,238,0.45);--tint:rgba(79,216,238,0.1)"><h3>HUD وشاشات تقنية</h3><p class="count">٣٥ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/hud">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/hud">تحميل</a></div></article>
-<article class="card" style="--accent:#ffcf5c;--accent-line:rgba(255,207,92,0.45);--tint:rgba(255,207,92,0.1)"><h3>بيانات وأرقام</h3><p class="count">٧٣ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/data">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/data">تحميل</a></div></article>
-<article class="card" style="--accent:#ff7fb5;--accent-line:rgba(255,127,181,0.45);--tint:rgba(255,127,181,0.1)"><h3>صور ومعالجة</h3><p class="count">٣٣ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/image">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/image">تحميل</a></div></article>
-<article class="card" style="--accent:#b9e05c;--accent-line:rgba(185,224,92,0.45);--tint:rgba(185,224,92,0.1)"><h3>انتقالات</h3><p class="count">٢ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/transition">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/transition">تحميل</a></div></article>
-<article class="card" style="--accent:#8f9dff;--accent-line:rgba(143,157,255,0.45);--tint:rgba(143,157,255,0.1)"><h3>ثلاثي الأبعاد</h3><p class="count">٤٢ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/3d">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/3d">تحميل</a></div></article>
-<article class="card" style="--accent:#62d9a3;--accent-line:rgba(98,217,163,0.45);--tint:rgba(98,217,163,0.1)"><h3>بيئات ومشاهد</h3><p class="count">٣ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/environment">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/environment">تحميل</a></div></article>
-<article class="card" style="--accent:#ffa163;--accent-line:rgba(255,161,99,0.45);--tint:rgba(255,161,99,0.1)"><h3>موسيقى وإيقاع</h3><p class="count">٢٢ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/music">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/music">تحميل</a></div></article>
-<article class="card" style="--accent:#d6d95c;--accent-line:rgba(214,217,92,0.45);--tint:rgba(214,217,92,0.1)"><h3>منتجات</h3><p class="count">١٨ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/product">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/product">تحميل</a></div></article>
-<article class="card" style="--accent:#e58cff;--accent-line:rgba(229,140,255,0.45);--tint:rgba(229,140,255,0.1)"><h3>شخصيات</h3><p class="count">٤ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/character">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/character">تحميل</a></div></article>
-<article class="card" style="--accent:#7ee07a;--accent-line:rgba(126,224,122,0.45);--tint:rgba(126,224,122,0.1)"><h3>ألعاب</h3><p class="count">٢٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/game">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/game">تحميل</a></div></article>
-<article class="card" style="--accent:#ffc06b;--accent-line:rgba(255,192,107,0.45);--tint:rgba(255,192,107,0.1)"><h3>مستندات</h3><p class="count">١٠ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/document">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/document">تحميل</a></div></article>
-<article class="card" style="--accent:#57d6b8;--accent-line:rgba(87,214,184,0.45);--tint:rgba(87,214,184,0.1)"><h3>خرائط</h3><p class="count">١٠ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/map">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/map">تحميل</a></div></article>
-<article class="card" style="--accent:#ff8ad0;--accent-line:rgba(255,138,208,0.45);--tint:rgba(255,138,208,0.1)"><h3>تمائم</h3><p class="count">١ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/mascot">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/mascot">تحميل</a></div></article>
-<article class="card" style="--accent:#ff9470;--accent-line:rgba(255,148,112,0.45);--tint:rgba(255,148,112,0.1)"><h3>كاميرا</h3><p class="count">٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/camera">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/camera">تحميل</a></div></article>
+<article class="card" style="--accent:#6fb7ff;--accent-line:rgba(111,183,255,0.45);--tint:rgba(111,183,255,0.1)"><video class="cardprev" poster="09-opus-motion/text/posters/agenda-list-slide.jpg" data-src="09-opus-motion/text/agenda-list-slide.webm" muted loop playsinline preload="none"></video><h3>دخول النصوص والعناوين</h3><p class="count">٧٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/text">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/text">تحميل</a></div></article>
+<article class="card" style="--accent:#ff7a5c;--accent-line:rgba(255,122,92,0.45);--tint:rgba(255,122,92,0.1)"><video class="cardprev" poster="09-opus-motion/fx/posters/backlit-cutout.jpg" data-src="09-opus-motion/fx/backlit-cutout.webm" muted loop playsinline preload="none"></video><h3>مؤثرات</h3><p class="count">٤٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/fx">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/fx">تحميل</a></div></article>
+<article class="card" style="--accent:#b98cff;--accent-line:rgba(185,140,255,0.45);--tint:rgba(185,140,255,0.1)"><video class="cardprev" poster="09-opus-motion/shape/posters/atom-model.jpg" data-src="09-opus-motion/shape/atom-model.webm" muted loop playsinline preload="none"></video><h3>أشكال</h3><p class="count">٤١ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/shape">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/shape">تحميل</a></div></article>
+<article class="card" style="--accent:#45d9c0;--accent-line:rgba(69,217,192,0.45);--tint:rgba(69,217,192,0.1)"><video class="cardprev" poster="09-opus-motion/ui/posters/agent-log-panel.jpg" data-src="09-opus-motion/ui/agent-log-panel.webm" muted loop playsinline preload="none"></video><h3>واجهات</h3><p class="count">٦٥ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/ui">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/ui">تحميل</a></div></article>
+<article class="card" style="--accent:#4fd8ee;--accent-line:rgba(79,216,238,0.45);--tint:rgba(79,216,238,0.1)"><video class="cardprev" poster="09-opus-motion/hud/posters/agent-roster.jpg" data-src="09-opus-motion/hud/agent-roster.webm" muted loop playsinline preload="none"></video><h3>HUD وشاشات تقنية</h3><p class="count">٣٥ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/hud">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/hud">تحميل</a></div></article>
+<article class="card" style="--accent:#ffcf5c;--accent-line:rgba(255,207,92,0.45);--tint:rgba(255,207,92,0.1)"><video class="cardprev" poster="09-opus-motion/data/posters/api-request-flow.jpg" data-src="09-opus-motion/data/api-request-flow.webm" muted loop playsinline preload="none"></video><h3>بيانات وأرقام</h3><p class="count">٧٣ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/data">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/data">تحميل</a></div></article>
+<article class="card" style="--accent:#ff7fb5;--accent-line:rgba(255,127,181,0.45);--tint:rgba(255,127,181,0.1)"><video class="cardprev" poster="09-opus-motion/image/posters/ascii-image-grid.jpg" data-src="09-opus-motion/image/ascii-image-grid.webm" muted loop playsinline preload="none"></video><h3>صور ومعالجة</h3><p class="count">٣٣ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/image">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/image">تحميل</a></div></article>
+<article class="card" style="--accent:#b9e05c;--accent-line:rgba(185,224,92,0.45);--tint:rgba(185,224,92,0.1)"><video class="cardprev" poster="09-opus-motion/transition/posters/match-cut.jpg" data-src="09-opus-motion/transition/match-cut.webm" muted loop playsinline preload="none"></video><h3>انتقالات</h3><p class="count">٢ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/transition">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/transition">تحميل</a></div></article>
+<article class="card" style="--accent:#8f9dff;--accent-line:rgba(143,157,255,0.45);--tint:rgba(143,157,255,0.1)"><video class="cardprev" poster="09-opus-motion/3d/posters/3d-text-extrude-spin.jpg" data-src="09-opus-motion/3d/3d-text-extrude-spin.webm" muted loop playsinline preload="none"></video><h3>ثلاثي الأبعاد</h3><p class="count">٤٢ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/3d">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/3d">تحميل</a></div></article>
+<article class="card" style="--accent:#62d9a3;--accent-line:rgba(98,217,163,0.45);--tint:rgba(98,217,163,0.1)"><video class="cardprev" poster="09-opus-motion/environment/posters/aurora.jpg" data-src="09-opus-motion/environment/aurora.webm" muted loop playsinline preload="none"></video><h3>بيئات ومشاهد</h3><p class="count">٣ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/environment">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/environment">تحميل</a></div></article>
+<article class="card" style="--accent:#ffa163;--accent-line:rgba(255,161,99,0.45);--tint:rgba(255,161,99,0.1)"><video class="cardprev" poster="09-opus-motion/music/posters/audio-spectrum.jpg" data-src="09-opus-motion/music/audio-spectrum.webm" muted loop playsinline preload="none"></video><h3>موسيقى وإيقاع</h3><p class="count">٢٢ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/music">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/music">تحميل</a></div></article>
+<article class="card" style="--accent:#d6d95c;--accent-line:rgba(214,217,92,0.45);--tint:rgba(214,217,92,0.1)"><video class="cardprev" poster="09-opus-motion/product/posters/add-to-cart-fly.jpg" data-src="09-opus-motion/product/add-to-cart-fly.webm" muted loop playsinline preload="none"></video><h3>منتجات</h3><p class="count">١٨ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/product">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/product">تحميل</a></div></article>
+<article class="card" style="--accent:#e58cff;--accent-line:rgba(229,140,255,0.45);--tint:rgba(229,140,255,0.1)"><video class="cardprev" poster="09-opus-motion/character/posters/blob-mascot.jpg" data-src="09-opus-motion/character/blob-mascot.webm" muted loop playsinline preload="none"></video><h3>شخصيات</h3><p class="count">٤ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/character">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/character">تحميل</a></div></article>
+<article class="card" style="--accent:#7ee07a;--accent-line:rgba(126,224,122,0.45);--tint:rgba(126,224,122,0.1)"><video class="cardprev" poster="09-opus-motion/game/posters/achievement-unlock.jpg" data-src="09-opus-motion/game/achievement-unlock.webm" muted loop playsinline preload="none"></video><h3>ألعاب</h3><p class="count">٢٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/game">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/game">تحميل</a></div></article>
+<article class="card" style="--accent:#ffc06b;--accent-line:rgba(255,192,107,0.45);--tint:rgba(255,192,107,0.1)"><video class="cardprev" poster="09-opus-motion/document/posters/doc-highlight-evidence.jpg" data-src="09-opus-motion/document/doc-highlight-evidence.webm" muted loop playsinline preload="none"></video><h3>مستندات</h3><p class="count">١٠ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/document">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/document">تحميل</a></div></article>
+<article class="card" style="--accent:#57d6b8;--accent-line:rgba(87,214,184,0.45);--tint:rgba(87,214,184,0.1)"><video class="cardprev" poster="09-opus-motion/map/posters/choropleth-fill.jpg" data-src="09-opus-motion/map/choropleth-fill.webm" muted loop playsinline preload="none"></video><h3>خرائط</h3><p class="count">١٠ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/map">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/map">تحميل</a></div></article>
+<article class="card" style="--accent:#ff8ad0;--accent-line:rgba(255,138,208,0.45);--tint:rgba(255,138,208,0.1)"><video class="cardprev" poster="09-opus-motion/mascot/posters/chomp-lid.jpg" data-src="09-opus-motion/mascot/chomp-lid.webm" muted loop playsinline preload="none"></video><h3>تمائم</h3><p class="count">١ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/mascot">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/mascot">تحميل</a></div></article>
+<article class="card" style="--accent:#ff9470;--accent-line:rgba(255,148,112,0.45);--tint:rgba(255,148,112,0.1)"><video class="cardprev" poster="09-opus-motion/camera/posters/auto-frame-camera.jpg" data-src="09-opus-motion/camera/auto-frame-camera.webm" muted loop playsinline preload="none"></video><h3>كاميرا</h3><p class="count">٩ حركة · webm</p><div class="row"><a class="ghost" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/camera">المجلد</a><a class="solid" href="https://github.com/mellad-anesthesia/emoji-motion-library/tree/main/09-opus-motion/camera">تحميل</a></div></article>
 </div>
 <p class="sub" style="margin-top:26px">المعاينات تشتغل لما تمرّر عليها — أو اضغط عليها بالجوال. كل ملف ينزل لحاله من مجلده.</p>
 <section class="catsec" style="--accent:#6fb7ff;--accent-line:rgba(111,183,255,0.45);--tint:rgba(111,183,255,0.1)">
@@ -1026,5 +1040,32 @@
       <br><span style="opacity:.7">نسخة تفاعلية مع المعاينات: <a href="https://files.instinct.com/9yztkxoyzj8e">files.instinct.com/9yztkxoyzj8e</a></span>
     </footer>
   </main>
+<script>
+(function () {
+  var vids = document.querySelectorAll('video.cardprev');
+  function attach(v) { if (!v.src) { v.src = v.dataset.src; } v.play().catch(function () {}); }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { attach(e.target); } else { e.target.pause(); }
+      });
+    }, { rootMargin: '150px' });
+    vids.forEach(function (v) { io.observe(v); });
+  } else {
+    vids.forEach(attach);
+  }
+  var btn = document.getElementById('sfxPreview');
+  if (btn) {
+    var a = new Audio();
+    a.preload = 'none';
+    a.src = btn.dataset.src;
+    btn.addEventListener('click', function () {
+      if (a.paused) { a.play().catch(function () {}); btn.classList.add('playing'); }
+      else { a.pause(); btn.classList.remove('playing'); }
+    });
+    a.addEventListener('ended', function () { btn.classList.remove('playing'); });
+  }
+})();
+</script>
 </body>
 </html>
