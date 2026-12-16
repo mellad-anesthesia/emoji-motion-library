@@ -638,6 +638,28 @@
   "file": "09-opus-motion/character/creator-hand.webm"
  },
  {
+  "id": "crowd-bob",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Crowd stomp / cheer",
+  "use": "Scale beats (“thousands of users / sessions / agents”), community and celebration moments, armies of AI.",
+  "alpha": false,
+  "bytes": 6444198,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/crowd-bob.webm"
+ },
+ {
+  "id": "flat-person-desk",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Flat person at desk",
+  "use": "A reusable \"user\" moment for app, SaaS and notification explainers; pairs with sms-thread, chat-bubbles and kinetic-captions.",
+  "alpha": false,
+  "bytes": 346296,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/flat-person-desk.webm"
+ },
+ {
   "id": "api-request-flow",
   "category": "data",
   "category_ar": "بيانات وأرقام",
