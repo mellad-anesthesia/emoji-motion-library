@@ -174,5 +174,27 @@
   "bytes": 104229,
   "duration": 4.0,
   "file": "09-opus-motion/product/spec-compare-table.webm"
+ },
+ {
+  "id": "sunburst-hero",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Sunburst hero (mid-century reveal)",
+  "use": "\"Meet X.\" product intros, CTA / QR end frames, award moments and retro brand films; behind any subject as an overlay.",
+  "alpha": true,
+  "bytes": 2231836,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/sunburst-hero.webm"
+ },
+ {
+  "id": "unbox-lid-lift",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Unbox lid lift",
+  "use": "Unboxing reveals, \"what is in the box\", product drop / launch teasers, gift and surprise reveals — pass your product image.",
+  "alpha": true,
+  "bytes": 867547,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/unbox-lid-lift.webm"
  }
 ]

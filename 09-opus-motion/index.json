@@ -462,6 +462,28 @@
   "file": "09-opus-motion/3d/wireframe-build.webm"
  },
  {
+  "id": "blob-mascot",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Blob mascot hop & roll",
+  "use": "Declining-metric metaphors, playful loaders, step-by-step progress where a tiny character visits each step.",
+  "alpha": false,
+  "bytes": 278484,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/blob-mascot.webm"
+ },
+ {
+  "id": "body-vessel-glow",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Body vessel glow character",
+  "use": "Biology and health explainers, \"what is in your body\" reveals, nutrition and iron/mineral stories, science-for-kids channels, origin-of-elements intros.",
+  "alpha": false,
+  "bytes": 314312,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/body-vessel-glow.webm"
+ },
+ {
   "id": "api-request-flow",
   "category": "data",
   "category_ar": "بيانات وأرقام",
@@ -3320,6 +3342,28 @@
   "bytes": 104229,
   "duration": 4.0,
   "file": "09-opus-motion/product/spec-compare-table.webm"
+ },
+ {
+  "id": "sunburst-hero",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Sunburst hero (mid-century reveal)",
+  "use": "\"Meet X.\" product intros, CTA / QR end frames, award moments and retro brand films; behind any subject as an overlay.",
+  "alpha": true,
+  "bytes": 2231836,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/sunburst-hero.webm"
+ },
+ {
+  "id": "unbox-lid-lift",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Unbox lid lift",
+  "use": "Unboxing reveals, \"what is in the box\", product drop / launch teasers, gift and surprise reveals — pass your product image.",
+  "alpha": true,
+  "bytes": 867547,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/unbox-lid-lift.webm"
  },
  {
   "id": "atom-model",

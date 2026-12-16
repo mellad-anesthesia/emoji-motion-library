@@ -1,0 +1,24 @@
+[
+ {
+  "id": "blob-mascot",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Blob mascot hop & roll",
+  "use": "Declining-metric metaphors, playful loaders, step-by-step progress where a tiny character visits each step.",
+  "alpha": false,
+  "bytes": 278484,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/blob-mascot.webm"
+ },
+ {
+  "id": "body-vessel-glow",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Body vessel glow character",
+  "use": "Biology and health explainers, \"what is in your body\" reveals, nutrition and iron/mineral stories, science-for-kids channels, origin-of-elements intros.",
+  "alpha": false,
+  "bytes": 314312,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/body-vessel-glow.webm"
+ }
+]
