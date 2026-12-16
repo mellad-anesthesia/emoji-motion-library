@@ -319,6 +319,50 @@
   "file": "09-opus-motion/3d/popup-spread.webm"
  },
  {
+  "id": "product-turntable-3d",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Product turntable (3D hero shot)",
+  "use": "E-commerce, product launches, packaging reveals and hero sections: set `labelSrc` to your label artwork (for a phone, your screen), `colors` and the headline.",
+  "alpha": false,
+  "bytes": 251884,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/product-turntable-3d.webm"
+ },
+ {
+  "id": "section-build-3d",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Section build (3D cross-section diorama)",
+  "use": "Survival, DIY and \"how a hole becomes a bunker / cellar / shelter\" explainers; any step-by-step build told under the ground.",
+  "alpha": false,
+  "bytes": 710792,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/section-build-3d.webm"
+ },
+ {
+  "id": "shockwave-flip-field",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Shockwave flip field",
+  "use": "A hero \"state change\" beat: brand colour takeover, before/after, launch moments; strong for idents and thumbnails.",
+  "alpha": false,
+  "bytes": 4215467,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/shockwave-flip-field.webm"
+ },
+ {
+  "id": "studio-plinth-stage",
+  "category": "3d",
+  "category_ar": "ثلاثي الأبعاد",
+  "title": "Studio plinth stage",
+  "use": "A neutral turntable stage for products, logos, mascots and 3D charts; use `subject: \"none\"` for a clean studio backdrop under your own content.",
+  "alpha": false,
+  "bytes": 158344,
+  "duration": 4.0,
+  "file": "09-opus-motion/3d/studio-plinth-stage.webm"
+ },
+ {
   "id": "sun-shadow-measure",
   "category": "3d",
   "category_ar": "ثلاثي الأبعاد",
