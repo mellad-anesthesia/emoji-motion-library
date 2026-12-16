@@ -2948,6 +2948,83 @@
   "file": "09-opus-motion/music/beat-pulse-rings.webm"
  },
  {
+  "id": "engraving-hatch",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Engraving hatch (white-line plate)",
+  "use": "Treatise / banknote / scientific-plate looks, “engraved” product or concept renders, premium editorial backdrops behind lyrics or titles.",
+  "alpha": true,
+  "bytes": 4117337,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/engraving-hatch.webm"
+ },
+ {
+  "id": "equalizer-bars-loop",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Equalizer bars (seamless loop)",
+  "use": "Looping music-player glyphs, podcast / radio / stream backdrops, \"audio playing\" indicators, DJ and event lower thirds, lyric-video bases when no soundtrack is wired. Use a short duration (2-4 s) and loop it.",
+  "alpha": true,
+  "bytes": 540744,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/equalizer-bars-loop.webm"
+ },
+ {
+  "id": "lyric-anchored-timeline",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Lyric-anchored cuts (edit by lyric text)",
+  "use": "Author a whole lyric video or captioned promo by lyric text — re-time the song and every cut still lands on the beat; teach “cut on the beat” editing.",
+  "alpha": false,
+  "bytes": 138378,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/lyric-anchored-timeline.webm"
+ },
+ {
+  "id": "lyric-on-path",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Lyric on a path (spark / fuse)",
+  "use": "Text that follows a chart line, a fuse, a route or a timeline; lyric videos, countdown fuses, “descending into the data” beats.",
+  "alpha": true,
+  "bytes": 118574,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/lyric-on-path.webm"
+ },
+ {
+  "id": "lyric-timing",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Lyric timing lane (word + syllable sync)",
+  "use": "Show / check word timing for karaoke and captions, “how the lyric video is synced” explainers, music-tech UI; doubles as a QA view for your lyrics.json.",
+  "alpha": true,
+  "bytes": 400663,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/lyric-timing.webm"
+ },
+ {
+  "id": "lyric-video",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Lyric video (karaoke + beat)",
+  "use": "Lyric videos, word-synced song captions, music promos: pass `lyrics` (word timings) or just `lines` + `bpm`/`offsetSec`.",
+  "alpha": true,
+  "bytes": 1126201,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/lyric-video.webm"
+ },
+ {
+  "id": "mixer-faders",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Mixer faders (channel strips + meters)",
+  "use": "Music production and mixing tutorials, DAW / plugin promos, \"the mix\" explainers (levels = relative loudness of instruments or any 0-1 data as faders), studio and podcast-editing intros, audio-gear ads.",
+  "alpha": true,
+  "bytes": 150954,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/mixer-faders.webm"
+ },
+ {
   "id": "atom-model",
   "category": "shape",
   "category_ar": "أشكال",
