@@ -5049,6 +5049,17 @@
   "file": "09-opus-motion/texture/bokeh-drift.webm"
  },
  {
+  "id": "hide-carve-patterns",
+  "category": "texture",
+  "category_ar": "خامات وخشوم",
+  "title": "Hide-carve patterns (openwork library)",
+  "use": "Makes generated silhouettes (animals, buildings, logos) read as crafted lace instead of clip-art; the carve.* path generators (scales, lattice, coins, cloud, meander, taper, beads) in r2-lb2-kit are reusable for papercut and folk looks.",
+  "alpha": false,
+  "bytes": 987874,
+  "duration": 4.0,
+  "file": "09-opus-motion/texture/hide-carve-patterns.webm"
+ },
+ {
   "id": "match-cut",
   "category": "transition",
   "category_ar": "انتقالات",
