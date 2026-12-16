@@ -3234,6 +3234,94 @@
   "file": "09-opus-motion/product/flash-deal-timer-card.webm"
  },
  {
+  "id": "frost-to-clear",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Frost to clear",
+  "use": "Privacy / transparency features, \"honest breakdown\" reveals, glass-material product films.",
+  "alpha": false,
+  "bytes": 876124,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/frost-to-clear.webm"
+ },
+ {
+  "id": "iso-cutaway",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Iso cutaway",
+  "use": "Show what is inside a product, server, building, factory or package — floor-by-floor explainers.",
+  "alpha": false,
+  "bytes": 185476,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/iso-cutaway.webm"
+ },
+ {
+  "id": "liquid-pour-fill",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Liquid pour fill",
+  "use": "Recipe and cooking explainers, product composition (\"what is inside\"), and \"mix of factors\" metaphors. Choose the glass (highball, rocks, coupe, jar) and list your own ingredients.",
+  "alpha": false,
+  "bytes": 169145,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/liquid-pour-fill.webm"
+ },
+ {
+  "id": "order-confirmation",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Order confirmation receipt",
+  "use": "Checkout success beats, \"thanks for your order\" emails turned into video, e-commerce app explainers, receipt / invoice reveals — set the items, currency, labels and colours.",
+  "alpha": true,
+  "bytes": 214837,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/order-confirmation.webm"
+ },
+ {
+  "id": "price-tag-drop",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Price tag drop",
+  "use": "Sales, launch pricing, \"now only\" beats, subscription price reveals — set currency, old and new price.",
+  "alpha": true,
+  "bytes": 414963,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/price-tag-drop.webm"
+ },
+ {
+  "id": "product-grid-filter",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Product grid with filter chips (re-flow)",
+  "use": "Catalogue / store / marketplace UI demos, \"shop by category\" beats, filter and search feature explainers — set the products, categories, prices and images.",
+  "alpha": true,
+  "bytes": 378523,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/product-grid-filter.webm"
+ },
+ {
+  "id": "size-color-picker",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Size & colour variant picker",
+  "use": "Product-page UI demos, variant selection explainers, fashion / merch store promos — set the swatches, sizes, surcharges, price and optional per-colour images.",
+  "alpha": true,
+  "bytes": 252227,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/size-color-picker.webm"
+ },
+ {
+  "id": "spec-compare-table",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Spec comparison table",
+  "use": "Versus / comparison videos, plan and pricing tiers, \"why ours\" slides, product roundups — pass your products and rows.",
+  "alpha": true,
+  "bytes": 104229,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/spec-compare-table.webm"
+ },
+ {
   "id": "atom-model",
   "category": "shape",
   "category_ar": "أشكال",
