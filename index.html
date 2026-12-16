@@ -6,7 +6,11 @@
 <title>مكتبة الهوكات والإيموجي والحركة</title>
 <meta name="description" content="مكتبة هوكات جاهزة وإيموجي وحركة ومؤثرات صوتية للريلز والمونتاج. كل الملفات بدون أي شرط إسناد.">
 <style>
-  :root { color-scheme: dark; }
+  :root { color-scheme: dark;
+    /* ---- page background: swap these two values only ---- */
+    --page-bg-image: url("bg/page-bg.jpg");
+    --page-bg-overlay: 0.84; /* 0 = image as-is, 1 = solid dark */
+  }
   * { box-sizing: border-box; }
   body { margin: 0; background: #0d0f13; color: #f2efe9; font-family: "Segoe UI", "Noto Sans Arabic", Tahoma, sans-serif; line-height: 1.7; }
   .wrap { max-width: 1100px; margin: 0 auto; padding: 48px 20px 72px; }
@@ -102,6 +106,13 @@
 
   .card h3 { display: flex; align-items: center; gap: 8px; }
   .ci { width: 18px; height: 18px; flex: none; color: var(--accent, #d9b45b); }
+
+  body { background-color: #0d0f13; }
+  body::before { content: ""; position: fixed; inset: 0; z-index: -2;
+          background-image: var(--page-bg-image); background-size: cover;
+          background-position: center center; background-repeat: no-repeat; }
+  body::after { content: ""; position: fixed; inset: 0; z-index: -1;
+          background: #0d0f13; opacity: var(--page-bg-overlay); }
 </style>
 </head>
 <body>
