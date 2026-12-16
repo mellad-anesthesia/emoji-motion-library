@@ -484,6 +484,28 @@
   "file": "09-opus-motion/character/body-vessel-glow.webm"
  },
  {
+  "id": "box-bot",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Box-bot mascot",
+  "use": "A friendly guide/mascot that walks in, reacts (? ! idea, hearts) and leaves; explainer beats that need a character.",
+  "alpha": false,
+  "bytes": 747805,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/box-bot.webm"
+ },
+ {
+  "id": "character-rig-2d",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Character rig 2D (presenter)",
+  "use": "Presenters, mascots, explainers with a host and story shorts: set `say`/`amplitude` for speech, `cues` for gestures, colours for the brand, `parts` for a custom character.",
+  "alpha": false,
+  "bytes": 237762,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/character-rig-2d.webm"
+ },
+ {
   "id": "api-request-flow",
   "category": "data",
   "category_ar": "بيانات وأرقام",
@@ -1285,6 +1307,17 @@
   "bytes": 209874,
   "duration": 4.0,
   "file": "09-opus-motion/data/weather-forecast-strip.webm"
+ },
+ {
+  "id": "doc-highlight-evidence",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Document highlight evidence",
+  "use": "Evidence / receipt beats for explainers, investor updates, legal and policy videos — \"the report says it\".",
+  "alpha": false,
+  "bytes": 2036549,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/doc-highlight-evidence.webm"
  },
  {
   "id": "aurora",
