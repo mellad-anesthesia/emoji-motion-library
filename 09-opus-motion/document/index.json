@@ -86,5 +86,27 @@
   "bytes": 1478267,
   "duration": 4.0,
   "file": "09-opus-motion/document/redaction-bars.webm"
+ },
+ {
+  "id": "screenprint-poster",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Screen-print poster (builds one ink at a time)",
+  "use": "Event posters (headline, date, venue, CTA), destination or trail guides, product drops with colourways, seasonal-hours notices: a reusable information motion with strong craft appeal. Swap palette and stats for each print.",
+  "alpha": false,
+  "bytes": 126538,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/screenprint-poster.webm"
+ },
+ {
+  "id": "textbook-energy-lab",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Textbook energy lab",
+  "use": "Explaining energy conservation, or any interactive-textbook look: a lesson page with a live diagram beside the formula.",
+  "alpha": false,
+  "bytes": 322951,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/textbook-energy-lab.webm"
  }
 ]

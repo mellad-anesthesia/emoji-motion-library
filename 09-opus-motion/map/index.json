@@ -1,0 +1,24 @@
+[
+ {
+  "id": "choropleth-fill",
+  "category": "map",
+  "category_ar": "خرائط",
+  "title": "Choropleth fill (tile map + legend)",
+  "use": "Regional comparisons (sales by state, scores by team, adoption by country) when you just need the pattern, not exact geography. Name tiles with `labels`; for real borders use painted-choropleth or a map image.",
+  "alpha": true,
+  "bytes": 335189,
+  "duration": 4.0,
+  "file": "09-opus-motion/map/choropleth-fill.webm"
+ },
+ {
+  "id": "city-zoom-label",
+  "category": "map",
+  "category_ar": "خرائط",
+  "title": "City zoom + label card",
+  "use": "\"We are here\" / location reveals, store or event locators, travel and news establishing shots, any beat that goes from the world to one place. Set `lat`, `lon`, `label`.",
+  "alpha": true,
+  "bytes": 1255934,
+  "duration": 4.0,
+  "file": "09-opus-motion/map/city-zoom-label.webm"
+ }
+]
