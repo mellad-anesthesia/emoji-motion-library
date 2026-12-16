@@ -3355,6 +3355,61 @@
   "file": "09-opus-motion/mascot/emotion-idle-beat.webm"
  },
  {
+  "id": "emotion-timeline",
+  "category": "mascot",
+  "category_ar": "تمائم",
+  "title": "Acted emotion timeline (Nib)",
+  "use": "A whole reaction beat from one prop — reveals, “wait… what?… oh!” moments, onboarding hosts, explainers.",
+  "alpha": true,
+  "bytes": 560195,
+  "duration": 4.0,
+  "file": "09-opus-motion/mascot/emotion-timeline.webm"
+ },
+ {
+  "id": "mascot-nib",
+  "category": "mascot",
+  "category_ar": "تمائم",
+  "title": "Mascot Nib (31 emotions)",
+  "use": "Explainer host, onboarding/empty/error/success states, reaction shots, end cards — pick a mood by name (`emotion`) or act a sequence (`script`, `emotions`).",
+  "alpha": true,
+  "bytes": 636731,
+  "duration": 4.0,
+  "file": "09-opus-motion/mascot/mascot-nib.webm"
+ },
+ {
+  "id": "mascot-thinking",
+  "category": "mascot",
+  "category_ar": "تمائم",
+  "title": "Mascot Pip thinking to idea",
+  "use": "Loading / \"thinking\" states, problem-then-solution beats, \"what if...\" questions, AI-assistant processing screens, aha moments. Set `idea` to the punchline word.",
+  "alpha": true,
+  "bytes": 463036,
+  "duration": 4.0,
+  "file": "09-opus-motion/mascot/mascot-thinking.webm"
+ },
+ {
+  "id": "mascot-thumbs-up",
+  "category": "mascot",
+  "category_ar": "تمائم",
+  "title": "Mascot Pip thumbs up + confetti",
+  "use": "Success / completion / goal-reached states, milestone and launch celebrations, quiz-correct feedback, end cards. Change `text` and `confettiColors` to the brand.",
+  "alpha": true,
+  "bytes": 1193928,
+  "duration": 4.0,
+  "file": "09-opus-motion/mascot/mascot-thumbs-up.webm"
+ },
+ {
+  "id": "mascot-wave-hello",
+  "category": "mascot",
+  "category_ar": "تمائم",
+  "title": "Mascot Pip waves hello",
+  "use": "Welcome / onboarding / intro beats, chat-widget greetings, \"hi, I am your guide\" cold opens, sign-off waves. Change `text` and the colour props to match a brand.",
+  "alpha": true,
+  "bytes": 415698,
+  "duration": 4.0,
+  "file": "09-opus-motion/mascot/mascot-wave-hello.webm"
+ },
+ {
   "id": "audio-spectrum",
   "category": "music",
   "category_ar": "موسيقى وإيقاع",
