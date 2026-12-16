@@ -1,0 +1,35 @@
+[
+ {
+  "id": "auto-frame-camera",
+  "category": "camera",
+  "category_ar": "كاميرا",
+  "title": "Auto-frame camera",
+  "use": "Keeps any multi-step build-up diagram readable without hand-keyed cameras; the same `fitCamera` / `autoFrameAt` helpers (src/core/r2-x58-kit.tsx) drive any step-based motion.",
+  "alpha": false,
+  "bytes": 313044,
+  "duration": 4.0,
+  "file": "09-opus-motion/camera/auto-frame-camera.webm"
+ },
+ {
+  "id": "board-camera",
+  "category": "camera",
+  "category_ar": "كاميرا",
+  "title": "Board camera (one huge board, one long dolly)",
+  "use": "Turns hand-drawn motions into one continuous explainer: course intros, \"how it works\" product videos, onboarding; the full-board pull-back is a natural recap / end card. Regions can host any library motion via `layers`.",
+  "alpha": false,
+  "bytes": 100249,
+  "duration": 4.0,
+  "file": "09-opus-motion/camera/board-camera.webm"
+ },
+ {
+  "id": "canvas-flythrough",
+  "category": "camera",
+  "category_ar": "كاميرا",
+  "title": "Canvas flythrough",
+  "use": "Explainers, product tours and pitch one-shot infographics: lay out sections as one canvas, list the stations, and let the camera do the storytelling.",
+  "alpha": false,
+  "bytes": 1040827,
+  "duration": 4.0,
+  "file": "09-opus-motion/camera/canvas-flythrough.webm"
+ }
+]
