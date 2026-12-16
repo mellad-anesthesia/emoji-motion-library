@@ -86,5 +86,16 @@
   "bytes": 415698,
   "duration": 4.0,
   "file": "09-opus-motion/mascot/mascot-wave-hello.webm"
+ },
+ {
+  "id": "smear-trail",
+  "category": "mascot",
+  "category_ar": "تمائم",
+  "title": "Smear trail dash (Nib)",
+  "use": "Fast entrances/exits, whooshes and dashes that read on twos; a cartoon “zoom in, zoom out” beat. Transparent background overlays it on any scene.",
+  "alpha": true,
+  "bytes": 656068,
+  "duration": 3.67,
+  "file": "09-opus-motion/mascot/smear-trail.webm"
  }
 ]

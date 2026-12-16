@@ -42,5 +42,38 @@
   "bytes": 237762,
   "duration": 4.0,
   "file": "09-opus-motion/character/character-rig-2d.webm"
+ },
+ {
+  "id": "collage-puppet",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Collage puppet",
+  "use": "Monty-Python style comedy beats, music and street-culture promos, \"mind blown\" explainers. Pass faceSrc / revealSrc / spillSrcs to use your own cut-outs.",
+  "alpha": false,
+  "bytes": 788754,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/collage-puppet.webm"
+ },
+ {
+  "id": "colour-model-relight",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Colour-model relight",
+  "use": "Reuse the same character or asset across times of day and moods without a frame filter; copy relight(palette, set) from r2-la1-kit into your own character motions as a timeOfDay prop.",
+  "alpha": false,
+  "bytes": 362456,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/colour-model-relight.webm"
+ },
+ {
+  "id": "creator-hand",
+  "category": "character",
+  "category_ar": "شخصيات",
+  "title": "Creator hand",
+  "use": "\"Your input enters the product\" promo beat, tutorial hands, a big friendly hand acting on a small illustrated world; overlay it (background transparent) over any shot.",
+  "alpha": true,
+  "bytes": 177226,
+  "duration": 4.0,
+  "file": "09-opus-motion/character/creator-hand.webm"
  }
 ]
