@@ -1,5 +1,16 @@
 [
  {
+  "id": "certificate-seal",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Certificate with gold seal",
+  "use": "Course / award / completion certificates, achievements, \"officially certified\" beats, diploma and credential reveals.",
+  "alpha": true,
+  "bytes": 85723,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/certificate-seal.webm"
+ },
+ {
   "id": "doc-highlight-evidence",
   "category": "document",
   "category_ar": "مستندات",
@@ -44,6 +55,17 @@
   "file": "09-opus-motion/document/evidence-board.webm"
  },
  {
+  "id": "form-fill-submit",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Form fill and submit",
+  "use": "Sign-up / contact / booking flow demos, \"it only takes seconds\" beats, SaaS onboarding and landing-page explainers.",
+  "alpha": true,
+  "bytes": 115278,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/form-fill-submit.webm"
+ },
+ {
   "id": "lift-the-flap",
   "category": "document",
   "category_ar": "مستندات",
@@ -75,6 +97,39 @@
   "bytes": 8821192,
   "duration": 4.0,
   "file": "09-opus-motion/document/mugshot-height-chart.webm"
+ },
+ {
+  "id": "nutrition-facts-label",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Nutrition facts label (count-up)",
+  "use": "Food and drink product promos, packaged-goods ads, health / diet explainers, recipe cards, menu nutrition callouts — set the calories, nutrient rows, serving info and colours.",
+  "alpha": true,
+  "bytes": 170396,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/nutrition-facts-label.webm"
+ },
+ {
+  "id": "passport-stamps",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Passport stamps thud on",
+  "use": "Travel recaps, countries-visited counters, achievement / milestone collections, \"places I have been\" reels, loyalty-stamp and visa-approved beats — set stamps as {place, date, shape, color}.",
+  "alpha": true,
+  "bytes": 524435,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/passport-stamps.webm"
+ },
+ {
+  "id": "receipt-print",
+  "category": "document",
+  "category_ar": "مستندات",
+  "title": "Receipt print",
+  "use": "Order confirmations, expense / cost breakdowns, \"the bill came to\" beats, pricing explainers, shopping and fintech promos.",
+  "alpha": true,
+  "bytes": 289884,
+  "duration": 4.0,
+  "file": "09-opus-motion/document/receipt-print.webm"
  },
  {
   "id": "redaction-bars",
