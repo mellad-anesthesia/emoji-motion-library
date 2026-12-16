@@ -3113,6 +3113,127 @@
   "file": "09-opus-motion/music/tracklist-reveal.webm"
  },
  {
+  "id": "vinyl-spin-label",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Vinyl record spin with label + tonearm drop",
+  "use": "Album / single / playlist announcements, \"now spinning\" stream overlays, vinyl-drop and record-store promos, retro music intros, podcast bumpers. Swap labelSrc for the release art.",
+  "alpha": true,
+  "bytes": 273822,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/vinyl-spin-label.webm"
+ },
+ {
+  "id": "width-pressure-type",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Width pressure type (condensing slab)",
+  "use": "“Pressure / scale / too much” beats in explainers, launch videos and hype reels; a typographic crescendo synced to the music.",
+  "alpha": true,
+  "bytes": 2042839,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/width-pressure-type.webm"
+ },
+ {
+  "id": "word-slam-hook",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Word slam hook (one word per beat)",
+  "use": "Chorus hooks, promo taglines, sports and hype edits — the “one word per beat” staple; set `variant` 1→4 to escalate each repeat.",
+  "alpha": false,
+  "bytes": 303546,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/word-slam-hook.webm"
+ },
+ {
+  "id": "add-to-cart-fly",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Add to cart (thumbnail flies into cart)",
+  "use": "E-commerce explainers, store promos, app-store videos, \"add to cart\" UX demos — set the product picture, name, price, currency and labels.",
+  "alpha": true,
+  "bytes": 170168,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/add-to-cart-fly.webm"
+ },
+ {
+  "id": "coffee-pour-cup",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Coffee pour: layered cup fills",
+  "use": "Cafe and drink promos, \"what is in your latte\" explainers, cocktail / smoothie / bubble-tea layer builds, recipe reveals — set drinkLayers (label, colour, amount) and the cup label.",
+  "alpha": true,
+  "bytes": 183290,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/coffee-pour-cup.webm"
+ },
+ {
+  "id": "colorway-swap",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Colourway swap",
+  "use": "Colour options for any product — phones, shoes, bottles, cars, apparel; pass your product image and a `colorways` list.",
+  "alpha": true,
+  "bytes": 187274,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/colorway-swap.webm"
+ },
+ {
+  "id": "coupon-scratch-reveal",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Coupon scratch card reveal",
+  "use": "Promo codes, giveaways, loyalty rewards, black-friday teasers, app-store discount beats — set the headline, discount, code and colours.",
+  "alpha": true,
+  "bytes": 120429,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/coupon-scratch-reveal.webm"
+ },
+ {
+  "id": "delivery-tracker",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Delivery tracker (timeline + van on a route)",
+  "use": "Delivery / logistics / food-delivery explainers, order-tracking UI demos, shipping-notification beats — set the stages, times, ETA and colours.",
+  "alpha": true,
+  "bytes": 114613,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/delivery-tracker.webm"
+ },
+ {
+  "id": "exploded-view-snap",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Exploded view snap",
+  "use": "Modular products, architecture \"how it fits together\", feature stacks, layered UI explainers - land the snap on a downbeat.",
+  "alpha": false,
+  "bytes": 291621,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/exploded-view-snap.webm"
+ },
+ {
+  "id": "feature-callout-orbit",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Feature callouts around a product",
+  "use": "Product launches, app feature tours, spec call-outs, \"what is inside\" reveals — pass your product image and your feature list.",
+  "alpha": true,
+  "bytes": 563943,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/feature-callout-orbit.webm"
+ },
+ {
+  "id": "flash-deal-timer-card",
+  "category": "product",
+  "category_ar": "منتجات",
+  "title": "Flash deal card (countdown + draining stock bar)",
+  "use": "Flash sales, limited drops, black-friday countdowns, urgency / scarcity beats in store promos — set the product, prices, timer start, stock numbers and colours.",
+  "alpha": true,
+  "bytes": 311843,
+  "duration": 4.0,
+  "file": "09-opus-motion/product/flash-deal-timer-card.webm"
+ },
+ {
   "id": "atom-model",
   "category": "shape",
   "category_ar": "أشكال",

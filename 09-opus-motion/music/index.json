@@ -207,5 +207,38 @@
   "bytes": 314537,
   "duration": 4.0,
   "file": "09-opus-motion/music/tracklist-reveal.webm"
+ },
+ {
+  "id": "vinyl-spin-label",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Vinyl record spin with label + tonearm drop",
+  "use": "Album / single / playlist announcements, \"now spinning\" stream overlays, vinyl-drop and record-store promos, retro music intros, podcast bumpers. Swap labelSrc for the release art.",
+  "alpha": true,
+  "bytes": 273822,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/vinyl-spin-label.webm"
+ },
+ {
+  "id": "width-pressure-type",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Width pressure type (condensing slab)",
+  "use": "“Pressure / scale / too much” beats in explainers, launch videos and hype reels; a typographic crescendo synced to the music.",
+  "alpha": true,
+  "bytes": 2042839,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/width-pressure-type.webm"
+ },
+ {
+  "id": "word-slam-hook",
+  "category": "music",
+  "category_ar": "موسيقى وإيقاع",
+  "title": "Word slam hook (one word per beat)",
+  "use": "Chorus hooks, promo taglines, sports and hype edits — the “one word per beat” staple; set `variant` 1→4 to escalate each repeat.",
+  "alpha": false,
+  "bytes": 303546,
+  "duration": 4.0,
+  "file": "09-opus-motion/music/word-slam-hook.webm"
  }
 ]
