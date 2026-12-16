@@ -2035,6 +2035,83 @@
   "file": "09-opus-motion/game/pixel-sprite-scene.webm"
  },
  {
+  "id": "player-stat-card",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Player stat card",
+  "use": "Esports roster and player-of-the-match cards, character or hero select, fantasy picks, athlete or team-member intros, product-spec \"stat\" cards. Set `src` to the avatar and `stats` to your own labelled numbers.",
+  "alpha": true,
+  "bytes": 255672,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/player-stat-card.webm"
+ },
+ {
+  "id": "race-leaderboard-live",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Race leaderboard (live)",
+  "use": "Race and heat coverage (motor racing, cycling, swimming, athletics, rowing, esports races), \"who is ahead\" timing towers, live-results recaps and standings changes. Give each competitor a name, a colour and their lap/split times in seconds.",
+  "alpha": true,
+  "bytes": 479672,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/race-leaderboard-live.webm"
+ },
+ {
+  "id": "rocket-to-moon",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Rocket to moon",
+  "use": "\"Launched / shipped / now live\" end cards for product launches and release videos.",
+  "alpha": false,
+  "bytes": 121623,
+  "duration": 3.5,
+  "file": "09-opus-motion/game/rocket-to-moon.webm"
+ },
+ {
+  "id": "rpg-menu-ui",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "RPG menu UI",
+  "use": "\"Level up\" product or skill announcements, comparison as a stat screen, career or version histories as save files, playful UI for game studios and dev content.",
+  "alpha": false,
+  "bytes": 112759,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/rpg-menu-ui.webm"
+ },
+ {
+  "id": "shot-map-heat",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Shot map with heat",
+  "use": "Match and player shot maps, xG explainers, basketball shot charts, scouting reports and \"where do they score from\" stories. Give the shots as {x, y, result, value} (x 0 = far edge .. 1 = goal line, y 0..1 across, result goal | saved | miss).",
+  "alpha": true,
+  "bytes": 254131,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/shot-map-heat.webm"
+ },
+ {
+  "id": "stopwatch-split-times",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Stopwatch with split times",
+  "use": "Lap and split reveals for running, swimming, cycling and motorsport, speed-run segments, workout intervals, cooking or study timers and any \"how the time was made up\" story. Pass the lap durations in seconds; real time is compressed to fit the clip.",
+  "alpha": true,
+  "bytes": 297939,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/stopwatch-split-times.webm"
+ },
+ {
+  "id": "stream-starting-soon",
+  "category": "game",
+  "category_ar": "ألعاب",
+  "title": "Stream starting soon",
+  "use": "Live-stream, premiere and webinar waiting screens, \"be right back\" and pre-roll loops. Set title, streamer, logoSrc, countdownFrom (seconds) and socials; loop it under the real countdown or render it as the idle scene.",
+  "alpha": true,
+  "bytes": 620793,
+  "duration": 4.0,
+  "file": "09-opus-motion/game/stream-starting-soon.webm"
+ },
+ {
   "id": "agent-roster",
   "category": "hud",
   "category_ar": "HUD وشاشات تقنية",
